@@ -90,6 +90,7 @@ def deploy_cloud_run() -> str:
     """Deploys the containerized FastAPI + SSE Welcome Studio & Portal Server to Cloud Run."""
     cmd = [
         "gcloud",
+        "beta",
         "run",
         "deploy",
         CLOUD_RUN_SERVICE,
@@ -99,7 +100,7 @@ def deploy_cloud_run() -> str:
         PROJECT_ID,
         "--region",
         REGION,
-        "--allow-unauthenticated",
+        "--no-invoker-iam-check",
         "--memory",
         "2Gi",
         "--cpu",
