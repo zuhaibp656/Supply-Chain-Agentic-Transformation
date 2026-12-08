@@ -1113,18 +1113,20 @@
         const pCount = t.active_pillars_count || 6;
         const portalUrl = `/t/${encodeURIComponent(t.twin_slug)}`;
         const coName = t.canonical_name || t.company_name;
+        const divName = t.division_name || '';
         return `
           <div class="twin-card">
             <div class="twin-id-row">
               ${renderLogoPlate(t, coName)}
               <div style="min-width:0;">
                 <div class="twin-co-name">${escHtml(coName)}</div>
-                <span class="twin-div-pill">${escHtml(t.division_name || 'Enterprise Supply Chain')}</span>
+                <span class="twin-div-pill">${escHtml(divName || 'Enterprise Supply Chain')}</span>
               </div>
             </div>
             <div class="twin-meta-row">
               <span class="twin-agent-count">${pCount} Pillars &middot; ${active}/60 Agents</span>
               <div class="twin-card-btns">
+                <button type="button" class="btn-sm" title="Re-fetch latest <=1 yr JDs & official company sources" onclick="refreshSavedTwin('${escHtml(t.twin_slug)}', '${escHtml(coName)}', '${escHtml(divName)}', this)">↻ Refresh</button>
                 <button type="button" class="btn-sm" onclick="copyTwinUrl('${escHtml(t.twin_slug)}', this)">Copy Link</button>
                 <button type="button" class="btn-sm" onclick="openFineTuneModal('${escHtml(t.twin_slug)}')">Edit</button>
                 <a class="btn-sm launch" href="${portalUrl}">Launch &rarr;</a>
@@ -1133,6 +1135,51 @@
           </div>
         `;
       }).join('');
+    }
+
+    async function refreshSavedTwin(slug, companyName, divisionName, btnEl) {
+      if (!companyName || btnEl.dataset.busy === '1') return;
+      btnEl.dataset.busy = '1';
+      const orig = btnEl.textContent;
+      btnEl.textContent = '↻ 5%...';
+      try {
+        const resp = await fetch('/api/v1/twins/generate-stream', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            company_name: companyName,
+            division_name: divisionName || '',
+            force_refresh: true
+          })
+        });
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const reader = resp.body.getReader();
+        const decoder = new TextDecoder();
+        let buf = '';
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const parts = buf.split('\n\n');
+          buf = parts.pop() || '';
+          for (const chunk of parts) {
+            const line = chunk.trim();
+            if (!line.startsWith('data:')) continue;
+            try {
+              const ev = JSON.parse(line.slice(5).trim());
+              if (ev.pct) btnEl.textContent = `↻ ${ev.pct}%`;
+              if (ev.stage === 'error') throw new Error(ev.error || 'Refresh failed');
+            } catch (e) {}
+          }
+        }
+        await loadSavedTwins();
+        btnEl.textContent = '✓ Refreshed';
+        setTimeout(() => { btnEl.textContent = orig; btnEl.dataset.busy = ''; }, 2000);
+      } catch (err) {
+        btnEl.textContent = '⚠ Retry';
+        btnEl.dataset.busy = '';
+        setTimeout(() => { btnEl.textContent = orig; }, 2200);
+      }
     }
 
     function copyTwinUrl(slug, btnEl) {

@@ -232,6 +232,9 @@ class AgentRelevanceSpec(BaseModel):
     canonical_name: str
     custom_agent_name: str = ""
     is_relevant: bool = True
+    ge_live_match: bool = True
+    target_persona_role: str = ""
+    architecture_steps: List[str] = Field(default_factory=list)
     division_context: str = ""
     hidden_reason: str = ""
 

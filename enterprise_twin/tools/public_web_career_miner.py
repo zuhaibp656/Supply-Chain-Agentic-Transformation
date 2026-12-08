@@ -92,29 +92,42 @@ def fetch_wikipedia_company_summary(company_name: str, division_name: str = "") 
     return {}
 
 
+def _is_recent_listing(text: str, max_age_months: int = 12) -> bool:
+    """Filters out obviously stale job listings older than 1 year (e.g. 2018-2024)."""
+    low = (text or "").lower()
+    if re.search(r"\b(201[5-9]|202[0-4])\b", low):
+        return False
+    if re.search(r"\b([2-9]\s+years?\s+ago|1[3-9]\s+months?\s+ago)\b", low):
+        return False
+    return True
+
+
 def search_public_career_titles(company_name: str, division_name: str = "") -> List[str]:
-    """Extracts real supply chain job titles for `company_name` from public career portals & job boards."""
+    """Extracts real, recent (<=1 yr) supply chain job titles for `company_name` across major career portals & ATS."""
     q = (
         f'"{company_name}" {division_name} '
         f'("Supply Chain" OR "Procurement" OR "Logistics" OR "Demand Planning" OR "Manufacturing" OR "Warehouse" OR "Sourcing") '
-        f'(site:linkedin.com/jobs OR site:naukri.com OR site:indeed.com OR site:glassdoor.com OR careers)'
+        f'(site:linkedin.com/jobs OR site:naukri.com OR site:indeed.com OR site:glassdoor.com '
+        f'OR site:myworkdayjobs.com OR site:greenhouse.io OR site:lever.co OR site:smartrecruiters.com OR careers) '
+        f'("2025" OR "2026" OR "days ago" OR "weeks ago" OR "months ago")'
     )
     ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}"
-    page = _http_text(ddg_url, timeout=5.5)
+    page = _http_text(ddg_url, timeout=6.0)
     if not page:
         return []
 
     raw_titles = re.findall(r'class="result__a"[^>]*>(.*?)</a>', page, flags=re.IGNORECASE | re.DOTALL)
     discovered: List[str] = []
     role_kw = re.compile(
-        r"\b(Manager|Director|Head|VP|Vice President|Lead|Executive|Officer|Planner|Controller|Engineer|Supervisor|Buyer|Specialist|Coordinator)\b",
+        r"\b(Manager|Director|Head|VP|Vice President|Lead|Executive|Officer|Planner|Controller|Engineer|Supervisor|Buyer|Specialist|Coordinator|Analyst)\b",
         re.IGNORECASE,
     )
     for rt in raw_titles:
         clean = html.unescape(re.sub(r"<[^>]+>", "", rt)).strip()
-        # Strip trailing "- LinkedIn", "| Naukri.com", "| Glassdoor", company suffixes
+        if not _is_recent_listing(clean):
+            continue
         clean = re.split(
-            r"\s+[\-\|\–]\s+(?:LinkedIn|Naukri|Glassdoor|Indeed|Workday|Greenhouse|Lever|Jobs|Careers)",
+            r"\s+[\-\|\–]\s+(?:LinkedIn|Naukri|Glassdoor|Indeed|Workday|Greenhouse|Lever|SmartRecruiters|Jobs|Careers)",
             clean,
             flags=re.IGNORECASE,
         )[0].strip()
@@ -122,18 +135,75 @@ def search_public_career_titles(company_name: str, division_name: str = "") -> L
         clean = re.sub(r"\s+in\s+[A-Z][a-zA-Z\s,]+$", "", clean).strip()
         if 10 <= len(clean) <= 86 and role_kw.search(clean) and clean not in discovered:
             discovered.append(clean)
-        if len(discovered) >= 8:
+        if len(discovered) >= 12:
             break
     return discovered
 
 
 def mine_public_job_descriptions(company_name: str, division_name: str = "") -> List[Dict[str, str]]:
-    """Extracts public Supply Chain job postings, URLs, and JD process snippets revealing internal org units & tools."""
+    """Extracts recent (<=1 yr) Supply Chain job postings, URLs, and JD process snippets across all major portals & ATS."""
+    queries = [
+        (
+            f'"{company_name}" {division_name} '
+            f'("Supply Chain" OR "Procurement" OR "Logistics" OR "Planning" OR "Manufacturing" OR "Warehouse" OR "Distribution") '
+            f'("Responsibilities" OR "SAP" OR "Kinaxis" OR "Blue Yonder" OR "WMS" OR "S&OP" OR "OTIF") '
+            f'(site:linkedin.com/jobs OR site:naukri.com OR site:indeed.com OR site:glassdoor.com '
+            f'OR site:myworkdayjobs.com OR site:greenhouse.io OR site:lever.co OR careers) '
+            f'("2025" OR "2026" OR "days ago" OR "weeks ago" OR "months ago")'
+        ),
+        (
+            f'"{company_name}" {division_name} '
+            f'("Supply Chain" OR "Operations" OR "Procurement" OR "Logistics") '
+            f'(site:myworkdayjobs.com OR site:greenhouse.io OR site:lever.co OR site:smartrecruiters.com OR "careers.")'
+        ),
+    ]
+    results: List[Dict[str, str]] = []
+    seen_urls = set()
+    for q in queries:
+        ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}"
+        page = _http_text(ddg_url, timeout=6.0)
+        if not page:
+            continue
+        blocks = re.findall(
+            r'<a[^>]*class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?(?:<a[^>]*class="result__snippet"[^>]*>(.*?)</a>|<div[^>]*class="result__snippet"[^>]*>(.*?)</div>)',
+            page,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        for raw_href, raw_title, snip1, snip2 in blocks:
+            url = html.unescape(raw_href)
+            m_uddg = re.search(r"uddg=([^&]+)", url)
+            if m_uddg:
+                url = urllib.parse.unquote(m_uddg.group(1))
+            if not url.startswith("http") or url in seen_urls:
+                continue
+            title = html.unescape(re.sub(r"<[^>]+>", "", raw_title)).strip()
+            title = re.split(
+                r"\s+[\-\|\–]\s+(?:LinkedIn|Naukri|Glassdoor|Indeed|Workday|Greenhouse|Lever|SmartRecruiters|Jobs|Careers)",
+                title,
+                flags=re.IGNORECASE,
+            )[0].strip()
+            snippet = html.unescape(re.sub(r"<[^>]+>", " ", snip1 or snip2 or "")).strip()
+            snippet = re.sub(r"\s+", " ", snippet)
+            if not _is_recent_listing(f"{title} {snippet} {url}"):
+                continue
+            if title and len(snippet) >= 25:
+                seen_urls.add(url)
+                results.append({
+                    "job_title": title[:110],
+                    "url": url,
+                    "snippet": snippet[:380],
+                })
+            if len(results) >= 12:
+                return results
+    return results
+
+
+def mine_official_company_sources(company_name: str, division_name: str = "") -> List[Dict[str, str]]:
+    """Fetches official company disclosures (careers, operations, annual report, investor pages) for accurate pillar grounding."""
     q = (
         f'"{company_name}" {division_name} '
-        f'("Supply Chain" OR "Procurement" OR "Logistics" OR "Planning" OR "Manufacturing" OR "Warehouse") '
-        f'("Responsibilities" OR "SAP" OR "Kinaxis" OR "Blue Yonder" OR "WMS" OR "S&OP") '
-        f'(site:linkedin.com/jobs OR site:naukri.com OR site:indeed.com OR careers)'
+        f'("supply chain" OR "operations" OR "annual report" OR "manufacturing" OR "procurement" OR "logistics" OR "careers") '
+        f'("official" OR "annual report" OR "investors" OR "about" OR "sustainability" OR "careers")'
     )
     ddg_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}"
     page = _http_text(ddg_url, timeout=6.0)
@@ -145,27 +215,26 @@ def mine_public_job_descriptions(company_name: str, division_name: str = "") -> 
         page,
         flags=re.IGNORECASE | re.DOTALL,
     )
-    results: List[Dict[str, str]] = []
+    excluded_domains = ("glassdoor.", "ambitionbox.", "comparably.", "wikipedia.org", "reddit.com", "quora.com", "youtube.com")
+    official: List[Dict[str, str]] = []
     for raw_href, raw_title, snip1, snip2 in blocks:
         url = html.unescape(raw_href)
         m_uddg = re.search(r"uddg=([^&]+)", url)
         if m_uddg:
             url = urllib.parse.unquote(m_uddg.group(1))
+        low_u = url.lower()
+        if not url.startswith("http") or any(ed in low_u for ed in excluded_domains):
+            continue
         title = html.unescape(re.sub(r"<[^>]+>", "", raw_title)).strip()
-        title = re.split(
-            r"\s+[\-\|\–]\s+(?:LinkedIn|Naukri|Glassdoor|Indeed|Jobs|Careers)",
-            title,
-            flags=re.IGNORECASE,
-        )[0].strip()
         snippet = html.unescape(re.sub(r"<[^>]+>", " ", snip1 or snip2 or "")).strip()
         snippet = re.sub(r"\s+", " ", snippet)
-        if title and url.startswith("http") and len(snippet) >= 25:
-            results.append({
-                "job_title": title[:110],
+        if title and len(snippet) >= 25:
+            official.append({
+                "title": title[:110],
                 "url": url,
-                "snippet": snippet[:320],
+                "snippet": snippet[:340],
             })
-        if len(results) >= 8:
+        if len(official) >= 8:
             break
-    return results
+    return official
 

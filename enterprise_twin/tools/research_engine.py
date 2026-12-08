@@ -44,6 +44,7 @@ from enterprise_twin.tools.gcp_auth import get_genai_clients
 from enterprise_twin.tools.logo_resolver import resolve_company_logo
 from enterprise_twin.tools.public_web_career_miner import (
     fetch_wikipedia_company_summary,
+    mine_official_company_sources,
     mine_public_job_descriptions,
     search_public_career_titles,
 )
@@ -281,6 +282,7 @@ def _stage1_corporate_and_career_dossier(
     wiki_hint: Dict[str, Any],
     career_hints: List[str],
     jd_snippets: Optional[List[Dict[str, str]]] = None,
+    official_sources: Optional[List[Dict[str, str]]] = None,
 ) -> Tuple[Dict[str, Any], List[GroundingCitation], str]:
     """Uses Gemini 3.1 Pro + Google Search Grounding for deep real-time company, career-team & JD research."""
     target_desc = f"{company_name} ({division_name})" if division_name else company_name
@@ -288,19 +290,25 @@ def _stage1_corporate_and_career_dossier(
     if wiki_hint.get("extract"):
         wiki_ctx = f"\nVerified Corporate Reference ({wiki_hint.get('canonical_title', company_name)}): {wiki_hint['extract'][:500]}"
     if career_hints:
-        wiki_ctx += f"\nPublic Job Postings Spotted: {', '.join(career_hints[:6])}"
+        wiki_ctx += f"\nRecent Public Job Postings (<= 1 yr) Spotted: {', '.join(career_hints[:8])}"
     if jd_snippets:
-        wiki_ctx += "\nLive Public Job Description Excerpts Spotted:\n" + "\n".join(
-            f"  - {j['job_title']} ({j['url']}): {j['snippet']}" for j in jd_snippets[:6]
+        wiki_ctx += "\nRecent Job Description (JD) Excerpts (<= 1 yr old — use to stitch team & persona workflows):\n" + "\n".join(
+            f"  - {j['job_title']} ({j['url']}): {j['snippet']}" for j in jd_snippets[:8]
+        )
+    if official_sources:
+        wiki_ctx += "\nOfficial Company & Representative Sources Discovered:\n" + "\n".join(
+            f"  - {o['title']} ({o['url']}): {o['snippet']}" for o in official_sources[:6]
         )
 
     prompt = f"""You are a Chief Supply Chain & Enterprise Operations Strategist conducting forensic real-time research into **{target_desc}** (Geography: {geography or 'Global'}).
 Additional user context: {user_notes or 'None'}{wiki_ctx}
 
-Use Google Search to investigate **{target_desc}**'s official Supply Chain Careers portal (`careers.<domain>`), live Job Descriptions (JDs) on LinkedIn/Naukri/Workday/TalentBrew, and Integrated Annual Reports:
-1. **How {target_desc} Actually Names Its Internal Supply Chain Teams & Runs Operations**:
-   - Search specifically for `{company_name} supply chain careers teams`, `{company_name} supply chain job description SAP`, and `{company_name} annual report operations supply chain`.
-   - Extract the **VERBATIM internal department/team names** used by **{target_desc}** (for example: Unilever's Career Portal explicitly names `Planning`, `Procurement`, `Manufacturing & Engineering (Sourcing Units / UMS)`, `Logistics (LOP)`, `Customer Operations`, and `Quality (QMS) / SHE`; Amazon names `Supply Chain Optimization Technologies (SCOT)`, `Amazon Fulfillment Technologies (AFT)`, `Amazon Transportation Services (ATS)`, `Amazon Logistics (AMZL)`; ITC names `India Leaf Tobacco Division (ILTD)`, `e-Choupal`, `Integrated Consumer Goods Manufacturing & Logistics (ICML)`, `Trade Marketing & Distribution (TM&D)`).
+Use Google Search to investigate **{target_desc}**'s **OFFICIAL company sources ONLY** (`<domain>`, `careers.<domain>`, Investor Relations, Integrated Annual Reports, SEC/SEBI filings, official press releases by company representatives) AND **recent Job Descriptions (JDs) posted within the last 12 months (2025–2026 ONLY — NEVER use job postings older than 1 year)** across LinkedIn, Naukri, Indeed, Glassdoor, Workday, Greenhouse, and Lever:
+1. **Stitch How {target_desc} Runs Supply Chain Directly from Recent JDs & Official Sources**:
+   - Search specifically for `{company_name} supply chain careers 2025 OR 2026`, `{company_name} supply chain job description SAP`, and `{company_name} official annual report operations supply chain`.
+   - Use the **actual JD responsibilities, reporting lines, tools, and KPIs** to understand what each **persona** and **team** does day-to-day, and stitch together how {target_desc} operates its end-to-end supply chain.
+   - Derive **VERBATIM internal team names, Pillar names, and Sub-Pillar names** directly from those recent JDs and official company disclosures (for example: Unilever's Career Portal explicitly names `Planning`, `Procurement`, `Manufacturing & Engineering (Sourcing Units / UMS)`, `Logistics (LOP)`, `Customer Operations`, and `Quality (QMS) / SHE`; Amazon names `Supply Chain Optimization Technologies (SCOT)`, `Amazon Fulfillment Technologies (AFT)`, `Amazon Transportation Services (ATS)`, `Amazon Logistics (AMZL)`; ITC names `India Leaf Tobacco Division (ILTD)`, `e-Choupal`, `Integrated Consumer Goods Manufacturing & Logistics (ICML)`, `Trade Marketing & Distribution (TM&D)`).
+   - **STRICT OFFICIAL SOURCES ONLY**: Every `verification_sources` URL MUST be an official company domain page (`careers.<domain>`, `<domain>/...`, official Annual Report PDF) or an official company ATS/job-board posting (`myworkdayjobs.com`, `greenhouse.io`, `lever.co`, official company LinkedIn/Naukri job listing). NEVER cite third-party blogs, rumor sites, or unverified aggregators!
 2. **Design `5` to `7` Operating Pillars (`organization_pillars`) — ANCHORED STRICTLY IN VERBATIM INTERNAL TEAMS & JOB DESCRIPTIONS**:
    - **NEVER invent generic or poetic AI labels** (like "FMCG Demand & Brand Portfolio Strategy")! Every pillar `name` MUST be anchored directly to **{target_desc}**'s real internal career-portal teams, operating units, or job-requisition business functions!
    - **SOLID, NON-DERIVED PROOF PER PILLAR (MANDATORY)**:
@@ -478,10 +486,10 @@ CRITICAL INSTRUCTIONS:
    - Write `summary` (`1–2 crisp plain-English sentences, <= 230 chars`) telling the clear story of what this person actually does every day at **{target_label}** without dense jargon.
    - Write `manual_toil` and `agentic_impact` (`1 crisp plain-English sentence each, <= 190 chars`) referencing **{target_label}**'s real workflows, assets, facilities, and ERP systems.
    - **STRICT NUMBER GUARDRAIL**: NEVER invent or claim unverified company-specific dollar/rupee/euro savings (like `$50M` or `₹120 Cr`) or internal company KPIs! Keep impact statements strictly qualitative or use defensible generic percentage ranges (e.g., `15%–30% faster cycle time`) and never mention other companies!
-3. **Reuse & Filter the Fixed Pool of Core AI Agents with a 1–2 Line Agent Story (`agents`)**:
-   - Do NOT invent new agent IDs—evaluate each provided `agent_id`:
+3. **Map & Reuse the Fixed Pool of Core AI Agents with Targeted Small Overrides (`agents`)**:
+   - Do NOT invent new agent IDs—map each **{target_label}** use case and JD-derived persona to the closest existing `agent_id` from the 60-agent catalog so its underlying GenArch architecture topology remains maximally relevant:
    - Set `"is_relevant": false` when an agent's physical domain genuinely does NOT apply to **{target_label}** according to `division_operational_profile` (for example, set `false` on `cold_chain_auditor` or `food_waste_esg_copilot` for non-food/non-cold-chain companies like IT/tech, cement, paints, automotive, metals, apparel, or industrial equipment; set `false` on grocery/store-aisle agents like `planogram_merchandising_vision_auditor` or `aisle_aligned_pallet_agent` for B2B enterprises without retail stores; keep at least 60% of agents in this pillar `true`).
-   - Keep `"custom_agent_name": ""` when the canonical agent name already works cleanly, OR provide a crisp `2–4 word` domain agent name (`<= 42 chars`) when domain wording makes it much clearer for **{co}** leaders.
+   - Make only **small, targeted overrides** (`custom_agent_name`, `target_persona_role`) that adapt the mapped agent to **{co}**'s exact persona and terminology without altering its core runtime topology. Keep `"custom_agent_name": ""` when the canonical agent name already fits cleanly, OR provide a crisp `2–4 word` domain agent name (`<= 42 chars`) when domain wording makes it clearer for **{co}** leaders.
    - Write `"division_context"` (`1–2 crisp plain-English sentences, <= 210 chars`) telling the clear story of what this AI agent does for **{target_label}** without inventing unverified dollar figures.
 
 Return ONLY valid JSON matching this exact structure:
@@ -503,6 +511,13 @@ Return ONLY valid JSON matching this exact structure:
     "<agent_id>": {{
       "is_relevant": true,
       "custom_agent_name": "",
+      "ge_live_match": true,
+      "target_persona_role": "Owning corporate persona title",
+      "architecture_steps": [
+        "Signal Ingest: Reads {co} ERP/WMS/telemetry feeds",
+        "Domain Reasoning: Evaluates rules & optimization for task",
+        "Governed Action: Stages 1-click write-back for persona"
+      ],
       "division_context": "1-2 sentence plain-English story of what this AI agent does for {target_label}",
       "hidden_reason": ""
     }}
@@ -553,11 +568,12 @@ def synthesize_enterprise_twin_live(
         "Running live Google Search Grounding + LinkedIn/Naukri/corporate career mining on Gemini 3.1 Pro / 4 Argon",
     )
 
-    # Fetch lightweight Wikipedia + public job titles + live JD excerpts in parallel while preparing Stage 1
-    with ThreadPoolExecutor(max_workers=3) as pre_pool:
+    # Fetch lightweight Wikipedia + recent (<=1 yr) job titles + live JD excerpts + official company sources in parallel
+    with ThreadPoolExecutor(max_workers=4) as pre_pool:
         fut_wp = pre_pool.submit(fetch_wikipedia_company_summary, company_name, division_name)
         fut_jobs = pre_pool.submit(search_public_career_titles, company_name, division_name)
         fut_jds = pre_pool.submit(mine_public_job_descriptions, company_name, division_name)
+        fut_off = pre_pool.submit(mine_official_company_sources, company_name, division_name)
         try:
             wiki_hint = fut_wp.result(timeout=6.0)
         except Exception:
@@ -570,13 +586,17 @@ def synthesize_enterprise_twin_live(
             jd_snippets = fut_jds.result(timeout=6.5)
         except Exception:
             jd_snippets = []
+        try:
+            official_sources = fut_off.result(timeout=6.5)
+        except Exception:
+            official_sources = []
 
     _emit(
         progress_cb,
         20,
         "corporate_research",
         f"Synthesizing bespoke Operating Pillars & career dossier for {target_title}...",
-        "Analyzing annual filings, Supply Chain career teams & live Job Descriptions (JDs) via Google Search",
+        f"Analyzing official sources ({len(official_sources)}) & recent <=1 yr JDs ({len(jd_snippets)}) via Google Search",
     )
 
     dossier, citations, pro_model = _stage1_corporate_and_career_dossier(
@@ -587,6 +607,7 @@ def synthesize_enterprise_twin_live(
         wiki_hint=wiki_hint,
         career_hints=career_hints,
         jd_snippets=jd_snippets,
+        official_sources=official_sources,
     )
 
     canonical_co = dossier.get("canonical_company_name") or wiki_hint.get("canonical_title") or company_name
@@ -750,13 +771,21 @@ def synthesize_enterprise_twin_live(
                 )
 
                 ao_in = merged_agents_map.get(aid) or {}
+                custom_ag_nm = str(ao_in.get("custom_agent_name") or "").strip()
+                ge_match_raw = ao_in.get("ge_live_match")
+                ge_live_match = bool(ge_match_raw) if ge_match_raw is not None else (not bool(custom_ag_nm))
+                arch_steps_raw = ao_in.get("architecture_steps")
+                arch_steps = [str(x).strip() for x in arch_steps_raw[:3]] if isinstance(arch_steps_raw, list) else []
                 agent_relevance[aid] = AgentRelevanceSpec(
                     agent_id=aid,
                     dept_id=d_id,
                     sub_pillar_id=sp_id,
                     canonical_name=agents_cat.get(aid, {}).get("name", aid),
-                    custom_agent_name=str(ao_in.get("custom_agent_name") or "").strip(),
+                    custom_agent_name=custom_ag_nm,
                     is_relevant=bool(ao_in.get("is_relevant", True)),
+                    ge_live_match=ge_live_match,
+                    target_persona_role=str(ao_in.get("target_persona_role") or "").strip(),
+                    architecture_steps=arch_steps,
                     division_context=str(ao_in.get("division_context") or f"Supports {custom_sp_name} across {disp_label}.").strip(),
                     hidden_reason=str(ao_in.get("hidden_reason") or "").strip(),
                 )

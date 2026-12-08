@@ -22,7 +22,10 @@ OUT_HTML = ROOT / "index.html"
 
 
 def extract_embedded_webp_blobs() -> str:
-    """Extract only brand/sparkle blobs from /tmp/cfo_site.html (no abstract flowers/sculptures)."""
+    """Load brand/sparkle blobs from data/embedded_webp_blobs.json or /tmp/cfo_site.html."""
+    saved_blobs = ROOT / "data" / "embedded_webp_blobs.json"
+    if saved_blobs.exists():
+        return saved_blobs.read_text(encoding="utf-8")
     if not CFO_HTML.exists():
         return "{}"
     text = CFO_HTML.read_text(errors="ignore")
@@ -4964,6 +4967,446 @@ def build_html() -> str:
       box-shadow: 0 12px 26px rgba(26, 115, 232, 0.16);
     }
 
+    /* =========================================================================
+       EXECUTIVE BRIEFING SLIDE DECK (#pageBriefing) — OG SUPPLY CHAIN LANGUAGE
+       ========================================================================= */
+    :root {
+      --bf-svg-bg: rgba(10, 16, 29, 0.72);
+      --bf-svg-card: rgba(15, 23, 42, 0.92);
+      --bf-svg-text: #f8fafc;
+      --bf-svg-muted: #94a3b8;
+      --bf-svg-border: rgba(56, 189, 248, 0.28);
+    }
+    html[data-theme="light"] {
+      --bf-svg-bg: #f4f7fc;
+      --bf-svg-card: #ffffff;
+      --bf-svg-text: #0f172a;
+      --bf-svg-muted: #475569;
+      --bf-svg-border: #cbd5e1;
+    }
+    #pageBriefing {
+      padding-top: 76px;
+      padding-bottom: 108px;
+      min-height: 100vh;
+    }
+    .bf-shell {
+      max-width: 1580px;
+      width: 92vw;
+      margin: 0 auto;
+    }
+    .bf-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      backdrop-filter: blur(14px);
+      margin-bottom: 18px;
+    }
+    html[data-theme="light"] .bf-topbar {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    .bf-progress-track {
+      height: 4px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.2);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .bf-progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #4285F4, #a855f7, #00d2ff, #34A853);
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bf-slide-card {
+      background: linear-gradient(150deg, rgba(15, 23, 42, 0.94), rgba(10, 16, 29, 0.98));
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      border-top: 4px solid var(--bf-accent, #38bdf8);
+      border-radius: 24px;
+      padding: clamp(24px, 3.2vw, 42px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+    }
+    html[data-theme="light"] .bf-slide-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid var(--bf-accent, #1a73e8);
+      box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+    }
+    .bf-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 1.05fr);
+      gap: 36px;
+      align-items: center;
+    }
+    @media (max-width: 1080px) {
+      .bf-grid { grid-template-columns: 1fr; }
+    }
+    .bf-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--bf-accent, #38bdf8);
+      margin-bottom: 12px;
+    }
+    .bf-kicker-bar {
+      width: 28px;
+      height: 3.5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #4285F4, #34A853, #FBBC05, #EA4335);
+    }
+    .bf-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.1vw, 46px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: #ffffff;
+      margin: 0 0 14px;
+    }
+    html[data-theme="light"] .bf-title { color: #0f172a; }
+    .bf-lead {
+      font-size: 16.5px;
+      line-height: 1.55;
+      color: #cbd5e1;
+      margin: 0 0 18px;
+      max-width: 58ch;
+    }
+    html[data-theme="light"] .bf-lead { color: #334155; }
+    .bf-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    @media (max-width: 720px) { .bf-kpi-row { grid-template-columns: 1fr; } }
+    .bf-kpi {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(30, 41, 59, 0.68);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .bf-kpi:hover {
+      transform: translateY(-2px);
+      border-color: var(--bf-accent, #38bdf8);
+    }
+    html[data-theme="light"] .bf-kpi {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .bf-kpi b {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--bf-accent, #38bdf8);
+    }
+    .bf-kpi span {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+    html[data-theme="light"] .bf-kpi span { color: #475569; }
+    .bf-details-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #e2e8f0;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+    html[data-theme="light"] .bf-details-toggle {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #1e293b;
+    }
+    .bf-details-drawer {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      gap: 8px;
+    }
+    .bf-details-drawer.open { display: grid; }
+    html[data-theme="light"] .bf-details-drawer {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .bf-points {
+      display: grid;
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    .bf-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 14px;
+      line-height: 1.5;
+      color: #e2e8f0;
+    }
+    html[data-theme="light"] .bf-point {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: #1e293b;
+    }
+    .bf-visual-stage {
+      border-radius: 20px;
+      padding: 18px;
+      background: radial-gradient(circle at 25% 20%, rgba(56, 189, 248, 0.12), rgba(10, 16, 29, 0.96));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      box-shadow: inset 0 0 32px rgba(0, 0, 0, 0.35);
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    html[data-theme="light"] .bf-visual-stage {
+      background: linear-gradient(155deg, #f0f6ff 0%, #ffffff 58%, #f4f7fb 100%);
+      border: 1px solid #cbd5e1;
+      box-shadow: inset 0 0 24px rgba(26, 115, 232, 0.05);
+    }
+    .bf-dock {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 950;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(10, 16, 29, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      max-width: 94vw;
+      overflow-x: auto;
+    }
+    html[data-theme="light"] .bf-dock {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+    }
+    .bf-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: transparent;
+      color: #cbd5e1;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+    html[data-theme="light"] .bf-dot { color: #475569; border-color: #cbd5e1; }
+    .bf-dot.active {
+      background: linear-gradient(135deg, #1a73e8, #7c3aed);
+      color: #ffffff;
+      border-color: transparent;
+      transform: scale(1.1);
+    }
+
+    /* =========================================================================
+       OG WORKFORCE & WORKFLOW CHESSBOARD (#pageDirectory)
+       ========================================================================= */
+    .sc-chess-stage {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    @media (max-width: 1220px) {
+      .sc-chess-stage { flex-direction: column; }
+    }
+    .sc-chess-shell {
+      flex: 1;
+      min-width: 0;
+      border-radius: 20px;
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+    }
+    html[data-theme="light"] .sc-chess-shell {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
+    }
+    .sc-chess-scroll {
+      overflow-x: auto;
+      max-height: 74vh;
+      overflow-y: auto;
+    }
+    .sc-chess-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+    }
+    .sc-chess-table th {
+      position: sticky;
+      top: 0;
+      z-index: 8;
+      background: rgba(11, 17, 32, 0.96);
+      color: #94a3b8;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 10px 6px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+      text-align: center;
+      white-space: nowrap;
+    }
+    html[data-theme="light"] .sc-chess-table th {
+      background: #f8fafc;
+      color: #475569;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .sc-chess-table th.col-role,
+    .sc-chess-table td.col-role {
+      position: sticky;
+      left: 0;
+      z-index: 9;
+      min-width: 270px;
+      max-width: 290px;
+      text-align: left;
+      padding: 8px 14px;
+      background: rgba(11, 17, 32, 0.97);
+      border-right: 1px solid rgba(148, 163, 184, 0.22);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    html[data-theme="light"] .sc-chess-table th.col-role,
+    html[data-theme="light"] .sc-chess-table td.col-role {
+      background: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .sc-chess-table th.col-role { z-index: 12; }
+    .sc-chess-cell {
+      padding: 4px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      text-align: center;
+      cursor: pointer;
+    }
+    html[data-theme="light"] .sc-chess-cell { border-bottom: 1px solid #f1f5f9; }
+    .sc-chess-tile {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 34px;
+      border-radius: 9px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease;
+      position: relative;
+    }
+    .sc-chess-tile.own-agentic {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(168, 85, 247, 0.22));
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #e0f2fe;
+    }
+    html[data-theme="light"] .sc-chess-tile.own-agentic {
+      background: linear-gradient(135deg, rgba(26, 115, 232, 0.12), rgba(124, 58, 237, 0.12));
+      border: 1px solid rgba(26, 115, 232, 0.38);
+      color: #1d4ed8;
+    }
+    .sc-chess-tile.own-agentic.is-crit {
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.25), rgba(168, 85, 247, 0.28));
+      border-color: rgba(244, 63, 94, 0.65);
+      color: #ffe4e6;
+    }
+    html[data-theme="light"] .sc-chess-tile.own-agentic.is-crit {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.14), rgba(249, 115, 22, 0.12));
+      border-color: rgba(225, 29, 72, 0.45);
+      color: #be123c;
+    }
+    .sc-chess-tile.own-system {
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px dashed rgba(148, 163, 184, 0.35);
+      color: #94a3b8;
+    }
+    html[data-theme="light"] .sc-chess-tile.own-system {
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      color: #64748b;
+    }
+    .sc-chess-tile.own-human {
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.48);
+      color: #fde68a;
+    }
+    html[data-theme="light"] .sc-chess-tile.own-human {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #b45309;
+    }
+    .sc-chess-cell:hover .sc-chess-tile {
+      transform: translateY(-2px) scale(1.08);
+      box-shadow: 0 6px 16px rgba(56, 189, 248, 0.28);
+    }
+    .sc-chess-cell.is-open .sc-chess-tile {
+      box-shadow: 0 0 0 2.5px #38bdf8, 0 8px 20px rgba(56, 189, 248, 0.35);
+      transform: scale(1.1);
+    }
+    .sc-chess-drawer {
+      width: 440px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 86px;
+      max-height: calc(100vh - 108px);
+      overflow-y: auto;
+      border-radius: 20px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-top: 4px solid #38bdf8;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    html[data-theme="light"] .sc-chess-drawer {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid #1a73e8;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.1);
+    }
+    @media (max-width: 1220px) {
+      .sc-chess-drawer { width: 100%; position: static; max-height: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -5004,25 +5447,18 @@ def build_html() -> str:
       </div>
 
       <div class="nav-dropdown-wrap" style="position:relative;">
-        <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'personas')">Personas (29) ▾</button>
+        <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'personas')">Personas (60) ▾</button>
         <div class="nav-quick-menu" id="navPersonasQuickMenu"></div>
       </div>
 
       <div class="nav-dropdown-wrap" style="position:relative;">
-        <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'agents')">Agents (35) ▾</button>
+        <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'agents')">Agents (60) ▾</button>
         <div class="nav-quick-menu" id="navAgentsQuickMenu"></div>
       </div>
 
-      <a href="agent_testing_and_video_playbook.html" class="nav-pill-btn" style="background:rgba(52,211,153,0.15); color:#34d399; border-color:rgba(52,211,153,0.35); text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
-        <span>🟢</span>
-        <span style="font-weight:700;">Playbook (25 Live in GE)</span>
-      </a>
       <button type="button" class="nav-pill-btn" onclick="openPeriodicTablePage('all', null, true)">Periodic Table</button>
       <button type="button" class="nav-pill-btn" onclick="openMindMapPage('all', null, true)">Mind Map</button>
-      <button type="button" id="glossaryNavBtn" class="nav-pill-btn" onclick="openAbbreviationGlossaryModal()" title="View full expansions of all supply chain acronyms (SCOT, CBAM, TM&D, OTIF, etc.)" style="background:rgba(56,189,248,0.12); color:#0284c7; border-color:rgba(56,189,248,0.4); display:inline-flex; align-items:center; gap:6px;">
-        <span>📖</span>
-        <span style="font-weight:700;">Full Form Glossary</span>
-      </button>
+      <button type="button" class="nav-pill-btn twin-studio-pill" onclick="openTwinStudioEntry(event)" title="Portal Studio / Switch Enterprise Twin" aria-label="Portal Studio">⇄</button>
       <button type="button" id="themeToggleBtn" class="nav-pill-btn theme-toggle-btn" onclick="togglePortalTheme()" title="Switch between Light and Dark Theme">
         <span id="themeToggleIcon">☀️</span>
         <span id="themeToggleLabel">Light Theme</span>
@@ -5055,12 +5491,16 @@ def build_html() -> str:
         </h1>
 
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
-          <button type="button" class="hero-cta-btn" onclick="goToOrgChart()">
+          <button type="button" class="hero-cta-btn" onclick="openBriefingSlide(0, true, event)">
+            <span>✦ Start Briefing</span>
+            <span>&rarr;</span>
+          </button>
+          <button type="button" class="hero-cta-btn secondary-hero-btn" onclick="goToOrgChart()">
             <span>Explore 6 SCOR Pillars</span>
             <span>&darr;</span>
           </button>
-          <button type="button" class="hero-cta-btn secondary-hero-btn" style="background:rgba(19,27,43,0.9); color:#f1f5f9; border:1px solid rgba(255,255,255,0.16);" onclick="openPersonasDirectoryPage('all', '', true, 'agents')">
-            <span>Browse Personas &amp; Agents &rarr;</span>
+          <button type="button" class="hero-cta-btn secondary-hero-btn" onclick="openPersonasDirectoryPage('all', '', true, 'personas')">
+            <span>Workforce Chessboard &amp; Agents &rarr;</span>
           </button>
         </div>
 
@@ -5245,6 +5685,13 @@ def build_html() -> str:
   </main>
 
   <!-- =========================================================================
+       PAGE 9: EXECUTIVE BRIEFING SLIDE JOURNEY (16 ANIMATED SLIDES)
+       ========================================================================= -->
+  <main id="pageBriefing" class="page-view">
+    <div id="briefingPageContent" class="bf-shell"></div>
+  </main>
+
+  <!-- =========================================================================
        ENTERPRISE TWIN MODAL (AUTONOMOUS CLIENT ADAPTATION & PREVIEW SWITCHER)
        ========================================================================= -->
   <div id="enterpriseTwinModal" class="modal-overlay" style="display:none; position:fixed; inset:0; z-index:99999; background:rgba(2,6,18,0.85); backdrop-filter:blur(16px); align-items:center; justify-content:center; padding:20px;">
@@ -5426,6 +5873,7 @@ def build_html() -> str:
       <button type="button" class="switch-pill" style="border-color:rgba(16,185,129,0.45); color:#6ee7b7;" onclick="openMindMapPage('all', null, true)">🧠 Neural Mind Map</button>
       <a href="periodic_table.html" class="switch-pill" style="border-color:rgba(56,189,248,0.35); color:#bae6fd;">Standalone Periodic Table ↗</a>
       <a href="mind_map.html" class="switch-pill" style="border-color:rgba(16,185,129,0.35); color:#a7f3d0;">Standalone Mind Map ↗</a>
+      <button type="button" id="glossaryFooterBtn" class="switch-pill" onclick="openAbbreviationGlossaryModal()" title="View full expansions of all supply chain acronyms (SCOT, CBAM, TM&D, OTIF, etc.)" style="border-color:rgba(56,189,248,0.4); color:#38bdf8;">📖 Full Form Glossary</button>
     </div>
   </footer>
 
@@ -10177,11 +10625,297 @@ def build_html() -> str:
       }).join('');
     }
 
+    let currentDirPersonaView = 'chessboard'; // 'chessboard' | 'cards'
+    let activeChessCellKey = null;
+    let chessShowValueMap = false;
+
+    function buildPersonaChessCells(p) {
+      const dept = DEPARTMENTS[p.deptId] || {};
+      const dil = Array.isArray(p.dayInLife) ? p.dayInLife : [];
+      const agIds = Array.isArray(p.agentIds) ? p.agentIds : [];
+      const allAg = [...agIds, ...(typeof UNIVERSAL_AGENT_IDS !== 'undefined' ? UNIVERSAL_AGENT_IDS : [])];
+      const cells = [];
+
+      // W01 - W04: Core Day-in-Life Agentic Workflows
+      for (let i = 0; i < 4; i++) {
+        const step = dil[i] || {};
+        const aid = step.agentId || agIds[i % Math.max(1, agIds.length)] || p.primaryAgentId;
+        const ag = AGENTS[aid] || {};
+        cells.push({
+          code: 'W0' + (i + 1),
+          title: step.task || (ag.name ? ag.name + ' Workflow' : 'Operational Signal Triage'),
+          own: 'agentic',
+          prio: i < 2 ? 'crit' : 'high',
+          agentId: aid,
+          agentName: ag.name || 'Gemini AI Agent',
+          before: step.before || 'Manual ERP/WMS spreadsheet reconciliation and email escalation across shifts.',
+          after: step.after || 'Autonomous Gemini agent detects exceptions in real time and stages 1-click write-back.',
+          beforeStat: step.toilDuration || step.toilTime || 'Manual lag',
+          afterStat: step.afterDuration || step.afterTime || '<60s sync',
+          sor: (dept.systems || ['SAP S/4HANA', 'WMS / TMS'])[i % 2] || 'SAP S/4HANA',
+          levers: [
+            { k: 'Productivity', v: i === 0 ? '4.5 hrs/wk' : '2.8 hrs/wk', s: 'Planner toil freed' },
+            { k: 'Flow & Capital', v: i === 0 ? '18% faster' : '12% faster', s: 'Cycle-time compression' },
+            { k: 'Risk & Leakage', v: i === 1 ? '65% fewer' : '40% fewer', s: 'Exception & SLA misses' },
+            { k: 'Revenue Recovery', v: i === 0 ? '+1.8% OTIF' : '—', s: i === 0 ? 'Stockout & fill protection' : 'Not primary lever' }
+          ]
+        });
+      }
+
+      // W05 - W08: Assigned Domain & Universal Agent Copilots
+      for (let i = 0; i < 4; i++) {
+        const aid = allAg[i % Math.max(1, allAg.length)] || p.primaryAgentId;
+        const ag = AGENTS[aid] || {};
+        cells.push({
+          code: 'W0' + (i + 5),
+          title: (ag.name || 'Copilot') + ' — Exception Resolution',
+          own: 'agentic',
+          prio: i === 0 ? 'crit' : 'med',
+          agentId: aid,
+          agentName: ag.name || 'Gemini AI Agent',
+          before: ag.problem ? ag.problem : 'Cross-functional handoff delays between planning, plant, and logistics teams.',
+          after: ag.solution ? ag.solution : 'Continuous multi-agent orchestration grounded in BigQuery & Cloud Spanner Digital Twin.',
+          beforeStat: 'Multi-tab triage',
+          afterStat: 'Autonomous brief',
+          sor: 'BigQuery + Spanner Twin',
+          levers: [
+            { k: 'Productivity', v: '2.2 hrs/wk', s: 'Automated synthesis' },
+            { k: 'Flow & Capital', v: '14% buffer opt.', s: 'Working capital release' },
+            { k: 'Risk & Leakage', v: '—', s: 'Not primary lever' },
+            { k: 'Revenue Recovery', v: '+1.2% margin', s: 'Protected fulfillment' }
+          ]
+        });
+      }
+
+      // W09 - W10: System of Record Ledgers
+      const sysTitles = ['ERP / WMS Master Ledger Sync', 'EDI / ASN Partner Transmission'];
+      for (let i = 0; i < 2; i++) {
+        cells.push({
+          code: i === 0 ? 'W09' : 'W10',
+          title: sysTitles[i],
+          own: 'system',
+          prio: 'base',
+          agentId: p.primaryAgentId,
+          agentName: 'System of Record (SAP / WMS)',
+          before: 'Deterministic transaction posting inside incumbent ERP, WMS, and TMS.',
+          after: 'Remains unchanged as the authoritative System of Record — agents read & propose write-backs safely.',
+          beforeStat: 'Deterministic',
+          afterStat: 'API Governed',
+          sor: 'SAP S/4HANA / Manhattan / OTM',
+          levers: [
+            { k: 'Productivity', v: '—', s: 'Core ledger' },
+            { k: 'Flow & Capital', v: '—', s: 'Core ledger' },
+            { k: 'Risk & Leakage', v: '100% Audit', s: 'Apigee & IAM guardrails' },
+            { k: 'Revenue Recovery', v: '—', s: 'Core ledger' }
+          ]
+        });
+      }
+
+      // W11 - W12: Human Sign-Off Gates
+      const gateTitles = ['Commercial & Financial Sign-Off Gate', 'Safety, Quality & Compliance Release'];
+      for (let i = 0; i < 2; i++) {
+        cells.push({
+          code: i === 0 ? 'W11' : 'W12',
+          title: gateTitles[i],
+          own: 'human',
+          prio: 'gate',
+          agentId: p.primaryAgentId,
+          agentName: 'Human Accountability Gate',
+          before: 'Manual packet assembly followed by executive approval.',
+          after: 'Stays 100% with ' + p.name + ' (' + p.role + ') — AI prepares the 1-click evidence brief.',
+          beforeStat: 'Human Gate',
+          afterStat: '1-Click Approve',
+          sor: 'Gemini Enterprise Approval Card',
+          levers: [
+            { k: 'Productivity', v: '85% prep saved', s: 'Brief pre-assembled' },
+            { k: 'Flow & Capital', v: '—', s: 'Human judgment' },
+            { k: 'Risk & Leakage', v: 'Zero unverified', s: 'Human-in-the-loop' },
+            { k: 'Revenue Recovery', v: '—', s: 'Human judgment' }
+          ]
+        });
+      }
+      return cells;
+    }
+
+    function selectChessCell(cellKey) {
+      activeChessCellKey = cellKey;
+      document.querySelectorAll('.sc-chess-cell.is-open').forEach(el => el.classList.remove('is-open'));
+      const activeEl = document.querySelector(`.sc-chess-cell[data-cell-key="${cellKey}"]`);
+      if (activeEl) activeEl.classList.add('is-open');
+      renderChessDrawer(cellKey);
+    }
+
+    function toggleChessValueMap() {
+      chessShowValueMap = !chessShowValueMap;
+      const grid = document.getElementById('dirPersonaGridEl');
+      if (grid) {
+        grid.innerHTML = renderDirectoryCardsHtml(currentDirDeptFilter, currentDirSearch, currentDirMode);
+        if (activeChessCellKey) selectChessCell(activeChessCellKey);
+      }
+    }
+
+    function renderChessDrawer(cellKey) {
+      const drawer = document.getElementById('scChessDrawer');
+      if (!drawer || !cellKey) return;
+      const [pid, wIdxStr] = cellKey.split('::');
+      const p = PERSONAS[pid];
+      if (!p) return;
+      const dept = DEPARTMENTS[p.deptId] || {};
+      const cells = buildPersonaChessCells(p);
+      const cell = cells[parseInt(wIdxStr, 10) || 0] || cells[0];
+      const ag = AGENTS[cell.agentId] || {};
+
+      const ownBadge = cell.own === 'agentic'
+        ? `<span style="padding:4px 10px; border-radius:999px; font-size:11px; font-weight:800; background:rgba(56,189,248,0.16); color:#38bdf8; border:1px solid rgba(56,189,248,0.4);">✦ GEMINI AGENTIC</span>`
+        : cell.own === 'human'
+          ? `<span style="padding:4px 10px; border-radius:999px; font-size:11px; font-weight:800; background:rgba(245,158,11,0.18); color:#f59e0b; border:1px solid rgba(245,158,11,0.45);">👤 HUMAN SIGN-OFF GATE</span>`
+          : `<span style="padding:4px 10px; border-radius:999px; font-size:11px; font-weight:800; background:rgba(148,163,184,0.16); color:#94a3b8; border:1px solid rgba(148,163,184,0.35);">⚙ SYSTEM OF RECORD</span>`;
+
+      drawer.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+          <span style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:${dept.color || '#38bdf8'};">${dept.scorBadge || dept.name} · ${cell.code}</span>
+          ${ownBadge}
+        </div>
+        <h3 style="font-family:var(--font-display); font-size:19px; font-weight:800; color:var(--text-primary); margin:0 0 4px;">${cell.title}</h3>
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom:14px;">
+          ${p.icon || '👤'} <strong>${p.name}</strong> · ${p.role}
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px;">
+          ${cell.levers.map((lv, idx) => {
+            const dots = ['#1a73e8', '#10b981', '#e11d48', '#f59e0b'];
+            return `
+              <div style="padding:10px; border-radius:12px; background:rgba(148,163,184,0.08); border:1px solid rgba(148,163,184,0.18);">
+                <div style="display:flex; align-items:center; gap:6px; font-size:11px; font-weight:700; color:var(--text-secondary);">
+                  <span style="width:7px; height:7px; border-radius:50%; background:${dots[idx]};"></span>
+                  <span>${lv.k}</span>
+                </div>
+                <div style="font-family:var(--font-display); font-size:15px; font-weight:800; color:var(--text-primary); margin-top:4px;">${lv.v}</div>
+                <div style="font-size:10.5px; color:var(--text-muted); margin-top:2px;">${lv.s}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        <div style="padding:12px; border-radius:12px; background:rgba(244,63,94,0.08); border:1px solid rgba(244,63,94,0.28); border-left:4px solid #f43f5e; margin-bottom:10px;">
+          <div style="font-size:10.5px; font-weight:800; text-transform:uppercase; color:#f43f5e; margin-bottom:4px;">✕ How It Runs Today (${cell.beforeStat})</div>
+          <div style="font-size:12.5px; line-height:1.45; color:var(--text-primary);">${cell.before}</div>
+        </div>
+
+        <div style="padding:12px; border-radius:12px; background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.28); border-left:4px solid #10b981; margin-bottom:14px;">
+          <div style="font-size:10.5px; font-weight:800; text-transform:uppercase; color:#10b981; margin-bottom:4px;">✦ With ${cell.agentName} (${cell.afterStat})</div>
+          <div style="font-size:12.5px; line-height:1.45; color:var(--text-primary);">${cell.after}</div>
+        </div>
+
+        <div style="font-size:11.5px; color:var(--text-secondary); margin-bottom:14px;">
+          <strong>System of Record:</strong> ${cell.sor}
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <button type="button" class="hero-cta-btn" style="width:100%; justify-content:center; padding:10px 14px; font-size:13px;" onclick="openPersonaPage('${p.id}', true, event)">
+            👤 Open Full Persona Journey (${p.name}) &rarr;
+          </button>
+          ${ag && ag.id ? `
+            <button type="button" class="switch-pill" style="width:100%; justify-content:center; padding:9px 14px; font-size:12.5px; font-weight:700; border-color:rgba(99,102,241,0.45); color:#818cf8;" onclick="openAgentPage('${ag.id}', true, event)">
+              ✦ Open Linked Agent: ${ag.name} &rarr;
+            </button>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderPersonaChessboardHtml(list) {
+      if (!list.length) {
+        return `<div style="padding:40px; text-align:center; color:var(--text-secondary);">No personas match your filter.</div>`;
+      }
+      if (!activeChessCellKey || !list.some(p => activeChessCellKey.startsWith(p.id + '::'))) {
+        activeChessCellKey = `${list[0].id}::0`;
+      }
+      const cols = ['W01','W02','W03','W04','W05','W06','W07','W08','W09','W10','W11','W12'];
+      const colHints = ['Signal','Triaging','Plan/Sync','Exception','Domain AI','Copilot','Twin Mesh','War Room','ERP Sync','EDI/ASN','Fin Gate','Safety Gate'];
+      const rowsHtml = list.map(p => {
+        const dept = DEPARTMENTS[p.deptId] || {};
+        const cells = buildPersonaChessCells(p);
+        return `
+          <tr>
+            <td class="col-role">
+              <div style="display:flex; align-items:center; gap:10px; cursor:pointer;" onclick="openPersonaPage('${p.id}', true, event)">
+                <span style="width:30px; height:30px; border-radius:50%; background:${dept.color || '#1a73e8'}22; border:1.5px solid ${dept.color || '#1a73e8'}; display:inline-flex; align-items:center; justify-content:center; font-size:14px; flex-shrink:0;">${p.icon || '👤'}</span>
+                <div style="min-width:0;">
+                  <div style="font-size:12.5px; font-weight:800; color:var(--text-primary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${p.name}</div>
+                  <div style="font-size:10.5px; color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${dept.scorBadge || ''} · ${p.timeSaved || '75% faster'}</div>
+                </div>
+              </div>
+            </td>
+            ${cells.map((c, idx) => {
+              const key = `${p.id}::${idx}`;
+              const isOpen = key === activeChessCellKey;
+              const cls = c.own === 'agentic' ? (c.prio === 'crit' ? 'own-agentic is-crit' : 'own-agentic') : (c.own === 'human' ? 'own-human' : 'own-system');
+              const label = chessShowValueMap ? (c.own === 'agentic' ? (c.prio === 'crit' ? 'P1' : 'AI') : (c.own === 'human' ? '👤' : 'ERP')) : c.code;
+              return `
+                <td class="sc-chess-cell ${isOpen ? 'is-open' : ''}" data-cell-key="${key}" title="${p.name} · ${c.title}" onclick="selectChessCell('${key}')">
+                  <span class="sc-chess-tile ${cls}">${label}</span>
+                </td>
+              `;
+            }).join('')}
+          </tr>
+        `;
+      }).join('');
+
+      setTimeout(() => { if (activeChessCellKey) renderChessDrawer(activeChessCellKey); }, 0);
+
+      return `
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+          <div style="display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--text-secondary); align-items:center;">
+            <span><strong style="color:#f43f5e;">■</strong> Priority-1 Agentic</span>
+            <span><strong style="color:#38bdf8;">■</strong> Gemini Agentic</span>
+            <span><strong style="color:#94a3b8;">□</strong> System of Record</span>
+            <span><strong style="color:#f59e0b;">■</strong> Human Sign-Off Gate</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <button type="button" class="switch-pill ${chessShowValueMap ? 'active' : ''}" onclick="toggleChessValueMap()" style="font-size:12px;">
+              ${chessShowValueMap ? '✦ Showing Priority / Ownership Map' : '📊 Toggle Value & Priority Map'}
+            </button>
+          </div>
+        </div>
+        <div class="sc-chess-stage">
+          <div class="sc-chess-shell">
+            <div class="sc-chess-scroll">
+              <table class="sc-chess-table">
+                <thead>
+                  <tr>
+                    <th class="col-role">SUPPLY CHAIN PERSONA (${list.length} ROLES × 12 WORKFLOWS = ${list.length * 12} CELLS)</th>
+                    ${cols.map((c, i) => `<th title="${colHints[i]}">${c}<br><span style="font-weight:500; opacity:0.75; font-size:9px;">${colHints[i]}</span></th>`).join('')}
+                  </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+              </table>
+            </div>
+          </div>
+          <aside class="sc-chess-drawer" id="scChessDrawer"></aside>
+        </div>
+      `;
+    }
+
     function filterDirectoryLive(val) {
       currentDirSearch = val || '';
       const grid = document.getElementById('dirPersonaGridEl');
       if (grid) {
-        grid.innerHTML = renderDirectoryCardsHtml(currentDirDeptFilter, currentDirSearch, currentDirMode);
+        if (currentDirMode === 'personas' && currentDirPersonaView === 'chessboard') {
+          const q = (currentDirSearch || '').trim().toLowerCase();
+          const list = Object.values(PERSONAS).filter(p => {
+            if (currentDirDeptFilter !== 'all' && p.deptId !== currentDirDeptFilter) return false;
+            if (q) {
+              const dept = DEPARTMENTS[p.deptId];
+              const hay = `${p.name} ${p.role} ${dept ? dept.name : ''}`.toLowerCase();
+              if (!hay.includes(q)) return false;
+            }
+            return true;
+          });
+          grid.innerHTML = renderPersonaChessboardHtml(list);
+        } else {
+          grid.innerHTML = renderDirectoryCardsHtml(currentDirDeptFilter, currentDirSearch, currentDirMode);
+        }
       }
     }
 
@@ -10200,26 +10934,52 @@ def build_html() -> str:
 
       const transClass = getPageTransitionClass(ev, null);
       const container = document.getElementById('directoryPageContent');
+      const totalPersonas = Object.keys(PERSONAS).length;
+      const totalAgents = Object.keys(AGENTS).length;
+      const isChess = currentDirMode === 'personas' && currentDirPersonaView === 'chessboard';
+
+      const q = (currentDirSearch || '').trim().toLowerCase();
+      const filteredPersonas = Object.values(PERSONAS).filter(p => {
+        if (currentDirDeptFilter !== 'all' && p.deptId !== currentDirDeptFilter) return false;
+        if (q) {
+          const dept = DEPARTMENTS[p.deptId];
+          const hay = `${p.name} ${p.role} ${dept ? dept.name : ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
       container.innerHTML = `
         <div class="${transClass}">
           <div class="back-bar">
-            <button type="button" class="back-btn" onclick="goToOrgChart()">
-              <span>&larr;</span>
-              <span>Back to 6 SCOR Pillars</span>
-            </button>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="back-btn" onclick="goToOrgChart()">
+                <span>&larr;</span>
+                <span>Back to 6 SCOR Pillars</span>
+              </button>
+              <button type="button" class="switch-pill" style="border-color:rgba(56,189,248,0.45); color:#38bdf8;" onclick="openBriefingSlide(6, true, event)">
+                ✦ Back to Briefing Slides
+              </button>
+            </div>
 
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
               <button type="button"
-                      class="switch-pill ${currentDirMode === 'personas' ? 'active' : ''}"
-                      style="${currentDirMode === 'personas' ? 'background:#d97706; color:#ffffff; border-color:#d97706; font-weight:800;' : ''}"
-                      onclick="openPersonasDirectoryPage(currentDirDeptFilter === 'universal' ? 'all' : currentDirDeptFilter, currentDirSearch, false, 'personas', event)">
-                👤 Human Personas (29)
+                      class="switch-pill ${currentDirMode === 'personas' && currentDirPersonaView === 'chessboard' ? 'active' : ''}"
+                      style="${currentDirMode === 'personas' && currentDirPersonaView === 'chessboard' ? 'background:#1a73e8; color:#ffffff; border-color:#1a73e8; font-weight:800;' : ''}"
+                      onclick="currentDirPersonaView='chessboard'; openPersonasDirectoryPage(currentDirDeptFilter === 'universal' ? 'all' : currentDirDeptFilter, currentDirSearch, false, 'personas', event)">
+                ♟️ Workforce Chessboard (${totalPersonas} × 12)
+              </button>
+              <button type="button"
+                      class="switch-pill ${currentDirMode === 'personas' && currentDirPersonaView === 'cards' ? 'active' : ''}"
+                      style="${currentDirMode === 'personas' && currentDirPersonaView === 'cards' ? 'background:#d97706; color:#ffffff; border-color:#d97706; font-weight:800;' : ''}"
+                      onclick="currentDirPersonaView='cards'; openPersonasDirectoryPage(currentDirDeptFilter === 'universal' ? 'all' : currentDirDeptFilter, currentDirSearch, false, 'personas', event)">
+                👤 Persona Cards (${totalPersonas})
               </button>
               <button type="button"
                       class="switch-pill ${currentDirMode === 'agents' ? 'active' : ''}"
                       style="${currentDirMode === 'agents' ? 'background:#4f46e5; color:#ffffff; border-color:#4f46e5; font-weight:800;' : ''}"
                       onclick="openPersonasDirectoryPage(currentDirDeptFilter, currentDirSearch, false, 'agents', event)">
-                ✦ AI Agents (35)
+                ✦ AI Agents (${totalAgents})
               </button>
             </div>
           </div>
@@ -10227,10 +10987,12 @@ def build_html() -> str:
           <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:18px;">
             <div>
               <h1 style="font-family:var(--font-display); font-size:clamp(26px, 2.8vw, 34px); font-weight:800; color:var(--text-primary); margin:0;">
-                ${currentDirMode === 'agents' ? '✦ 35 Supply Chain AI Agents' : '👤 29 Supply Chain Human Personas'}
+                ${currentDirMode === 'agents' ? `✦ ${totalAgents} Supply Chain AI Agents` : (isChess ? `♟️ ${totalPersonas} Personas × 12 Workflows Chessboard` : `👤 ${totalPersonas} Supply Chain Human Personas`)}
               </h1>
               <p style="font-size:14.5px; color:var(--text-secondary); margin:4px 0 0;">
-                Click any ${currentDirMode === 'agents' ? 'AI agent to view its workflow diagram & demo video' : 'persona to view their daily Red vs. Green journey'}.
+                ${currentDirMode === 'agents'
+                  ? 'Click any AI agent to view its workflow diagram & demo video.'
+                  : (isChess ? 'Click any workflow cell to inspect its 4-lever value, Red vs. Green shift, and linked Persona or AI Agent.' : 'Click any persona to view their daily Red vs. Green journey.')}
               </p>
             </div>
           </div>
@@ -10249,7 +11011,7 @@ def build_html() -> str:
                       class="switch-pill ${currentDirDeptFilter === 'all' ? 'active' : ''}"
                       style="${currentDirDeptFilter === 'all' ? 'background:#1a73e8; color:#ffffff; border-color:#1a73e8; font-weight:700;' : ''}"
                       onclick="openPersonasDirectoryPage('all', currentDirSearch, false, currentDirMode, event)">
-                All (${currentDirMode === 'agents' ? '35' : '29'})
+                All (${currentDirMode === 'agents' ? totalAgents : totalPersonas})
               </button>
               ${currentDirMode === 'agents' ? `
                 <button type="button"
@@ -10275,8 +11037,8 @@ def build_html() -> str:
             </div>
           </div>
 
-          <div id="dirPersonaGridEl" class="dir-persona-grid" style="grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px;">
-            ${renderDirectoryCardsHtml(currentDirDeptFilter, currentDirSearch, currentDirMode)}
+          <div id="dirPersonaGridEl" class="${isChess ? '' : 'dir-persona-grid'}" style="${isChess ? '' : 'grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px;'}">
+            ${isChess ? renderPersonaChessboardHtml(filteredPersonas) : renderDirectoryCardsHtml(currentDirDeptFilter, currentDirSearch, currentDirMode)}
           </div>
         </div>
       `;
@@ -11470,6 +12232,663 @@ def build_html() -> str:
     }
 
     /* =========================================================================
+       EXECUTIVE BRIEFING SLIDE DECK (16 SLIDES IN OG SUPPLY CHAIN DESIGN)
+       ========================================================================= */
+    let currentBriefingIdx = 0;
+    let briefingSwissFortified = false;
+    let briefingPillarActive = 'demand_sop';
+    let briefingSurfaceActive = 0;
+
+    function buildBriefingSvg(kind) {
+      const bg = 'var(--bf-svg-bg)';
+      const card = 'var(--bf-svg-card)';
+      const txt = 'var(--bf-svg-text)';
+      const mut = 'var(--bf-svg-muted)';
+      const bdr = 'var(--bf-svg-border)';
+
+      if (kind === 'corridor') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <defs>
+              <linearGradient id="bfCorrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#1a73e8"/><stop offset="50%" stop-color="#a855f7"/><stop offset="100%" stop-color="#10b981"/>
+              </linearGradient>
+            </defs>
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <path d="M 62 160 C 145 70, 225 250, 310 155 C 385 75, 445 190, 502 155" fill="none" stroke="url(#bfCorrGrad)" stroke-width="4" stroke-dasharray="8 6">
+              <animate attributeName="stroke-dashoffset" from="56" to="0" dur="2.2s" repeatCount="indefinite"/>
+            </path>
+            <circle r="6" fill="#1a73e8"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 62 160 C 145 70, 225 250, 310 155 C 385 75, 445 190, 502 155"/></circle>
+            <circle r="5" fill="#10b981"><animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite" path="M 62 160 C 145 70, 225 250, 310 155 C 385 75, 445 190, 502 155"/></circle>
+            ${[
+              {x:62, y:160, ico:'🏭', lbl:'PLAN & MAKE', c:'#1a73e8'},
+              {x:176, y:126, ico:'🚢', lbl:'OCEAN PORT', c:'#6366f1'},
+              {x:310, y:155, ico:'✈️', lbl:'AIR CARGO', c:'#9333ea'},
+              {x:408, y:132, ico:'🚆', lbl:'RAIL / DC', c:'#d97706'},
+              {x:502, y:155, ico:'🚚', lbl:'OTIF DELIVER', c:'#059669'}
+            ].map((n, idx) => `
+              <g transform="translate(${n.x}, ${n.y})">
+                <circle r="24" fill="${card}" stroke="${n.c}" stroke-width="2.5">
+                  <animate attributeName="r" values="23;26;23" dur="${2.2 + idx*0.25}s" repeatCount="indefinite"/>
+                </circle>
+                <text y="6" text-anchor="middle" font-size="18">${n.ico}</text>
+                <text y="42" text-anchor="middle" font-size="9.5" font-weight="800" fill="${n.c}" font-family="JetBrains Mono, monospace">${n.lbl}</text>
+              </g>
+            `).join('')}
+            <text x="280" y="286" text-anchor="middle" font-size="10.5" font-weight="700" fill="${mut}" font-family="JetBrains Mono, monospace">LIVE GEMINI DIGITAL TWIN · CONTINUOUS MULTI-MODAL TELEMETRY</text>
+          </svg>`;
+      }
+      if (kind === 'capital') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${[
+              {x:48, h:170, c:'#e11d48', lbl:'Static Safety Stock', val:'$142M'},
+              {x:178, h:130, c:'#d97706', lbl:'Freight & Detention', val:'$58M'},
+              {x:308, h:108, c:'#9333ea', lbl:'Stockout & Promo Leak', val:'$39M'},
+              {x:438, h:194, c:'#059669', lbl:'Unlocked EBITDA', val:'+$239M'}
+            ].map(b => `
+              <g>
+                <rect x="${b.x}" y="${248 - b.h}" width="76" height="${b.h}" rx="10" fill="${b.c}26" stroke="${b.c}" stroke-width="2.2">
+                  <animate attributeName="height" from="24" to="${b.h}" dur="0.9s" fill="freeze"/>
+                  <animate attributeName="y" from="224" to="${248 - b.h}" dur="0.9s" fill="freeze"/>
+                </rect>
+                <text x="${b.x+38}" y="${238 - b.h}" text-anchor="middle" font-size="13" font-weight="800" fill="${b.c}" font-family="JetBrains Mono, monospace">${b.val}</text>
+                <text x="${b.x+38}" y="270" text-anchor="middle" font-size="9.5" font-weight="700" fill="${txt}">${b.lbl}</text>
+              </g>
+            `).join('')}
+            <path d="M 86 82 Q 275 18 476 52" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5">
+              <animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.6s" repeatCount="indefinite"/>
+            </path>
+            <circle r="5" fill="#059669"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 86 82 Q 275 18 476 52"/></circle>
+          </svg>`;
+      }
+      if (kind === 'flows') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${[
+              {y:82, c:'#1a73e8', lbl:'FLOW 1 · PHYSICAL MATERIAL (PLAN → DELIVER)', dir:'M 55 82 L 505 82'},
+              {y:162, c:'#9333ea', lbl:'FLOW 2 · DEMAND & SIGNAL TELEMETRY (POS ◀── PLANT)', dir:'M 505 162 L 55 162'},
+              {y:242, c:'#059669', lbl:'FLOW 3 · WORKING CAPITAL & CASH VELOCITY (◀──▶)', dir:'M 55 242 L 505 242'}
+            ].map((f, i) => `
+              <g>
+                <text x="55" y="${f.y - 16}" font-size="10.5" font-weight="800" fill="${f.c}" font-family="JetBrains Mono, monospace">${f.lbl}</text>
+                <line x1="55" y1="${f.y}" x2="505" y2="${f.y}" stroke="${f.c}33" stroke-width="5" stroke-linecap="round"/>
+                <line x1="55" y1="${f.y}" x2="505" y2="${f.y}" stroke="${f.c}" stroke-width="3" stroke-dasharray="10 12">
+                  <animate attributeName="stroke-dashoffset" from="${i===1?0:44}" to="${i===1?44:0}" dur="1.4s" repeatCount="indefinite"/>
+                </line>
+                <circle r="6" fill="${card}" stroke="${f.c}" stroke-width="3">
+                  <animateMotion dur="${2.2 + i*0.3}s" repeatCount="indefinite" path="${f.dir}"/>
+                </circle>
+              </g>
+            `).join('')}
+          </svg>`;
+      }
+      if (kind === 'swiss') {
+        const isFort = briefingSwissFortified;
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${isFort ? '#10b981' : '#e11d48'}"/>
+            ${['01 PLAN','02 SOURCE','03 MAKE','04 DELIVER'].map((lbl, idx) => {
+              const x = 110 + idx * 105;
+              const holeY = isFort ? (110 + (idx % 2) * 85) : 162;
+              return `
+                <g>
+                  <rect x="${x}" y="58" width="52" height="205" rx="12" fill="${isFort ? 'rgba(16,185,129,0.16)' : 'rgba(225,29,72,0.14)'}" stroke="${isFort ? '#059669' : '#e11d48'}" stroke-width="2"/>
+                  <circle cx="${x+26}" cy="${holeY}" r="16" fill="${card}" stroke="${isFort ? '#10b981' : '#e11d48'}" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  ${isFort ? `<circle cx="${x+26}" cy="162" r="14" fill="#059669"><animate attributeName="r" values="12;16;12" dur="1.8s" repeatCount="indefinite"/></circle><text x="${x+26}" y="166" text-anchor="middle" font-size="12" fill="#fff">✦</text>` : ''}
+                  <text x="${x+26}" y="284" text-anchor="middle" font-size="9.5" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${lbl}</text>
+                </g>`;
+            }).join('')}
+            ${isFort
+              ? `<path d="M 38 162 L 122 162" stroke="#059669" stroke-width="4" stroke-linecap="round"/><circle r="6" fill="#d97706"><animateMotion dur="1.4s" repeatCount="indefinite" path="M 38 162 L 122 162"/></circle><text x="280" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#059669" font-family="JetBrains Mono, monospace">🛡 SHOCK INTERCEPTED AT PILLAR 01 — ZERO EBITDA LEAKAGE</text>`
+              : `<line x1="38" y1="162" x2="522" y2="162" stroke="#e11d48" stroke-width="3.5" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="0.9s" repeatCount="indefinite"/></line><circle r="6" fill="#e11d48"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 38 162 L 522 162"/></circle><text x="280" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#e11d48" font-family="JetBrains Mono, monospace">⚠ ALIGNED SILO HOLES — DISRUPTION PROPAGATES TO MARGIN</text>`
+            }
+          </svg>`;
+      }
+      if (kind === 'squeeze') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <path d="M 54 240 Q 260 210 500 54" fill="none" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+            <path d="M 54 240 Q 280 228 500 205" fill="none" stroke="${mut}" stroke-width="3" stroke-dasharray="7 5"/>
+            <path d="M 54 240 Q 265 182 500 62" fill="none" stroke="#059669" stroke-width="3.5" stroke-dasharray="10 6">
+              <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.4s" repeatCount="indefinite"/>
+            </path>
+            <circle r="6" fill="#e11d48"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 54 240 Q 260 210 500 54"/></circle>
+            <circle r="6" fill="#059669"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M 54 240 Q 265 182 500 62"/></circle>
+            <text x="485" y="44" text-anchor="end" font-size="10.5" font-weight="800" fill="#e11d48" font-family="JetBrains Mono, monospace">SIGNAL COMPLEXITY (+340%)</text>
+            <text x="485" y="192" text-anchor="end" font-size="10.5" font-weight="800" fill="${mut}" font-family="JetBrains Mono, monospace">MANUAL SPREADSHEET CAPACITY</text>
+            <text x="280" y="286" text-anchor="middle" font-size="10.5" font-weight="800" fill="#059669" font-family="JetBrains Mono, monospace">✦ GEMINI AGENTS CLOSE THE EXECUTION GAP IN REAL TIME</text>
+          </svg>`;
+      }
+      if (kind === 'plug') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${['SAP S/4HANA','ORACLE OTM','MANHATTAN WMS','BLUE YONDER'].map((sys, idx) => `
+              <rect x="${38 + idx*126}" y="226" width="110" height="44" rx="10" fill="${card}" stroke="${bdr}" stroke-width="1.5"/>
+              <text x="${93 + idx*126}" y="252" text-anchor="middle" font-size="10" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${sys}</text>
+              <line x1="${93 + idx*126}" y1="226" x2="280" y2="152" stroke="#1a73e8" stroke-width="2.2" stroke-dasharray="5 5">
+                <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.3s" repeatCount="indefinite"/>
+              </line>
+              <circle r="4" fill="#9333ea"><animateMotion dur="${1.6+idx*0.2}s" repeatCount="indefinite" path="M ${93 + idx*126} 226 L 280 152"/></circle>
+            `).join('')}
+            <circle cx="280" cy="122" r="46" fill="${card}" stroke="#9333ea" stroke-width="3">
+              <animate attributeName="r" values="44;49;44" dur="2.4s" repeatCount="indefinite"/>
+            </circle>
+            <text x="280" y="118" text-anchor="middle" font-size="22" fill="#9333ea">✦</text>
+            <text x="280" y="138" text-anchor="middle" font-size="10" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">GEMINI AGENT PLUG</text>
+          </svg>`;
+      }
+      if (kind === 'mesh') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${[0,1,2,3,4,5].map(i => {
+              const ang = (i * 60 - 90) * Math.PI / 180;
+              const cx = 280 + Math.cos(ang) * 145;
+              const cy = 160 + Math.sin(ang) * 95;
+              const cols = ['#1a73e8','#9333ea','#f97316','#0891b2','#059669','#e11d48'];
+              const lbls = ['PLAN','SOURCE','MAKE','FULFILL','DELIVER','RETURN'];
+              return `
+                <line x1="280" y1="160" x2="${cx}" y2="${cy}" stroke="${cols[i]}" stroke-width="2.5" stroke-dasharray="6 5">
+                  <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.4s" repeatCount="indefinite"/>
+                </line>
+                <circle r="4.5" fill="${cols[i]}"><animateMotion dur="${1.8+i*0.2}s" repeatCount="indefinite" path="M 280 160 L ${cx} ${cy}"/></circle>
+                <circle cx="${cx}" cy="${cy}" r="28" fill="${card}" stroke="${cols[i]}" stroke-width="2.5"/>
+                <text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="9.5" font-weight="800" fill="${cols[i]}" font-family="JetBrains Mono, monospace">${lbls[i]}</text>`;
+            }).join('')}
+            <circle cx="280" cy="160" r="38" fill="${card}" stroke="#1a73e8" stroke-width="3">
+              <animate attributeName="r" values="36;41;36" dur="2.2s" repeatCount="indefinite"/>
+            </circle>
+            <text x="280" y="156" text-anchor="middle" font-size="11" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">60 ROLES</text>
+            <text x="280" y="172" text-anchor="middle" font-size="10" font-weight="800" fill="#1a73e8" font-family="JetBrains Mono, monospace">60 AGENTS</text>
+          </svg>`;
+      }
+      if (kind === 'demo_cad') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <rect x="38" y="48" width="230" height="220" rx="14" fill="${card}" stroke="#0891b2" stroke-width="2"/>
+            <text x="54" y="72" font-size="10.5" font-weight="800" fill="#0891b2" font-family="JetBrains Mono, monospace">3D CUBEMASTER LIFO STUDIO</text>
+            ${[0,1,2,3].map(i => `
+              <rect x="${56 + i*48}" y="${110 + (i%2)*28}" width="40" height="${90 - (i%2)*28}" rx="6" fill="#0891b226" stroke="#0891b2" stroke-width="1.8">
+                <animate attributeName="opacity" values="0.65;1;0.65" dur="${1.5+i*0.3}s" repeatCount="indefinite"/>
+              </rect>
+            `).join('')}
+            <rect x="292" y="48" width="230" height="220" rx="14" fill="${card}" stroke="#1a73e8" stroke-width="2"/>
+            <text x="308" y="72" font-size="10.5" font-weight="800" fill="#1a73e8" font-family="JetBrains Mono, monospace">BIGQUERY + SPANNER TWIN</text>
+            <path d="M 314 195 L 368 150 L 424 170 L 494 105" fill="none" stroke="#10b981" stroke-width="3.5" stroke-linecap="round"/>
+            <circle r="5.5" fill="#1a73e8"><animateMotion dur="2s" repeatCount="indefinite" path="M 314 195 L 368 150 L 424 170 L 494 105"/></circle>
+            <text x="407" y="242" text-anchor="middle" font-size="10" font-weight="700" fill="${mut}" font-family="JetBrains Mono, monospace">149 TABLES · 25 LIVE IN GE</text>
+          </svg>`;
+      }
+      if (kind === 'builder_tiers') {
+        const tiers = [
+          {x:36, c:'#059669', pct:'30%', t:'COPILOTS', s:'Gemini Enterprise Studio'},
+          {x:202, c:'#1a73e8', pct:'30%', t:'WORKFLOWS', s:'Event-Driven Orchestration'},
+          {x:368, c:'#9333ea', pct:'40%', t:'SOLVERS', s:'Vertex ADK + OR-Tools'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${tiers.map((tr, i) => `
+              <rect x="${tr.x}" y="52" width="154" height="196" rx="14" fill="${card}" stroke="${tr.c}" stroke-width="2"/>
+              <text x="${tr.x+77}" y="94" text-anchor="middle" font-size="28" font-weight="800" fill="${tr.c}" font-family="JetBrains Mono, monospace">${tr.pct}</text>
+              <text x="${tr.x+77}" y="130" text-anchor="middle" font-size="12" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${tr.t}</text>
+              <text x="${tr.x+77}" y="154" text-anchor="middle" font-size="10" fill="${mut}">${tr.s}</text>
+              <circle cx="${tr.x+77}" cy="206" r="14" fill="${tr.c}22" stroke="${tr.c}" stroke-width="2">
+                <animate attributeName="r" values="12;16;12" dur="${1.8+i*0.3}s" repeatCount="indefinite"/>
+              </circle>
+              <text x="${tr.x+77}" y="210" text-anchor="middle" font-size="11" fill="${tr.c}">✦</text>
+            `).join('')}
+            <text x="280" y="280" text-anchor="middle" font-size="10.5" font-weight="800" fill="${mut}" font-family="JetBrains Mono, monospace">PURPOSE-BUILT EXECUTION · UNIFIED IDENTITY & A2UI OUTPUT</text>
+          </svg>`;
+      }
+      if (kind === 'gcp_5lane') {
+        const lanes = [
+          {x:30, c:'#1a73e8', t:'01 USERS', s:'Gemini / Cockpit'},
+          {x:134, c:'#9333ea', t:'02 ENGINE', s:'Vertex ADK'},
+          {x:238, c:'#0891b2', t:'03 TWIN', s:'BQ + Spanner'},
+          {x:342, c:'#d97706', t:'04 PLANT', s:'GDC Edge'},
+          {x:446, c:'#059669', t:'05 ERP', s:'Apigee MCP'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <line x1="72" y1="160" x2="488" y2="160" stroke="#1a73e8" stroke-width="3" stroke-dasharray="6 5">
+              <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.2s" repeatCount="indefinite"/>
+            </line>
+            <circle r="6" fill="#10b981"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 72 160 L 488 160"/></circle>
+            ${lanes.map(l => `
+              <rect x="${l.x}" y="72" width="84" height="176" rx="12" fill="${card}" stroke="${l.c}" stroke-width="2"/>
+              <text x="${l.x+42}" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="${l.c}" font-family="JetBrains Mono, monospace">${l.t}</text>
+              <text x="${l.x+42}" y="220" text-anchor="middle" font-size="9.5" font-weight="700" fill="${txt}">${l.s}</text>
+            `).join('')}
+          </svg>`;
+      }
+      if (kind === 'model_plot') {
+        const pts = [
+          {x:440, y:76, r:20, c:'#9333ea', lbl:'Gemini 3.1 Pro'},
+          {x:295, y:142, r:18, c:'#1a73e8', lbl:'Gemini 3.8 Flash'},
+          {x:165, y:205, r:15, c:'#059669', lbl:'Flash-Lite'},
+          {x:105, y:236, r:14, c:'#d97706', lbl:'Gemma Edge'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <line x1="60" y1="264" x2="510" y2="264" stroke="${mut}" stroke-width="1.5"/>
+            <line x1="60" y1="44" x2="60" y2="264" stroke="${mut}" stroke-width="1.5"/>
+            <text x="285" y="288" text-anchor="middle" font-size="10" font-weight="800" fill="${mut}" font-family="JetBrains Mono, monospace">REASONING DEPTH &amp; MULTI-STEP PLANNING →</text>
+            ${pts.map((p, i) => `
+              <circle cx="${p.x}" cy="${p.y}" r="${p.r}" fill="${p.c}26" stroke="${p.c}" stroke-width="2.5">
+                <animate attributeName="r" values="${p.r-2};${p.r+3};${p.r-2}" dur="${2+i*0.3}s" repeatCount="indefinite"/>
+              </circle>
+              <text x="${p.x}" y="${p.y - p.r - 8}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${p.c}" font-family="JetBrains Mono, monospace">${p.lbl}</text>
+            `).join('')}
+          </svg>`;
+      }
+      if (kind === 'gov_8gate') {
+        const gates = ['01 IAM','02 REGISTRY','03 MODEL ARMOR','04 CLOUD DLP','05 VPC-SC','06 APIGEE MCP','07 HUMAN GATE','08 AUDIT LOG'];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${gates.map((g, i) => {
+              const col = i % 2;
+              const row = Math.floor(i / 2);
+              const x = 42 + col * 246;
+              const y = 44 + row * 62;
+              return `
+                <rect x="${x}" y="${y}" width="230" height="46" rx="10" fill="${card}" stroke="#e11d48" stroke-width="1.8"/>
+                <text x="${x+16}" y="${y+27}" font-size="11" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${g}</text>
+                <circle cx="${x+208}" cy="${y+23}" r="5" fill="#10b981">
+                  <animate attributeName="opacity" values="0.3;1;0.3" dur="${1.1+i*0.18}s" repeatCount="indefinite"/>
+                </circle>`;
+            }).join('')}
+          </svg>`;
+      }
+      if (kind === 'surfaces_4') {
+        const boxes = [
+          {x:40, y:44, c:'#1a73e8', t:'Gemini Enterprise Chat', s:'Conversational Q&A'},
+          {x:290, y:44, c:'#059669', t:'CSCO Control Tower', s:'Live A2UI Visuals'},
+          {x:40, y:172, c:'#9333ea', t:'Embedded SAP / WMS', s:'In-Flow Sidecar'},
+          {x:290, y:172, c:'#d97706', t:'05:30 Morning Digest', s:'Pre-Shift Briefs'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${boxes.map((b, i) => `
+              <rect x="${b.x}" y="${b.y}" width="230" height="106" rx="14" fill="${card}" stroke="${b.c}" stroke-width="${briefingSurfaceActive === i ? '3.5' : '1.8'}"/>
+              <text x="${b.x+18}" y="${b.y+42}" font-size="13" font-weight="800" fill="${b.c}">${b.t}</text>
+              <text x="${b.x+18}" y="${b.y+66}" font-size="11" fill="${mut}">${b.s}</text>
+              <circle cx="${b.x+204}" cy="${b.y+28}" r="5" fill="${b.c}"><animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/></circle>
+            `).join('')}
+          </svg>`;
+      }
+      if (kind === 'resilience_towers') {
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            <rect x="44" y="44" width="215" height="232" rx="14" fill="${card}" stroke="#e11d48" stroke-width="2"/>
+            <text x="151" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#e11d48" font-family="JetBrains Mono, monospace">UNBRACED SILO STACK</text>
+            ${[0,1,2,3].map(i => `<rect x="${76 + (i%2)*10}" y="${96 + i*40}" width="142" height="28" rx="6" fill="rgba(225,29,72,0.14)" stroke="#e11d48"/>`).join('')}
+            <rect x="301" y="44" width="215" height="232" rx="14" fill="${card}" stroke="#059669" stroke-width="2"/>
+            <text x="408" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#059669" font-family="JetBrains Mono, monospace">FORTIFIED 60-AGENT MESH</text>
+            ${[0,1,2,3].map(i => `<rect x="336" y="${96 + i*40}" width="144" height="28" rx="6" fill="rgba(16,185,129,0.16)" stroke="#059669"/>`).join('')}
+            <line x1="336" y1="96" x2="480" y2="244" stroke="#1a73e8" stroke-width="2.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+            <line x1="480" y1="96" x2="336" y2="244" stroke="#1a73e8" stroke-width="2.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+          </svg>`;
+      }
+      if (kind === 'case_proof') {
+        const cases = [
+          {y:44, c:'#1a73e8', co:'GE APPLIANCES', res:'800+ AI Agents Deployed · Autonomous Supply & Field Dispatch'},
+          {y:116, c:'#059669', co:'UNILEVER', res:'104-Week Horizon Demand Sensing & Forecast Automation'},
+          {y:188, c:'#d97706', co:'THE HOME DEPOT', res:'Real-Time Store & DC Replenishment Optimization'},
+          {y:252, c:'#9333ea', co:'FM LOGISTIC', res:'Warehouse & Transport Control Tower AI'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${cases.map((cs, i) => `
+              <rect x="36" y="${cs.y}" width="488" height="54" rx="12" fill="${card}" stroke="${cs.c}" stroke-width="2"/>
+              <text x="54" y="${cs.y+23}" font-size="11.5" font-weight="800" fill="${cs.c}" font-family="JetBrains Mono, monospace">${cs.co}</text>
+              <text x="54" y="${cs.y+41}" font-size="11.5" font-weight="600" fill="${txt}">${cs.res}</text>
+              <circle cx="502" cy="${cs.y+27}" r="5" fill="${cs.c}"><animate attributeName="opacity" values="0.35;1;0.35" dur="${1.4+i*0.2}s" repeatCount="indefinite"/></circle>
+            `).join('')}
+          </svg>`;
+      }
+      if (kind === 'ai_stack') {
+        const layers = [
+          {lbl:'06 · Gemini Enterprise & Control Tower', c:'#1a73e8'},
+          {lbl:'05 · Vertex AI Agent Engine (ADK & A2A)', c:'#9333ea'},
+          {lbl:'04 · Gemini 3.1 Pro & Gemini 3.8 Flash', c:'#059669'},
+          {lbl:'03 · BigQuery + Cloud Spanner + AlloyDB Twin', c:'#d97706'},
+          {lbl:'02 · Apigee MCP + OR-Tools + Google Maps', c:'#e11d48'},
+          {lbl:'01 · AI Hypercomputer & Ironwood TPUs', c:'#6366f1'}
+        ];
+        return `
+          <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+            <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+            ${layers.map((l, idx) => `
+              <rect x="44" y="${36 + idx*42}" width="472" height="32" rx="9" fill="${card}" stroke="${l.c}" stroke-width="1.8"/>
+              <text x="64" y="${56 + idx*42}" font-size="11.5" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${l.lbl}</text>
+              <circle cx="496" cy="${52 + idx*42}" r="4.5" fill="${l.c}">
+                <animate attributeName="opacity" values="0.3;1;0.3" dur="${1.4 + idx*0.2}s" repeatCount="indefinite"/>
+              </circle>
+            `).join('')}
+          </svg>`;
+      }
+      return `
+        <svg viewBox="0 0 560 320" style="width:100%; height:auto; display:block;">
+          <rect x="12" y="16" width="536" height="288" rx="18" fill="${bg}" stroke="${bdr}"/>
+          <path d="M 52 252 C 180 242, 310 175, 502 58" fill="none" stroke="#059669" stroke-width="4.5" stroke-linecap="round"/>
+          <circle r="7" fill="#1a73e8" stroke="#fff" stroke-width="2">
+            <animateMotion dur="2.8s" repeatCount="indefinite" path="M 52 252 C 180 242, 310 175, 502 58"/>
+          </circle>
+          ${[
+            {x:52, y:252, lbl:'DAY 1 · TWIN'},
+            {x:220, y:214, lbl:'DAY 30 · PILOT'},
+            {x:368, y:142, lbl:'DAY 60 · 3 PILLARS'},
+            {x:502, y:58, lbl:'DAY 100 · MESH'}
+          ].map(p => `
+            <circle cx="${p.x}" cy="${p.y}" r="6" fill="#059669"/>
+            <text x="${p.x}" y="${p.y + 22}" text-anchor="middle" font-size="9.5" font-weight="800" fill="${txt}" font-family="JetBrains Mono, monospace">${p.lbl}</text>
+          `).join('')}
+        </svg>`;
+    }
+
+    const BRIEFING_SLIDES = [
+      { num:'00', kicker:'EXECUTIVE OVERVIEW // GEMINI ENTERPRISE', title:'Do more with the Supply Chain you already own.', lead:'Your ERP, WMS, and TMS stay intact as the system of record. Gemini Enterprise AI Agents seal execution blind spots across every shift.', accent:'#1a73e8', svg:'corridor', interactive:'pillar_cockpit',
+        kpis:[{b:'6 SCOR',s:'End-to-End Pillars'},{b:'60 Roles',s:'Workforce Chessboard'},{b:'60 Agents',s:'Google ADK & Gemini'}],
+        points:['Select any SCOR pillar below to inspect a live Gemini prompt.','Every write-back passes through governed human-in-the-loop approval gates.'],
+        ctaLabel:'Explore 60×12 Persona Chessboard →', ctaAction:"openPersonasDirectoryPage('all', '', true, 'personas', event)" },
+      { num:'01', kicker:'THE CAPITAL & MARGIN REALITY', title:'Global supply chains run at massive scale with zero margin for blind spots.', lead:'Across a $5.0B Cost of Goods Sold (COGS) enterprise, hundreds of millions sit trapped in static buffers, freight leakage, and spreadsheet lag.', accent:'#e11d48', svg:'capital',
+        kpis:[{b:'$142M',s:'Static Buffer Exposure'},{b:'$58M',s:'Freight & Demurrage Leak'},{b:'70–85%',s:'Manual Toil Reducible'}],
+        points:['Spreadsheet latency turns localized port, weather, or supplier shocks directly into lost EBITDA.','Agentic orchestration compresses 4–11 days of triage into sub-minute action briefs.'] },
+      { num:'02', kicker:'SIX VALUE FLOWS & OPERATIONAL LEAKS', title:'Six linked SCOR pillars — yet every handoff still runs on spreadsheets.', lead:'Physical Material moves downstream, Demand Signals move upstream, and Working Capital cycles continuously across all 6 pillars.', accent:'#1a73e8', svg:'flows',
+        kpis:[{b:'Flow 1',s:'Physical Material (Plan → Deliver)'},{b:'Flow 2',s:'Demand & POS Telemetry'},{b:'Flow 3',s:'Working Capital & Cash'}],
+        points:['Click into the 6 SCOR Pillars or 60-Persona Chessboard to trace every handoff.','4 Universal Control Tower agents synchronize all 6 pillars on one Digital Twin.'],
+        ctaLabel:'Open 6 SCOR Pillars →', ctaAction:'goToOrgChart()' },
+      { num:'03', kicker:'DEFENSE-IN-DEPTH // SWISS CHEESE BARRIERS', title:'A supply chain failure is never a single miss.', lead:'It is the quiet alignment of blind spots across disconnected Plan, Source, Make, and Deliver silos. Toggle below to see how agents seal the barrier.', accent:'#d97706', svg:'swiss', interactive:'swiss_toggle',
+        kpis:[{b:'4 Silos',s:'Aligned Latent Gaps'},{b:'<60s',s:'Agentic Shock Intercept'},{b:'1-Click',s:'Governed Execution'}],
+        points:['Baseline: A port or weather shock slips through forecast lag and rigid plant schedules.','Fortified: Autonomous Gemini agents intercept the anomaly at Pillar 01 before margin leaks.'] },
+      { num:'04', kicker:'THE EXECUTION SQUEEZE', title:'Signal complexity compounds faster than planners can reconcile.', lead:'SKU proliferation, tighter On-Time In-Full (OTIF) fines, and sub-tier volatility keep rising while teams lose hours exporting CSVs.', accent:'#f97316', svg:'squeeze',
+        kpis:[{b:'+340%',s:'Signal & SKU Complexity'},{b:'68%',s:'Week Lost to Data Wrangling'},{b:'24/7',s:'Autonomous Signal Triage'}],
+        points:['Planners make commercial trade-off decisions — not manual VLOOKUPs across ERP tabs.','Gemini agents monitor POS, AIS, ADS-B, and EDI streams continuously.'] },
+      { num:'05', kicker:'ARCHITECTURAL REQUISITES // COEXISTENCE', title:'AI Agents seal the gaps — without ripping out SAP, Oracle, or Manhattan.', lead:'Four engineering principles govern every agent: Surgical Focus, Event-Driven Trigger, Digital Twin Context, and Governed Control.', accent:'#9333ea', svg:'plug',
+        kpis:[{b:'Focus',s:'Targets exact seam leaks'},{b:'Trigger',s:'24/7 POS, GPS & EDI events'},{b:'Control',s:'Zero unverified write-backs'}],
+        points:['Incumbent ERP, WMS, and TMS remain the deterministic System of Record.','Agents read via Apigee/MCP, compute with OR-Tools & Gemini, and stage 1-click write-backs.'] },
+      { num:'06', kicker:'ONE AGENT TO MANY // WORKFORCE SCALE', title:'Multiply one flagship workflow across all 60 Supply Chain Personas.', lead:'Every role from Demand Forecaster to Fleet Dispatcher gains dedicated AI copilots mapped on our 60×12 Workforce Chessboard.', accent:'#059669', svg:'mesh',
+        kpis:[{b:'720',s:'Mapped Persona Workflows'},{b:'60',s:'Supply Chain Personas'},{b:'4',s:'Universal Core Agents'}],
+        points:['Every cell on the OG Persona Chessboard links directly to its Persona Journey and AI Agent.','Human sign-off gates stay explicitly with your leaders.'],
+        ctaLabel:'Open 60×12 Persona Chessboard →', ctaAction:"openPersonasDirectoryPage('all', '', true, 'personas', event)" },
+      { num:'07', kicker:'INTERACTIVE DEMO STAGE', title:'Step straight into live CAD simulators, ADK agents & video demos.', lead:'Explore 60 Supply Chain agents with interactive 3D load consolidation, multi-modal corridor maps, and live BigQuery + Spanner Digital Twin data.', accent:'#0891b2', svg:'demo_cad',
+        kpis:[{b:'25 Live',s:'Agents in Gemini Enterprise'},{b:'149',s:'BigQuery Twin Tables'},{b:'60s',s:'Interactive CAD & Video'}],
+        points:['Jump directly into the Periodic Table of Agents, Neural Mind Map, or Live Agent Directory.','Every agent blueprint includes architecture topology, ADK sub-agents, and demo data.'],
+        ctaLabel:'Launch Periodic Table of Agents →', ctaAction:"openPeriodicTablePage('all', null, true)" },
+      { num:'08', kicker:'AGENT EXECUTION ENGINE // PURPOSE-BUILT', title:'Conversational copilots, event-driven workflows, and OR-Tools solvers.', lead:'Match execution architecture to operational complexity: Gemini Enterprise for rapid Q&A, governed workflows for approvals, and Vertex AI ADK + OR-Tools for stochastic optimization.', accent:'#6366f1', svg:'builder_tiers',
+        kpis:[{b:'30%',s:'Gemini Enterprise Copilots'},{b:'30%',s:'Event-Driven Workflows'},{b:'40%',s:'Vertex ADK + OR-Tools'}],
+        points:['Every agent shares unified identity, governance, and A2UI visual card rendering.','Deterministic math (MEIO, VRP, Finite Scheduling) runs in OR-Tools — never guessed by an LLM.'] },
+      { num:'09', kicker:'GOOGLE CLOUD ARCHITECTURE', title:'Governed across Google Cloud, Plant Edge, and Multi-Cloud.', lead:'A five-lane topology connecting BigQuery, Cloud Spanner Graph, AlloyDB pgvector, Vertex AI Agent Engine, and Apigee Integration Connectors.', accent:'#1a73e8', svg:'gcp_5lane',
+        kpis:[{b:'BigQuery',s:'Enterprise Data & GIS Twin'},{b:'Spanner',s:'Sub-50ms ATP & Graph'},{b:'Apigee',s:'SAP / WMS / TMS Gateways'}],
+        points:['Supports Google Distributed Cloud (GDC) at manufacturing plant edge and BigQuery Omni across clouds.','Full lineage from raw EDI/telemetry signal to executive recommendation.'],
+        ctaLabel:'View Reference Architecture →', ctaAction:'openArchitecturePage(true, event)' },
+      { num:'10', kicker:'MODEL CHOICE // RIGHT MODEL PER TASK', title:'Optimize reasoning depth, latency, and cost across the 60-agent fleet.', lead:'Route complex S&OP trade-offs to Gemini 3.1 Pro, high-speed multimodal vision to Gemini 3.8 Flash, and plant-floor edge inference to Gemma.', accent:'#9333ea', svg:'model_plot',
+        kpis:[{b:'Gemini 3.1 Pro',s:'Deep S&OP & War Room'},{b:'Gemini 3.8 Flash',s:'Vision, OCR & Fast Triage'},{b:'Gemma',s:'Plant Edge & Offline'}],
+        points:['Intelligent model routing optimizes inference cost while preserving frontier reasoning.','Sub-second multimodal inspection on warehouse and production line streams.'] },
+      { num:'11', kicker:'GOVERNANCE & GUARDRAILS', title:'Every Supply Chain agent is known, bounded, watched, and accountable.', lead:'Eight deterministic checkpoints protect every action: Cloud IAM, Agent Registry, Model Armor, Cloud DLP, VPC-SC, Apigee MCP, Human Sign-Off, and Audit Logs.', accent:'#e11d48', svg:'gov_8gate',
+        kpis:[{b:'8 Gates',s:'Zero-Trust Control Lane'},{b:'Model Armor',s:'Prompt & Injection Shield'},{b:'100% Audit',s:'Immutable Action Ledger'}],
+        points:['Agents cannot execute unapproved PO releases, carrier awards, or safety overrides.','Every recommendation carries full data provenance and confidence intervals.'] },
+      { num:'12', kicker:'WHERE PEOPLE MEET THE AGENT', title:'One governed agent, built once, meets teams on every surface.', lead:'Interact via Gemini Enterprise Chat, the CSCO Control Tower Cockpit, embedded inside SAP/WMS screens, or via 05:30 AM autonomous exception briefs.', accent:'#059669', svg:'surfaces_4', interactive:'surface_switcher',
+        kpis:[{b:'Gemini Chat',s:'Natural-language Q&A'},{b:'Control Tower',s:'Live A2UI Visual Cards'},{b:'05:30 Brief',s:'Pre-shift Exception Digest'}],
+        points:['Zero context switching: planners stay in their operational flow.','Consistent A2UI visual charts and copy-ready tables across every channel.'] },
+      { num:'13', kicker:'STRUCTURAL RESILIENCE', title:'Replace brittle silo stacks with a fortified 60-agent supply chain mesh.', lead:'Unbraced functional silos collapse under correlated shocks. A connected agentic mesh absorbs demand spikes, port closures, and supplier outages.', accent:'#0891b2', svg:'resilience_towers',
+        kpis:[{b:'Unbraced',s:'Cascading Silo Failures'},{b:'Fortified',s:'Cross-Pillar A2A Mesh'},{b:'24/7',s:'Autonomous Rebalancing'}],
+        points:['Universal War Room Orchestrator coordinates Plan, Source, Make, and Deliver simultaneously.','Live what-if simulation evaluates cost vs. service trade-offs in seconds.'] },
+      { num:'14', kicker:'PROOF & REAL CASE STUDIES', title:'Verified enterprise supply chain deployments in production.', lead:'Proven across global leaders running Google Cloud AI, BigQuery, Vertex AI, and Google Maps Platform at scale.', accent:'#1a73e8', svg:'case_proof',
+        kpis:[{b:'800+ Agents',s:'GE Appliances Production'},{b:'104 Weeks',s:'Unilever Demand Horizon'},{b:'Global',s:'Home Depot & FM Logistic'}],
+        points:['Real-time demand sensing, autonomous carrier dispatch, and warehouse optimization in live operations.','Built on the same Vertex AI Agent Engine & BigQuery patterns powering this portal.'] },
+      { num:'15', kicker:'WHY GOOGLE CLOUD // FULL AI STACK', title:'First-party innovation across all 6 layers of the enterprise AI stack.', lead:'From Ironwood Tensor Processing Units (TPUs) and AI Hypercomputer to Gemini 3.1 Pro, Vertex AI Agent Engine, and Gemini Enterprise.', accent:'#6366f1', svg:'ai_stack',
+        kpis:[{b:'6 Layers',s:'100% First-Party Stack'},{b:'OR-Tools',s:'Deterministic Math Solvers'},{b:'Google Maps',s:'Live Fleet & Yard Telemetry'}],
+        points:['Uniquely combines Gemini reasoning, OR-Tools optimization, WeatherNext, and Google Maps Platform.','Enterprise-grade data residency, VPC-SC isolation, and zero customer data training.'] },
+      { num:'16', kicker:'100 DAYS TO PROOF OF VALUE', title:'Compounding value from Day 1 Twin to full 60-persona mesh.', lead:'Launch your first high-ROI pillar in 30 days, expand across 3 SCOR pillars by Day 60, and scale across the full Office of the CSCO by Day 100.', accent:'#059669', svg:'pov_curve',
+        kpis:[{b:'Days 1–30',s:'Digital Twin + 1st Pilot'},{b:'Days 31–60',s:'3 SCOR Pillars Live'},{b:'Days 61–100',s:'Full 60-Persona Mesh'}],
+        points:['Start with the highest-payback workflows flagged in Priority-1 on the Workforce Chessboard.','Continue exploring the interactive OG Supply Chain portal below.'],
+        ctaLabel:'Explore 60×12 Persona Chessboard →', ctaAction:"openPersonasDirectoryPage('all', '', true, 'personas', event)" }
+    ];
+
+    function renderPillarCockpitHtml() {
+      const depts = Object.values(DEPARTMENTS);
+      const activeDept = DEPARTMENTS[briefingPillarActive] || depts[0];
+      const samplePid = (activeDept.personaIds || [])[0];
+      const sampleP = PERSONAS[samplePid] || Object.values(PERSONAS)[0];
+      const sampleAg = AGENTS[sampleP.primaryAgentId] || Object.values(AGENTS)[0];
+      return `
+        <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+          ${depts.map(d => `
+            <button type="button" class="switch-pill ${d.id === activeDept.id ? 'active' : ''}"
+                    style="font-size:11.5px; padding:5px 11px; ${d.id === activeDept.id ? `background:${d.color}; color:#fff; border-color:${d.color};` : ''}"
+                    onclick="setBriefingPillar('${d.id}')">
+              ${d.scorBadge || d.name}
+            </button>
+          `).join('')}
+        </div>
+        <div style="padding:14px 16px; border-radius:14px; background:${activeDept.color}12; border:1px solid ${activeDept.color}44; border-left:4px solid ${activeDept.color};">
+          <div style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:${activeDept.color}; margin-bottom:5px;">
+            ${activeDept.scorBadge || activeDept.name} · ${sampleP.name.toUpperCase()} · ${sampleAg.name.toUpperCase()}
+          </div>
+          <div style="font-size:14.5px; font-weight:600; color:var(--text-primary); line-height:1.45;">
+            "${sampleAg.samplePrompt || sampleAg.tagline || activeDept.tagline}"
+          </div>
+        </div>`;
+    }
+
+    function renderSwissToggleHtml() {
+      return `
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="switch-pill ${!briefingSwissFortified ? 'active' : ''}"
+                  style="${!briefingSwissFortified ? 'background:#e11d48; color:#fff; border-color:#e11d48;' : ''}"
+                  onclick="if(briefingSwissFortified) toggleBriefingSwiss()">
+            ⚠ Baseline: 4 Aligned Silo Gaps
+          </button>
+          <button type="button" class="switch-pill ${briefingSwissFortified ? 'active' : ''}"
+                  style="${briefingSwissFortified ? 'background:#059669; color:#fff; border-color:#059669;' : ''}"
+                  onclick="if(!briefingSwissFortified) toggleBriefingSwiss()">
+            🛡 Fortified: Autonomous Agents
+          </button>
+        </div>`;
+    }
+
+    function renderSurfaceSwitcherHtml() {
+      const surfs = ['💬 Gemini Enterprise Chat', '📊 CSCO Control Tower', '⚙ Embedded in SAP / WMS', '🌅 05:30 Morning Digest'];
+      const descs = [
+        'Ask plain-English supply chain questions and receive grounded A2UI charts & copy-ready tables.',
+        'Live multi-modal telemetry across Ocean, Air, Rail, Yard, and Plant OEE.',
+        'Contextual AI sidecar inside SAP S/4HANA, Manhattan WMS, and Oracle OTM.',
+        'Autonomous pre-shift exception brief waiting before the morning S&OP huddle.'
+      ];
+      return `
+        <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+          ${surfs.map((lbl, i) => `
+            <button type="button" class="switch-pill ${briefingSurfaceActive === i ? 'active' : ''}"
+                    style="font-size:11.5px; padding:5px 11px; ${briefingSurfaceActive === i ? 'background:#059669; color:#fff; border-color:#059669;' : ''}"
+                    onclick="setBriefingSurface(${i})">${lbl}</button>
+          `).join('')}
+        </div>
+        <div style="padding:12px 14px; border-radius:12px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.35); border-left:4px solid #059669; font-size:13.5px; font-weight:600; color:var(--text-primary);">
+          ${descs[briefingSurfaceActive]}
+        </div>`;
+    }
+
+    function setBriefingPillar(deptId) {
+      briefingPillarActive = deptId;
+      const box = document.getElementById('bfPillarCockpit');
+      if (box) { box.innerHTML = renderPillarCockpitHtml(); return; }
+      renderBriefingSlide(currentBriefingIdx);
+    }
+
+    function toggleBriefingSwiss() {
+      briefingSwissFortified = !briefingSwissFortified;
+      const box = document.getElementById('bfSwissToggle');
+      const svgBox = document.getElementById('bfVisualSvgWrap');
+      if (box && svgBox) {
+        box.innerHTML = renderSwissToggleHtml();
+        svgBox.innerHTML = buildBriefingSvg('swiss');
+        return;
+      }
+      renderBriefingSlide(currentBriefingIdx);
+    }
+
+    function setBriefingSurface(idx) {
+      briefingSurfaceActive = idx;
+      const box = document.getElementById('bfSurfaceSwitcher');
+      const svgBox = document.getElementById('bfVisualSvgWrap');
+      if (box && svgBox) {
+        box.innerHTML = renderSurfaceSwitcherHtml();
+        svgBox.innerHTML = buildBriefingSvg('surfaces_4');
+        return;
+      }
+      renderBriefingSlide(currentBriefingIdx);
+    }
+
+    function toggleBriefingDetails() {
+      const dr = document.getElementById('bfDetailsDrawer');
+      const btn = document.getElementById('bfDetailsBtn');
+      if (!dr || !btn) return;
+      const open = dr.classList.toggle('open');
+      btn.textContent = open ? '▴ Hide Key Takeaways' : '▾ View Key Takeaways & Evidence';
+    }
+
+    function renderBriefingSlide(idx) {
+      const s = BRIEFING_SLIDES[idx] || BRIEFING_SLIDES[0];
+      const pct = Math.round(((idx + 1) / BRIEFING_SLIDES.length) * 100);
+      const prevIdx = idx > 0 ? idx - 1 : null;
+      const nextIdx = idx < BRIEFING_SLIDES.length - 1 ? idx + 1 : null;
+
+      let interactiveHtml = '';
+      if (s.interactive === 'pillar_cockpit') {
+        interactiveHtml = `<div id="bfPillarCockpit" style="margin:14px 0 18px;">${renderPillarCockpitHtml()}</div>`;
+      } else if (s.interactive === 'swiss_toggle') {
+        interactiveHtml = `<div id="bfSwissToggle" style="margin:14px 0 16px;">${renderSwissToggleHtml()}</div>`;
+      } else if (s.interactive === 'surface_switcher') {
+        interactiveHtml = `<div id="bfSurfaceSwitcher" style="margin:14px 0 16px;">${renderSurfaceSwitcherHtml()}</div>`;
+      }
+
+      const container = document.getElementById('briefingPageContent');
+      container.innerHTML = `
+        <div class="bf-topbar">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button type="button" class="back-btn" onclick="goHome()">
+              <span>&larr;</span>
+              <span>Exit to Portal</span>
+            </button>
+            <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:800; color:${s.accent};">
+              SLIDE ${s.num} / 16 · EXECUTIVE BRIEFING
+            </span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <button type="button" class="switch-pill" ${prevIdx === null ? 'disabled style="opacity:0.4; cursor:not-allowed;"' : `onclick="openBriefingSlide(${prevIdx}, true, event)"`}>
+              &larr; Prev
+            </button>
+            <button type="button" class="hero-cta-btn" style="padding:7px 16px; font-size:13px;" ${nextIdx === null ? `onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)"` : `onclick="openBriefingSlide(${nextIdx}, true, event)"`}>
+              <span>${nextIdx === null ? 'Open 60×12 Chessboard →' : 'Next Slide →'}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bf-progress-track">
+          <div class="bf-progress-fill" style="width:${pct}%;"></div>
+        </div>
+
+        <div class="bf-slide-card page-slide-right" style="--bf-accent:${s.accent};">
+          <div class="bf-grid">
+            <div>
+              <div class="bf-kicker">
+                <span class="bf-kicker-bar"></span>
+                <span>${s.kicker}</span>
+              </div>
+              <h1 class="bf-title">${s.title}</h1>
+              <p class="bf-lead">${s.lead}</p>
+
+              ${interactiveHtml}
+
+              <div class="bf-kpi-row">
+                ${s.kpis.map(k => `<div class="bf-kpi"><b>${k.b}</b><span>${k.s}</span></div>`).join('')}
+              </div>
+
+              <button type="button" id="bfDetailsBtn" class="bf-details-toggle" onclick="toggleBriefingDetails()">
+                ▾ View Key Takeaways &amp; Evidence
+              </button>
+              <div id="bfDetailsDrawer" class="bf-details-drawer">
+                ${s.points.map(pt => `<div class="bf-point" style="margin:0;"><span style="color:${s.accent}; font-weight:800;">✦</span><span>${pt}</span></div>`).join('')}
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+                ${nextIdx !== null ? `
+                  <button type="button" class="hero-cta-btn" style="padding:10px 20px; font-size:13.5px;" onclick="openBriefingSlide(${nextIdx}, true, event)">
+                    <span>Continue to Slide ${BRIEFING_SLIDES[nextIdx].num} &rarr;</span>
+                  </button>
+                ` : ''}
+                ${s.ctaLabel ? `
+                  <button type="button" class="switch-pill" style="padding:10px 18px; font-size:13px; font-weight:700; border-color:${s.accent}; color:${s.accent};" onclick="${s.ctaAction}">
+                    ${s.ctaLabel}
+                  </button>
+                ` : ''}
+              </div>
+            </div>
+
+            <div class="bf-visual-stage">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:${s.accent}; letter-spacing:0.1em;">
+                  OFFICE OF THE CSCO · LIVE ANIMATED ARCHITECTURE
+                </span>
+                <span style="font-family:var(--font-mono); font-size:10.5px; color:var(--text-secondary);">6 SCOR · 60 ROLES · 60 AGENTS</span>
+              </div>
+              <div id="bfVisualSvgWrap">${buildBriefingSvg(s.svg)}</div>
+              <div class="four-color-bar" style="width:140px; margin:12px auto 0;">
+                <span style="background:var(--g-blue);"></span>
+                <span style="background:var(--g-red);"></span>
+                <span style="background:var(--g-yellow);"></span>
+                <span style="background:var(--g-green);"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="bf-dock" aria-label="Slide navigation">
+          ${BRIEFING_SLIDES.map((sl, i) => `
+            <button type="button" class="bf-dot ${i === idx ? 'active' : ''}" title="Slide ${sl.num}: ${sl.title}" onclick="openBriefingSlide(${i}, true, event)">${sl.num}</button>
+          `).join('')}
+        </nav>
+      `;
+    }
+
+    function openBriefingSlide(idx = 0, pushHash = true, ev = null) {
+      const safeIdx = Math.max(0, Math.min(BRIEFING_SLIDES.length - 1, parseInt(idx, 10) || 0));
+      currentBriefingIdx = safeIdx;
+      if (pushHash) {
+        history.pushState({ page: 'briefing', idx: safeIdx }, '', `#briefing/${safeIdx}`);
+      }
+      renderBriefingSlide(safeIdx);
+      hydrateAssets();
+      showActivePage('pageBriefing');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const bp = document.getElementById('pageBriefing');
+      if (!bp || !bp.classList.contains('active')) return;
+      if (e.key === 'ArrowRight' && currentBriefingIdx < BRIEFING_SLIDES.length - 1) {
+        openBriefingSlide(currentBriefingIdx + 1, true);
+      } else if (e.key === 'ArrowLeft' && currentBriefingIdx > 0) {
+        openBriefingSlide(currentBriefingIdx - 1, true);
+      } else if (e.key === 'Escape') {
+        goHome();
+      }
+    });
+
+    /* =========================================================================
        MULTI-PAGE SWITCHING & HISTORY HANDLING
        ========================================================================= */
     function showActivePage(pageId) {
@@ -11506,6 +12925,11 @@ def build_html() -> str:
 
     function handleUrlHash() {
       const hash = window.location.hash.replace('#', '');
+      if (hash === 'briefing' || hash.startsWith('briefing/')) {
+        const sidx = parseInt(hash.split('/')[1] || '0', 10) || 0;
+        openBriefingSlide(sidx, false);
+        return;
+      }
       if (hash === 'directory') {
         openPersonasDirectoryPage('all', '', false);
         return;
@@ -11561,6 +12985,15 @@ def build_html() -> str:
     /* =========================================================================
        ENTERPRISE TWIN CLIENT-SIDE SWITCHER & MODAL CONTROLLER
        ========================================================================= */
+    function openTwinStudioEntry(ev) {
+      if (ev) ev.stopPropagation();
+      if (window.__ENTERPRISE_STUDIO_SERVER__ || (typeof STUDIO_BACKEND_AVAILABLE !== 'undefined' && STUDIO_BACKEND_AVAILABLE)) {
+        window.location.href = '/welcome';
+        return;
+      }
+      openEnterpriseTwinModal();
+    }
+
     function openEnterpriseTwinModal() {
       const m = document.getElementById('enterpriseTwinModal');
       if (m) {
@@ -12477,16 +13910,8 @@ def build_html() -> str:
 def main() -> None:
     import shutil
 
-    if OUT_HTML.exists():
-        existing_text = OUT_HTML.read_text(encoding="utf-8")
-        if "openCostTabPage" in existing_text and len(existing_text) > 4_000_000:
-            html = existing_text
-        else:
-            html = build_html()
-            OUT_HTML.write_text(html, encoding="utf-8")
-    else:
-        html = build_html()
-        OUT_HTML.write_text(html, encoding="utf-8")
+    html = build_html()
+    OUT_HTML.write_text(html, encoding="utf-8")
 
     print(f"Successfully verified {OUT_HTML} ({len(html) // 1024} KB)")
 

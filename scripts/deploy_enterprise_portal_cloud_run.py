@@ -107,9 +107,10 @@ def deploy_cloud_run() -> str:
         "--timeout",
         "300",
         "--set-env-vars",
-        f"GOOGLE_CLOUD_PROJECT={PROJECT_ID},GOOGLE_GENAI_USE_VERTEXAI=TRUE,SC_TWIN_PRO_MODEL=gemini-3.1-pro-preview,SC_TWIN_FLASH_MODEL=gemini-3.8-flash",
+        f"GOOGLE_CLOUD_PROJECT={PROJECT_ID},GOOGLE_CLOUD_LOCATION=global,GOOGLE_GENAI_USE_VERTEXAI=TRUE,SC_TWIN_PRO_MODEL=gemini-3.1-pro-preview,SC_TWIN_FLASH_MODEL=gemini-3.8-flash",
     ]
     env = os.environ.copy()
+    env["GOOGLE_API_USE_CLIENT_CERTIFICATE"] = "false"
     env["CLOUDSDK_METRICS_ENVIRONMENT"] = (
         f"{env['CLOUDSDK_METRICS_ENVIRONMENT']} datacloud.antigravity"
         if env.get("CLOUDSDK_METRICS_ENVIRONMENT")

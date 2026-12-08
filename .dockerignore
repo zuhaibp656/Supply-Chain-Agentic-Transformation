@@ -5,7 +5,14 @@ __pycache__/
 *.pyc
 *.zip
 agents/
+architecture/
+demo_data/
+deployable_agents/
+dist/
 docs/
+scripts/
+story_portal/
+zipline/
 zipline_dist/
 generated_portals/
 node_modules/
