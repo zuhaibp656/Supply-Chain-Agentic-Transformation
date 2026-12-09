@@ -9507,7 +9507,8 @@
       #pageBriefing.active .bf-slide-card {
         flex: 1;
         min-height: 0;
-        overflow: hidden;
+        overflow-y: auto;
+        overflow-x: hidden;
         padding: 18px 28px;
       }
     }
@@ -9554,12 +9555,13 @@
       background: var(--bf-surface);
       border: 1px solid var(--bf-bdr); border-top: 3.5px solid var(--bf-accent, #3186FF);
       border-radius: 20px; padding: clamp(20px, 2.2vw, 32px) clamp(22px, 2.6vw, 40px); box-shadow: var(--bf-shadow-md);
-      position: relative; overflow: visible; color: var(--bf-text);
-      flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center;
+      position: relative; overflow-y: auto; overflow-x: hidden; color: var(--bf-text);
+      flex: 1; display: flex; flex-direction: column; justify-content: flex-start; align-items: center;
     }
     .bf-slide-inner {
       width: 100%;
       max-width: 1580px;
+      margin: auto 0;
       box-sizing: border-box;
     }
     .bf-au-grad {
@@ -9584,16 +9586,18 @@
       box-shadow: 0 14px 30px rgba(33, 123, 254, 0.14);
     }
     .bf-big-num {
-      font: 800 clamp(30px, 2.7vw, 42px)/1.06 var(--font-display); letter-spacing: -0.02em;
-      font-variant-numeric: tabular-nums;
+      display: block;
+      font: 800 clamp(26px, 2.25vw, 38px)/1.08 var(--font-display); letter-spacing: -0.025em;
+      font-variant-numeric: tabular-nums; white-space: nowrap;
     }
     .bf-big-lbl {
-      font: 700 clamp(15px, 1.15vw, 17.5px)/1.28 var(--font-display); color: var(--bf-text);
+      display: block;
+      font: 700 clamp(14.5px, 1.1vw, 17px)/1.3 var(--font-display); color: var(--bf-text);
     }
     .bf-expand-cue {
-      display: inline-flex; align-items: center; gap: 5px; margin-top: auto; padding-top: 10px;
+      display: inline-flex; align-items: center; gap: 5px; margin-top: auto; padding-top: 12px;
       font: 700 11.5px var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase;
-      color: var(--bf-blue-ink); opacity: 0.85;
+      color: var(--bf-blue-ink); opacity: 0.88;
     }
     .bf-click-card:hover .bf-expand-cue { opacity: 1; }
     .bf-chip-row { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin-top: 12px; }
@@ -9603,20 +9607,24 @@
       font: 700 13.5px var(--font-display); color: var(--bf-text);
     }
 
-    /* Briefing In-Place 3D Flip Cards (Grid Stat & Criteria Cards) */
+    /* Briefing In-Place 3D Flip Cards (Grid-Stacked Faces — Zero Collapse, Zero Overflow) */
     .bf-flip {
-      perspective: 1100px; cursor: pointer; min-height: 158px; position: relative;
-      display: block; width: 100%; background: transparent; border: 0; padding: 0; text-align: left;
+      perspective: 1100px; cursor: pointer; min-height: 156px; position: relative;
+      display: block; width: 100%; height: 100%; background: transparent; border: 0; padding: 0;
+      text-align: left; font: inherit; color: inherit; box-sizing: border-box;
     }
-    .bf-flip.is-tall { min-height: 172px; }
+    .bf-flip.is-tall { min-height: 178px; }
     .bf-flip-inner {
+      display: grid; grid-template-columns: 1fr; grid-template-rows: 1fr;
       position: relative; width: 100%; height: 100%; min-height: inherit;
       transform-style: preserve-3d;
       transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .bf-flip.is-flipped .bf-flip-inner { transform: rotateY(180deg); }
     .bf-flip-face {
-      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      grid-area: 1 / 1; position: relative; width: 100%; height: 100%; min-height: inherit;
+      box-sizing: border-box;
+      backface-visibility: hidden; -webkit-backface-visibility: hidden;
       border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column;
       background: var(--bf-sunk); border: 1px solid var(--bf-bdr); border-top: 3.5px solid var(--tc, #3186FF);
       box-shadow: var(--bf-shadow-sm);
@@ -9631,15 +9639,16 @@
       background: var(--bf-surface);
       border: 1.5px solid var(--tc, #3186FF);
       border-top: 4px solid var(--tc, #3186FF);
-      justify-content: space-between; gap: 8px; overflow-y: auto;
+      justify-content: flex-start; gap: 8px; overflow-y: auto;
     }
     .bf-flip-back-k {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
       font: 700 10.5px var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--tc, #3186FF);
+      color: var(--tc, #3186FF); flex-shrink: 0;
     }
     .bf-flip-back-txt {
-      font: 500 13.5px/1.46 var(--font-body); color: var(--bf-text); margin: 0;
+      display: block;
+      font: 500 13px/1.44 var(--font-body); color: var(--bf-text); margin: 0;
     }
 
     /* Briefing Smooth In-Place Expandable Cards (Stacked Tiles & Inline Drawers) */
@@ -9876,7 +9885,7 @@
     .bf-gv-low { display: grid; grid-template-columns: minmax(0, 410px) minmax(0, 1fr); gap: 16px; }
     @media (max-width: 1120px) { .bf-gv-low { grid-template-columns: 1fr; } }
     .bf-gv-log { background: #121317; border-radius: 16px; padding: 14px 16px; border: 1px solid rgba(148,163,184,0.2); }
-    .bf-gv-log .t { height: 158px; overflow: auto; font: 400 12px/1.68 var(--font-mono); color: #BDC1C6; }
+    .bf-gv-log .t { height: 168px; overflow: auto; font: 400 12px/1.58 var(--font-mono); color: #BDC1C6; }
     .bf-gv-log .ok { color: #5BB974; } .bf-gv-log .no { color: #F28B82; } .bf-gv-log .hd { color: #FDD663; } .bf-gv-log .ts { color: #80868B; }
     @keyframes bfGvRec { 50% { opacity: .2; } }
 
@@ -9885,16 +9894,20 @@
     @media (max-width: 920px) { .bf-jenga-grid { grid-template-columns: 1fr; } }
     .bf-jenga-card {
       background: var(--bf-sunk); border: 1px solid var(--bf-bdr); border-radius: 18px;
-      padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 15px 18px; display: flex; flex-direction: column; justify-content: flex-start;
       transition: transform .25s ease, box-shadow .25s ease; box-shadow: var(--bf-shadow-sm);
     }
     .bf-jenga-card:hover { transform: translateY(-2px); box-shadow: var(--bf-shadow-md); }
     .bf-jenga-card.fragile { border-top: 3.5px solid var(--bf-bdr-s); }
     .bf-jenga-card.fortified { border-top: 3.5px solid var(--bf-g-blue); background: var(--bf-surface); }
     .bf-jenga-img-box {
-      position: relative; width: 100%; height: clamp(360px, 50vh, 490px); border-radius: 12px; overflow: hidden;
+      position: relative; width: 100%; height: clamp(250px, 35vh, 350px); border-radius: 12px; overflow: hidden;
       background: var(--bf-canvas); display: flex; align-items: center; justify-content: center;
-      margin-bottom: 14px; padding: 8px; cursor: zoom-in;
+      margin-bottom: 12px; padding: 8px; cursor: zoom-in;
+      transition: height 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bf-jenga-card:has(.bf-inline-drawer.is-open) .bf-jenga-img-box {
+      height: clamp(190px, 25vh, 255px);
     }
     .bf-jenga-img-box img { max-height: 100%; max-width: 100%; width: auto; height: 100%; object-fit: contain; display: block; transition: transform .3s ease; }
     .bf-jenga-card:hover .bf-jenga-img-box img { transform: scale(1.02); }
@@ -81448,7 +81461,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       const SLICES = [
         { kBad: 'sw_01_bad', kGood: 'sw_01_good', layer: '01 · PLAN & FORECAST', badNum: '40%–60%', badLbl: 'Manual Spreadsheet Toil', goodNum: '-20% to -50%', goodLbl: 'Forecast Error Reduction' },
         { kBad: 'sw_02_bad', kGood: 'sw_02_good', layer: '02 · SOURCE & TIER-N', badNum: 'Tier-1 Only', badLbl: 'Blind Sub-Tier Shocks', goodNum: 'Tier-N Live', goodLbl: 'Early Risk & Alternate POs' },
-        { kBad: 'sw_03_bad', kGood: 'sw_03_good', layer: '03 · MAKE & FULFILL', badNum: '55%–60% OEE', badLbl: 'vs. 85% Best-in-Class', goodNum: '+65% Lift', goodLbl: 'Service Level & Buffer Cut' },
+        { kBad: 'sw_03_bad', kGood: 'sw_03_good', layer: '03 · MAKE & FULFILL', badNum: '55%–60%', badLbl: 'Overall Equipment Effectiveness (OEE) vs. 85%', goodNum: '+65% Lift', goodLbl: 'Service Level & Buffer Cut' },
         { kBad: 'sw_04_bad', kGood: 'sw_04_good', layer: '04 · DELIVER & RETURN', badNum: '20%–35%', badLbl: 'Empty Miles & 3–7% Leak', goodNum: '-15% Cost', goodLbl: 'Routing & Pre-Pay Audit' }
       ];
       return `
@@ -81885,7 +81898,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
             <span class="bf-kicker-txt" style="color:var(--bf-cyan-ink);">THE EXECUTION SQUEEZE</span>
           </div>
           <h1 class="bf-h1"><span class="bf-au-grad">Complexity compounds</span> faster than teams can reconcile.</h1>
-          <p class="bf-lead">Network velocity and OTIF penalties keep climbing — manual spreadsheet capacity cannot keep up.</p>
+          <p class="bf-lead">Network velocity and On-Time In-Full (OTIF) penalties keep climbing — manual spreadsheet capacity cannot keep up.</p>
           <div class="bf-squeeze-grid">
             <div class="bf-chart-card">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
@@ -81983,20 +81996,20 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
             ${CRIT.map(c => {
               const d = BF_DETAIL_REGISTRY[c[0]] || {};
               return `
-                <button type="button" class="bf-flip" style="--tc:${c[1]}; min-height:132px;" onclick="toggleBfFlipCard(this)">
+                <button type="button" class="bf-flip" style="--tc:${c[1]}; min-height:146px;" onclick="toggleBfFlipCard(this)">
                   <span class="bf-flip-inner">
-                    <span class="bf-flip-face" style="padding:15px 16px; justify-content:space-between;">
-                      <span style="display:flex; justify-content:space-between; font:800 12px var(--font-mono); color:${c[2]};">
+                    <span class="bf-flip-face" style="padding:16px 18px; justify-content:space-between;">
+                      <span style="display:flex; justify-content:space-between; width:100%; font:800 12px var(--font-mono); color:${c[2]};">
                         <span>${c[3]}</span><span>&#8635;</span>
                       </span>
-                      <span>
+                      <span style="display:block; margin-top:10px;">
                         <span style="display:block; font:800 20px/1.15 var(--font-display); color:var(--bf-text);">${c[4]}</span>
-                        <span style="display:block; font:600 13px var(--font-body); color:var(--bf-muted); margin-top:4px;">${c[5]}</span>
+                        <span style="display:block; font:600 13px/1.35 var(--font-body); color:var(--bf-muted); margin-top:4px;">${c[5]}</span>
                       </span>
                     </span>
-                    <span class="bf-flip-face bf-flip-back" style="padding:13px 14px;">
+                    <span class="bf-flip-face bf-flip-back" style="padding:14px 15px;">
                       <span class="bf-flip-back-k"><span>${c[3]} &middot; ${c[4]}</span><span>&#8634;</span></span>
-                      <span class="bf-flip-back-txt" style="font-size:12.5px; line-height:1.4;">${d.body || ''}</span>
+                      <span class="bf-flip-back-txt" style="font-size:12.2px; line-height:1.4;">${d.body || ''}</span>
                     </span>
                   </span>
                 </button>
@@ -82026,14 +82039,14 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
             </div>
             <div style="margin-top:12px; border:1px solid var(--bf-bdr); border-radius:12px; background:var(--bf-sunk); padding:9px 14px;">
               <svg viewBox="0 0 980 120" style="width:100%; height:auto; display:block;">
-                <rect x="10" y="8" width="960" height="30" rx="8" fill="#EEF4FF" stroke="#3186FF" stroke-width="1.5"/>
-                <text x="490" y="28" text-anchor="middle" fill="#1A73E8" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 3 · HUMAN-IN-THE-LOOP SIGN-OFF (Planning · Plant · Logistics Leads)</text>
+                <rect x="10" y="8" width="960" height="30" rx="8" fill="${isLight ? '#EEF4FF' : 'rgba(49,134,255,0.16)'}" stroke="#3186FF" stroke-width="1.5"/>
+                <text x="490" y="28" text-anchor="middle" fill="${isLight ? '#1A73E8' : '#93C5FD'}" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 3 · HUMAN-IN-THE-LOOP SIGN-OFF (Planning · Plant · Logistics Leads)</text>
                 <path d="M245 38 V48 M490 38 V48 M735 38 V48" stroke="#3186FF" stroke-width="2" stroke-dasharray="3 3"/>
-                <rect x="10" y="48" width="960" height="30" rx="8" fill="#ECFDF5" stroke="#00AF57" stroke-width="1.5"/>
-                <text x="490" y="68" text-anchor="middle" fill="#059669" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 2 · GEMINI ENTERPRISE AGENT PLUG (Sense · OR-Tools &amp; TimesFM · Model Armor + Apigee MCP)</text>
+                <rect x="10" y="48" width="960" height="30" rx="8" fill="${isLight ? '#ECFDF5' : 'rgba(0,175,87,0.16)'}" stroke="#00AF57" stroke-width="1.5"/>
+                <text x="490" y="68" text-anchor="middle" fill="${isLight ? '#059669' : '#6EE7B7'}" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 2 · GEMINI ENTERPRISE AGENT PLUG (Sense · OR-Tools &amp; TimesFM · Model Armor + Apigee MCP)</text>
                 <path d="M245 78 V88 M490 78 V88 M735 78 V88" stroke="#00AF57" stroke-width="2" stroke-dasharray="3 3"/>
-                <rect x="10" y="88" width="960" height="28" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2"/>
-                <text x="490" y="107" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" font-family="JetBrains Mono">LAYER 1 · PRESERVED SYSTEMS OF RECORD (SAP S/4HANA · Oracle · Manhattan WMS · TMS · EDI)</text>
+                <rect x="10" y="88" width="960" height="28" rx="8" fill="${isLight ? '#F1F5F9' : 'rgba(148,163,184,0.14)'}" stroke="#94A3B8" stroke-width="1.2"/>
+                <text x="490" y="107" text-anchor="middle" fill="${isLight ? '#475569' : '#CBD5E1'}" font-size="12" font-weight="700" font-family="JetBrains Mono">LAYER 1 · PRESERVED SYSTEMS OF RECORD (SAP S/4HANA · Oracle · Manhattan WMS · TMS · EDI)</text>
               </svg>
             </div>
           </div>
@@ -82335,7 +82348,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               <span class="bf-kicker-txt">WHY GOOGLE CLOUD FOR SUPPLY CHAIN</span>
             </div>
             <h1 class="bf-h1" style="font-size:clamp(26px,2.5vw,38px); margin-bottom:4px;">First-party innovation across all <span class="bf-au-grad">six layers</span> of the AI stack.</h1>
-            <p class="bf-lead" style="font-size:16px; margin:0;">Silicon to Gemini Enterprise &mdash; <strong style="color:var(--bf-text);">Leader in the 2026 Gartner&reg; Magic Quadrant&trade; for Enterprise AI Assistants.</strong></p>
+            <p class="bf-lead" style="font-size:15.5px; margin:0; max-width:none;">Silicon to Gemini Enterprise &mdash; <strong style="color:var(--bf-text);">Leader in the 2026 Gartner&reg; Magic Quadrant&trade; for Enterprise AI Assistants.</strong></p>
           </div>
           <button type="button" class="bf-btn-sub" data-label="Gartner Notice" style="padding:7px 14px; font-size:12px;" onclick="toggleBfInlineDrawer('bfGartnerDr', this)">Gartner Notice &#9662;</button>
         </div>
@@ -82465,9 +82478,9 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       if (!natH || !natW) return;
 
       const rawRatio = Math.min(availH / natH, availW / natW);
-      // Scale down any tall slide to fit 100% cleanly; gently boost sparse slides up to 1.08
+      // Scale down tall slides smoothly so top kicker & bottom controls never clip; gently boost sparse slides
       const ratio = rawRatio < 1
-        ? Math.max(0.84, rawRatio * 0.985)
+        ? Math.max(0.76, rawRatio * 0.98)
         : Math.min(1.06, rawRatio * 0.97);
       inner.style.zoom = ratio.toFixed(4);
     }
