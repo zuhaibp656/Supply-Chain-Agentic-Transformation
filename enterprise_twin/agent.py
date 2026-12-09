@@ -41,12 +41,23 @@ def run_enterprise_twin_agent(
     custom_logo_input: str = "",
     force_refresh: bool = False,
     progress_cb: Optional[Callable[[Dict[str, Any]], None]] = None,
+    target_slug: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Executes the full Enterprise Twin pipeline with `<200ms` persistent DB lookup."""
-    slug = make_twin_slug(company_name, division_name)
+    """Executes the full Enterprise Twin pipeline with `<200ms` persistent DB lookup & in-place live refresh."""
+    slug = (target_slug or "").strip() or make_twin_slug(company_name, division_name)
+
+    existing_spec = load_twin_spec(slug)
+    if existing_spec and force_refresh:
+        # Preserve original company/division/geography context when refreshing an existing view in-place
+        if not company_name.strip():
+            company_name = existing_spec.get("company_name") or existing_spec.get("canonical_name") or slug
+        if not division_name.strip() and existing_spec.get("division_name"):
+            division_name = existing_spec.get("division_name", "")
+        if (not geography or geography == "Global") and (existing_spec.get("brand") or {}).get("geography"):
+            geography = (existing_spec.get("brand") or {}).get("geography", "Global")
 
     if not force_refresh and not custom_logo_input:
-        cached = load_twin_spec(slug)
+        cached = existing_spec
         gen_model = str((cached or {}).get("generation_model") or "")
         is_live_grounded = "Google Search Grounded" in gen_model
         if cached and cached.get("schema_version") == "2.0" and is_live_grounded:
@@ -64,7 +75,7 @@ def run_enterprise_twin_agent(
                 "overlay": cached,
             }
 
-    # Try live Vertex AI Gemini 3.1 Pro + Google Search Grounding first; fallback gracefully if offline
+    # Try live Vertex AI Gemini + Google Search Grounding (last 6 months JDs & verified articles); fallback if offline
     source = "vertex_ai_search_grounded"
     try:
         spec: TwinOverlaySpec = synthesize_enterprise_twin_live(
@@ -87,13 +98,22 @@ def run_enterprise_twin_agent(
             progress_cb=progress_cb,
         )
 
+    # Preserve exact `target_slug` when refreshing an existing saved view in-place (prevents duplicate slugs!)
+    if target_slug and target_slug.strip():
+        clean_target = target_slug.strip()
+        spec.twin_slug = clean_target
+        spec.brand.twin_slug = clean_target
+
     saved = save_twin_spec(spec, sync_cloud=True)
     if progress_cb:
         progress_cb({
             "pct": 100,
             "stage": "complete",
             "message": f"Tailored portal ready for {saved.get('display_label')}!",
-            "detail": f"{saved.get('active_agents_count')}/60 relevant agents active ({len(saved.get('hidden_agent_ids') or [])} hidden for division fit)",
+            "detail": (
+                f"{saved.get('active_pillars_count', 6)} Pillars · {saved.get('active_personas_count', 60)} Roles · "
+                f"{saved.get('active_agents_count')}/60 aligned agents ({len(saved.get('omitted_sub_pillar_ids') or [])} omitted functions)"
+            ),
         })
 
     return {

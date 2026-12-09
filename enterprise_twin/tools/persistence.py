@@ -154,6 +154,10 @@ def save_twin_spec(spec: TwinOverlaySpec, sync_cloud: bool = True) -> Dict[str, 
         _MEMORY_CACHE[slug] = payload
         out_path = TWINS_V2_DIR / f"{slug}.json"
         out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        try:
+            _MEMORY_MTIME[slug] = out_path.stat().st_mtime
+        except Exception:
+            pass
 
         # Also append compact summary to local JSONL ledger
         try:
@@ -247,10 +251,15 @@ def list_saved_twins(include_cloud: bool = True) -> List[Dict[str, Any]]:
             "logo_monogram": logo.get("monogram", "SC"),
             "active_pillars_count": data.get("active_pillars_count") or len(data.get("custom_pillars") or []) or 6,
             "active_agents_count": data.get("active_agents_count", 60),
+            "active_personas_count": data.get("active_personas_count", 60),
             "hidden_agents_count": len(data.get("hidden_agent_ids") or []),
+            "omitted_sub_pillars_count": len(data.get("omitted_sub_pillar_ids") or []),
             "active_sub_pillars_count": data.get("active_sub_pillars_count", 20),
             "terminology_highlights": (data.get("terminology_highlights") or [])[:4],
             "career_title_examples": (data.get("career_title_examples") or [])[:4],
+            "research_window_label": data.get("research_window_label", ""),
+            "research_refreshed_at": data.get("research_refreshed_at") or data.get("updated_at", ""),
+            "generation_model": data.get("generation_model", ""),
             "updated_at": data.get("updated_at", ""),
         }
 

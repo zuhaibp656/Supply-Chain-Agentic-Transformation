@@ -82,13 +82,13 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_agents": COLD_CHAIN_AGENT_IDS | FOOD_PERISHABLE_AGENT_IDS | {"atp_order_promising_agent", "keep_it_routing_advisor"},
         "hide_reason": "Hidden for Tobacco & TM&D fit: dry ambient excise-bonded B2B Wholesale Dealer channel (no frozen cold-chain, fresh food expiry, or D2C parcel BOPIS).",
         "custom_pillars": [
-            ("iltd_leaf_sourcing", "01 · ILTD LEAF & AGRI", "ILTD Leaf Agronomy, Auction & Packaging", "Flue-cured leaf auctions, filter tow & printed hinge-lid blanks", "Governs grower crop trace, auction grade buying, acetate filter tow, and printed paperboard sourcing.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("iltd_leaf_sourcing", "01 · ILTD LEAF & AGRI", "ILTD Leaf Agronomy, Auction & Packaging", "Flue-cured leaf auctions, filter tow & printed hinge-lid blanks", "Governs grower crop trace, auction grade buying, acetate filter tow, and printed paperboard sourcing.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("tmd_demand_planning", "02 · DEMAND & S&OP", "Brand-Length Demand & Divisional S&OP", "Territory velocity, excise-band elasticity & SKU portfolio", "Synchronizes brand-length demand sensing across ILTD threshing capacity, cigarette factories, and TM&D branches.", "#2563eb", "demand_wave", ["demand_forecasting", "sop_ibp", "portfolio_sku"]),
             ("pmd_smd_factories", "03 · PMD & SMD PLANTS", "Primary Threshing & Cigarette Manufacturing", "Green-leaf threshing, cut-rag & high-speed maker-packer lines", "Runs finite line scheduling, maker-packer OEE reliability, and moisture/draw/print vision QA across cigarette factories.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("bonded_warehousing", "04 · BONDED GODOWNS", "Excise-Bonded Warehouses & Mother Depots", "Factory bonded vaults, tax-stamp control & depot buffers", "Optimizes multi-echelon stock norms and master-case slotting across excise-bonded mother warehouses.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility"]),
             ("primary_linehaul", "05 · PRIMARY LINEHAUL", "Containerized Factory-to-Depot Linehaul", "GPS-sealed container haulage & freight bill governance", "Coordinates high-security primary container dispatch from cigarette plants to regional mother depots.", "#4f46e5", "corridor_lifo", ["first_mid_mile", "route_carrier"]),
             ("tmd_wholesale_channel", "06 · TM&D & WD CHANNEL", "TM&D Trade Schemes & Wholesale Dealers", "Wholesale Dealer (WD) replenishment, trade schemes & pan-retail beats", "Steers trade scheme ROI, Wholesale Dealer vault replenishment, and urban/rural retail beat execution.", "#059669", "demand_wave", ["trade_promotion", "store_replenishment", "last_mile_delivery"]),
-            ("excise_circularity", "07 · EXCISE & CIRCULAR", "Track-and-Trace, Claims & Paperboard Loop", "Statutory compliance, transit reclamation & bobbin/crate return", "Manages audited trade damage claims, batch freshness rotation, and closed-loop factory bobbin/pallet recovery.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("excise_circularity", "07 · EXCISE & CIRCULAR", "Track-and-Trace, Claims & Paperboard Loop", "Statutory compliance, transit reclamation & bobbin/crate return", "Manages audited trade damage claims, batch freshness rotation, and closed-loop factory bobbin/pallet recovery.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "Brand-Length & Territory Demand Sensing",
@@ -97,7 +97,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "Brand-Pack & SKU Portfolio Governance",
             "supplier_network": "ILTD Leaf Growers & Tier-N Packaging Network",
             "material_packaging": "Leaf Blend, Filter Tow & Hinge-Lid Sourcing",
-            "contract_po": "Auction Contracts, Paperboard & PO Governance",
+            "contract_po_mgmt": "Auction Contracts, Paperboard & PO Governance",
             "production_scheduling": "PMD Threshing & SMD High-Speed Line Scheduling",
             "capacity_planning": "Cigarette Making & Packing OEE Capacity",
             "quality_compliance": "Moisture, Draw-Resistance & Statutory Printing QA",
@@ -108,9 +108,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "TM&D Wholesale Dealer (WD) Replenishment",
             "last_mile_delivery": "Urban & Rural Pan-Retail Beat Routing",
             "route_carrier": "Dedicated Containerized Fleet & Freight Audit",
-            "returns_claims": "Trade Damage Reclamation & Excise Claims",
+            "returns_claims_mgmt": "Trade Damage Reclamation & Excise Claims",
             "expiry_markdowns": "Freshness Rotation & Slow-Moving Batch Rebalance",
-            "pallet_tote": "Master Case, Pellet Crate & Silo Bobbin Loop",
+            "pallet_tote_reclamation": "Master Case, Pellet Crate & Silo Bobbin Loop",
         },
         "processes": {
             "f2f": ("Crop-to-Trade Forecast-to-Fulfill (ILTD → Factory → TM&D)", "Aligning leaf auction grades, high-speed SMD packing lines, and regional Wholesale Dealer demand."),
@@ -149,13 +149,13 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_agents": set(),
         "hide_reason": "",
         "custom_pillars": [
-            ("echoupal_agri_sourcing", "01 · E-CHOUPAL AGRI", "e-Choupal Farmgate Agri & Packaging Sourcing", "Identity-preserved wheat, spices, dairy & flexible laminates", "Connects direct farmgate mandi procurement, commodity hedging, and food-grade laminate vendors.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("echoupal_agri_sourcing", "01 · E-CHOUPAL AGRI", "e-Choupal Farmgate Agri & Packaging Sourcing", "Identity-preserved wheat, spices, dairy & flexible laminates", "Connects direct farmgate mandi procurement, commodity hedging, and food-grade laminate vendors.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("foods_ibp_demand", "02 · FOODS IBP & PACKS", "Category Demand, Harvest S&OP & Pack Mix", "Regional taste profiles, festival peaks & ₹5/₹10/Family packs", "Aligns regional pack-size demand sensing with crop harvest windows and ICML line capacities.", "#2563eb", "demand_wave", ["demand_forecasting", "sop_ibp", "portfolio_sku"]),
             ("icml_manufacturing", "03 · ICML SMART PLANTS", "ICML Milling, Baking, Extrusion & FSSAI QA", "Automated food lines, allergen changeovers & seal vision", "Schedules multi-category food lines across ICML hubs with zero-defect FSSAI food safety compliance.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("cfa_mother_godowns", "04 · MOTHER HUBS & CFAs", "FEFO Mother Godowns & CFA Warehouse Network", "First-Expired-First-Out slotting & ambient/chilled buffers", "Positions freshness-dated inventory across ICML mother hubs and regional Carrying & Forwarding Agents (CFAs).", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations"]),
             ("cold_ambient_linehaul", "05 · REEFER & LINEHAUL", "Primary Multi-Axle & Dairy Cold-Chain Fleet", "ICML-to-CFA primary haulage & temperature telemetry", "Governs multi-axle primary freight, reefer cold-chain integrity, and carrier bill auditing.", "#4f46e5", "corridor_lifo", ["first_mid_mile", "route_carrier"]),
             ("omnitrade_qcomm", "06 · GT, MT & Q-COMM", "General Trade, Modern Trade & Quick-Commerce", "Kirana stockists, retail chains & 10-minute dark-store ATP", "Drives trade promotion ROI, dark-store fill rates, and secondary beat replenishment.", "#059669", "demand_wave", ["trade_promotion", "omnichannel_visibility", "store_replenishment", "last_mile_delivery"]),
-            ("freshness_plastic_loop", "07 · FRESHNESS & ESG", "Shelf-Life Governance, Claims & Plastic Loop", "Near-expiry markdowns, distributor claims & CHEP crates", "Prevents shelf-life write-offs, automates distributor damage claims, and tracks plastic neutrality.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("freshness_plastic_loop", "07 · FRESHNESS & ESG", "Shelf-Life Governance, Claims & Plastic Loop", "Near-expiry markdowns, distributor claims & CHEP crates", "Prevents shelf-life write-offs, automates distributor damage claims, and tracks plastic neutrality.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "Regional Pack-Size & Q-Comm Demand Sensing",
@@ -164,7 +164,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "Price-Point Pack (₹5/₹10/Family) Rationalization",
             "supplier_network": "Farmgate Mandi & Co-Manufacturer Network",
             "material_packaging": "Agri-Commodities, Edible Oils & Flexible Film",
-            "contract_po": "Crop Forward Contracts & 3-Way Match",
+            "contract_po_mgmt": "Crop Forward Contracts & 3-Way Match",
             "production_scheduling": "ICML Baking, Extrusion & Milling Scheduling",
             "capacity_planning": "ICML Line OEE & Co-Packer Capacity",
             "quality_compliance": "FSSAI Food Safety, Moisture & Seal Vision QA",
@@ -175,9 +175,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "CFA-to-Distributor & Modern Trade Replenishment",
             "last_mile_delivery": "Secondary Kirana Beat & Q-Comm Slot Delivery",
             "route_carrier": "Primary/Secondary Fleet & Freight Bill Audit",
-            "returns_claims": "Distributor Claim & Damaged Pack Triage",
+            "returns_claims_mgmt": "Distributor Claim & Damaged Pack Triage",
             "expiry_markdowns": "FEFO Shelf-Life & Near-Expiry Markdowns",
-            "pallet_tote": "CHEP Pallet, Crate & Flexible Wrapper Circularity",
+            "pallet_tote_reclamation": "CHEP Pallet, Crate & Flexible Wrapper Circularity",
         },
         "processes": {
             "f2f": ("Farmgate-to-Shelf Forecast-to-Fulfill", "Connecting mandi harvest arrivals, ICML food lines, and regional distributor/Q-Comm velocity."),
@@ -217,12 +217,12 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "Hidden for Cement & Bulk Materials fit: non-perishable bulk bags/bulkers via Rail Rakes, C&F godowns, and B2B dealers (no cold-chain, food expiry, retail planograms, or parcel D2C).",
         "custom_pillars": [
             ("clinker_sop_demand", "01 · S&OP & BLEND MIX", "Integrated S&OP, Blend Mix & Infra Demand", "District trade velocity, infra project pipelines & OPC/PPC mix", "Balances regional construction demand against clinker kiln output, GU power tariffs, and rail-road economics.", "#2563eb", "demand_wave", ["demand_forecasting", "sop_ibp", "portfolio_sku"]),
-            ("mines_fuel_sourcing", "02 · MINES, FUEL & BAGS", "Captive Limestone, Petcoke/Coal & Packaging", "Calorific fuel mix, thermal fly-ash, gypsum & PP woven sacks", "Optimizes landed kcal fuel cost, power-plant fly-ash linkages, and moisture-proof bag procurement.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("mines_fuel_sourcing", "02 · MINES, FUEL & BAGS", "Captive Limestone, Petcoke/Coal & Packaging", "Calorific fuel mix, thermal fly-ash, gypsum & PP woven sacks", "Optimizes landed kcal fuel cost, power-plant fly-ash linkages, and moisture-proof bag procurement.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("kilns_grinding_units", "03 · KILNS & GRINDING", "Pyro-Processing Kilns & Split Grinding Units", "Rotary kiln campaigns, vertical roller mills, WHRS & BIS QA", "Maximizes kiln thermal reliability, off-peak grinding schedules, and Blaine fineness / 28-day strength QA.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("silos_packing_terminals", "04 · SILOS & TERMINALS", "Clinker Silos, Bulk Terminals & Packer Bays", "Multi-plant silo buffers, coastal terminals & packer slotting", "Controls clinker/cement silo inventory norms and automated rotary packer bay turnaround.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations"]),
             ("rail_rake_bulk_haul", "05 · RAIL RAKE & BULK", "Multi-Modal Rail Rakes & Primary Bulker Fleet", "Railway siding rakes, coastal barges & ton-km freight audit", "Minimizes primary lead distance, railway demurrage/wharfage, and bulk clinker transfer costs.", "#d97706", "corridor_lifo", ["first_mid_mile", "route_carrier"]),
             ("dealer_infra_channel", "06 · DEALER & INFRA OPS", "Dealer Channel (UBS), Rebates & Direct-to-Site", "C&F godowns, dealer lifting slabs & RMC / project site delivery", "Synchronizes dealer rebate schemes, C&F godown stock norms, and GPS-tracked site deliveries.", "#059669", "demand_wave", ["trade_promotion", "omnichannel_visibility", "store_replenishment", "last_mile_delivery"]),
-            ("afr_green_circularity", "07 · AFR & GREEN CEMENT", "AFR Co-Processing, Monsoon Rotation & Claims", "Kiln waste co-processing, moisture-cake prevention & bulker loop", "Drives Alternative Fuel & Raw Material (AFR) substitution, monsoon stock rotation, and transit bag claims.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("afr_green_circularity", "07 · AFR & GREEN CEMENT", "AFR Co-Processing, Monsoon Rotation & Claims", "Kiln waste co-processing, moisture-cake prevention & bulker loop", "Drives Alternative Fuel & Raw Material (AFR) substitution, monsoon stock rotation, and transit bag claims.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "District Trade Dealer & Infra Project Demand",
@@ -231,7 +231,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "OPC / PPC / Composite Blend & Bag Portfolio",
             "supplier_network": "Petcoke, Imported Coal, Fly-Ash & Slag Network",
             "material_packaging": "Fuel Linkage, Gypsum & PP Woven Sack Sourcing",
-            "contract_po": "Mining/Fuel Offtake & EPC Service Contracts",
+            "contract_po_mgmt": "Mining/Fuel Offtake & EPC Service Contracts",
             "production_scheduling": "Kiln Campaign & Ball-Mill Grinding Scheduling",
             "capacity_planning": "Rotary Kiln OEE, Refractory & WHRS Power",
             "quality_compliance": "Blaine Fineness, Compressive Strength & BIS QA",
@@ -242,9 +242,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "C&F Godown & Exclusive Dealer Replenishment",
             "last_mile_delivery": "Direct-from-Plant Construction Site Delivery",
             "route_carrier": "Primary Lead-Distance & Transporter Bill Audit",
-            "returns_claims": "Moisture-Caked Bag Claims & Breakage Audit",
+            "returns_claims_mgmt": "Moisture-Caked Bag Claims & Breakage Audit",
             "expiry_markdowns": "Monsoon Silo Age & Monsoon Stock Rotation",
-            "pallet_tote": "Bulk Bulker Turnaround & Tarpaulin Asset Loop",
+            "pallet_tote_reclamation": "Bulk Bulker Turnaround & Tarpaulin Asset Loop",
         },
         "processes": {
             "f2f": ("Quarry-to-Site Forecast-to-Fulfill", "Balancing clinker kiln output, regional Grinding Unit power tariffs, and district cement demand."),
@@ -282,11 +282,11 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_agents": COLD_CHAIN_AGENT_IDS | FOOD_PERISHABLE_AGENT_IDS | RETAIL_STORE_PLANOGRAM_AGENT_IDS | {"keep_it_routing_advisor", "atp_order_promising_agent"},
         "hide_reason": "Hidden for Metals & Rolling Mill fit: B2B industrial coils, ingots, and extrusions (no retail stores, food expiry, cold-chain, or consumer parcel returns).",
         "custom_pillars": [
-            ("mine_concentrate_sourcing", "01 · MINE & CONCENTRATE", "Bauxite, Concentrate, Energy & Carbon Sourcing", "Captive mines, copper concentrate, calcined coke & LME hedging", "Secures ore, concentrate, pitch/anodes, and energy contracts hedged against LME metal indices.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("mine_concentrate_sourcing", "01 · MINE & CONCENTRATE", "Bauxite, Concentrate, Energy & Carbon Sourcing", "Captive mines, copper concentrate, calcined coke & LME hedging", "Secures ore, concentrate, pitch/anodes, and energy contracts hedged against LME metal indices.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("metal_ibp_margin_mix", "02 · METAL IBP & ALLOYS", "Smelter-to-Mill S&OP, Alloy Mix & OEM Pricing", "Auto sheet, beverage can-stock, extrusions & conversion premiums", "Optimizes hot-metal allocation across ingot, billet, wire-rod, and high-margin flat-rolled alloys.", "#2563eb", "demand_wave", ["demand_forecasting", "trade_promotion", "sop_ibp", "portfolio_sku"]),
             ("smelters_rolling_mills", "03 · SMELTERS & ROLLING", "Refining, Potlines, Cast-House & Rolling Mills", "Potline amperage, width-jump rolling campaigns & ultrasonic QA", "Synchronizes cast-house melt schedules, hot/cold mill width sequences, and metallurgical surface QA.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("coil_yards_oem_dispatch", "04 · YARDS, RAIL & OEM", "Heavy Coil Yards, Captive Rakes & Global Dispatch", "Overhead crane coil bays, rail rakes, port drayage & JIT Kanban", "Unifies slab/coil yard positioning with heavy-haul rail, ocean breakbulk exports, and OEM Kanban delivery.", "#0284c7", "corridor_lifo", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility", "first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier"]),
-            ("closed_loop_scrap_cbam", "05 · SCRAP & EU CBAM", "Closed-Loop UBC Scrap Remelt, Claims & Carbon", "Customer stamping scrap, steel stillages & Scope-3 CBAM ledger", "orchestrates closed-loop aluminium/copper scrap remelting, OEM surface claims, and EU CBAM carbon passports.", "#059669", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("closed_loop_scrap_cbam", "05 · SCRAP & EU CBAM", "Closed-Loop UBC Scrap Remelt, Claims & Carbon", "Customer stamping scrap, steel stillages & Scope-3 CBAM ledger", "orchestrates closed-loop aluminium/copper scrap remelting, OEM surface claims, and EU CBAM carbon passports.", "#059669", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "Auto, Can-Stock & Industrial Alloy Demand",
@@ -295,7 +295,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "Alloy Grade, Gauge & Coil Width Rationalization",
             "supplier_network": "Mine-to-Smelter & Sub-Tier Chemical Suppliers",
             "material_packaging": "Alumina, Copper Concentrate, Coke & Pitch Sourcing",
-            "contract_po": "LME-Indexed Offtake & Toll-Conversion Contracts",
+            "contract_po_mgmt": "LME-Indexed Offtake & Toll-Conversion Contracts",
             "production_scheduling": "Cast-House Melt & Rolling Width-Jump Sequencing",
             "capacity_planning": "Potline Amperage, Furnace & Mill OEE",
             "quality_compliance": "Ultrasonic Surface Vision & Metallurgical Certs",
@@ -306,9 +306,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "Service-Center & OEM Kanban Replenishment",
             "last_mile_delivery": "Heavy Flatbed Coil & Extrusion Site Delivery",
             "route_carrier": "Heavy-Haul Axle Load & Ocean/Rail Freight Audit",
-            "returns_claims": "OEM Surface-Defect Claims & Coil Rework",
+            "returns_claims_mgmt": "OEM Surface-Defect Claims & Coil Rework",
             "expiry_markdowns": "Off-Spec Prime/Secondary Coil Re-Allocation",
-            "pallet_tote": "Closed-Loop Scrap Remelt & Steel Stillage Return",
+            "pallet_tote_reclamation": "Closed-Loop Scrap Remelt & Steel Stillage Return",
         },
         "processes": {
             "f2f": ("Mine-to-Mill Forecast-to-Fulfill", "Synchronizing smelter hot-metal output with downstream rolling mill width sequences and OEM schedules."),
@@ -347,11 +347,11 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "",
         "custom_pillars": [
             ("bev_foods_ibp", "01 · BEVERAGE & FOODS IBP", "Integrated S&OP, Seasonal Demand & Pack Mix", "Monsoon/winter beverage shifts, harvest sync & pack architecture", "Aligns regional tea, coffee, salt, and staples velocity with seasonal crop cycles and pack-size economics.", "#2563eb", "demand_wave", ["demand_forecasting", "sop_ibp", "portfolio_sku"]),
-            ("tea_salt_agri_sourcing", "02 · AUCTIONS & AGRI BUYING", "Tea Auctions, Salt, Pulses & Packaging Sourcing", "Garden/auction tasting lots, organic pulses & barrier pouches", "Optimizes tea auction lot buying, farmgate pulse/spice sourcing, and recyclable pouch procurement.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("tea_salt_agri_sourcing", "02 · AUCTIONS & AGRI BUYING", "Tea Auctions, Salt, Pulses & Packaging Sourcing", "Garden/auction tasting lots, organic pulses & barrier pouches", "Optimizes tea auction lot buying, farmgate pulse/spice sourcing, and recyclable pouch procurement.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("blending_packing_qa", "03 · BLENDING & PACKING", "Tea/Coffee Blending, Packing Centers & FSSAI QA", "Master blend consistency, high-speed pouch lines & co-packers", "Schedules blending drums, high-speed form-fill-seal lines, and co-manufacturing quality release.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("mother_depots_cfas", "04 · MOTHER HUBS & CFAs", "Regional Mother Warehouses & CFA Inventory", "Multi-echelon safety stocks, FEFO slotting & channel ATP", "Balances freshness-sensitive inventory across mother warehouses, CFAs, and e-commerce fulfillment nodes.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility"]),
             ("direct_trade_qcomm", "05 · GT, MT & Q-COMM REACH", "Stockist Replenishment, Schemes & Fleet Ops", "Direct urban outlets, rural super-stockists, MT & dark stores", "Synchronizes trade schemes, primary/secondary fleet dispatch, and quick-commerce slot replenishment.", "#059669", "corridor_lifo", ["trade_promotion", "first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier"]),
-            ("freshness_sustainability", "06 · FRESHNESS & SUSTAIN", "Aroma/Shelf-Life Governance, Claims & Packaging", "Near-expiry rotation, distributor claims & recyclable loops", "Protects beverage aroma/freshness windows, automates trade claims, and governs sustainable packaging.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("freshness_sustainability", "06 · FRESHNESS & SUSTAIN", "Aroma/Shelf-Life Governance, Claims & Packaging", "Near-expiry rotation, distributor claims & recyclable loops", "Protects beverage aroma/freshness windows, automates trade claims, and governs sustainable packaging.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "Regional Beverage & Staples Demand Sensing",
@@ -360,7 +360,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "Sachet, Caddy & Family Pack Rationalization",
             "supplier_network": "Tea Estates, Mandis & Co-Packer Ecosystem",
             "material_packaging": "Tea/Coffee Lots, Pulses & Barrier Laminates",
-            "contract_po": "Auction Settlements & Co-Packer Contracts",
+            "contract_po_mgmt": "Auction Settlements & Co-Packer Contracts",
             "production_scheduling": "Master Blending & Form-Fill-Seal Scheduling",
             "capacity_planning": "Packing Center OEE & Co-Packer Allocation",
             "quality_compliance": "Sensory Blend, Moisture & FSSAI Vision QA",
@@ -371,9 +371,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "Distributor, MT & Dark-Store Replenishment",
             "last_mile_delivery": "Urban Beat & Quick-Commerce Slot Dispatch",
             "route_carrier": "Primary/Secondary Carrier & Freight Audit",
-            "returns_claims": "Trade Damage & Shortage Claim Triage",
+            "returns_claims_mgmt": "Trade Damage & Shortage Claim Triage",
             "expiry_markdowns": "FEFO Freshness & Slow-Mover Re-Allocation",
-            "pallet_tote": "Recyclable Pouch & Returnable Pallet Loop",
+            "pallet_tote_reclamation": "Recyclable Pouch & Returnable Pallet Loop",
         },
         "processes": {
             "f2f": ("Garden-and-Farm-to-Cup Forecast-to-Fulfill", "Linking tea auction & pulse harvests to blending centers, CFAs, and retail/Q-Comm demand."),
@@ -412,11 +412,11 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "",
         "custom_pillars": [
             ("customer_ibp_promo", "01 · CUSTOMER IBP & NRM", "Customer IBP, Demand Sensing & Revenue Growth", "POS velocity, net revenue management & launch analogs", "Unifies AI demand sensing, joint retail business planning, and promotional lift optimization.", "#2563eb", "demand_wave", ["demand_forecasting", "trade_promotion", "sop_ibp", "portfolio_sku"]),
-            ("partner_sourcing", "02 · PARTNER SOURCING", "Surfactants, Actives, Resins & Supplier Network", "Oleochemicals, fragrances, PCR plastics & 3-way match", "Manages multi-tier chemical/packaging supplier resilience, parametric should-costing, and autonomous POs.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("partner_sourcing", "02 · PARTNER SOURCING", "Surfactants, Actives, Resins & Supplier Network", "Oleochemicals, fragrances, PCR plastics & 3-way match", "Manages multi-tier chemical/packaging supplier resilience, parametric should-costing, and autonomous POs.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("lighthouse_factories", "03 · LIGHTHOUSE PLANTS", "Batch Formulation, High-Speed Filling & QA", "Clean-in-Place (CIP) changeovers, filling OEE & vision QA", "Optimizes batch vessel sequencing, high-speed bottle/sachet filling lines, and inline quality release.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("mixing_centers_atp", "04 · MIXING CENTERS & DC", "Regional Mixing Centers, Automated DCs & ATP", "Multi-echelon inventory, robotic slotting & omnichannel ATP", "Positions safety stock across plant DCs, regional mixing centers, and e-commerce fulfillment nodes.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility"]),
             ("omnichannel_logistics", "05 · COLLABORATIVE FLEET", "Primary Linehaul, Retail Replenishment & Fleet", "Full-truckload cube consolidation, retail OTIF & urban delivery", "Orchestrates plant-to-DC linehaul, customer collaborative replenishment, and carrier freight audit.", "#059669", "corridor_lifo", ["first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier"]),
-            ("regenerative_circular", "06 · REGENERATIVE LOOP", "PCR Plastic Circularity, Claims & Markdowns", "Recycled resin loops, retail deduction audit & shelf-life", "Governs post-consumer recycled (PCR) packaging targets, retail returns/claims, and slow-mover clearance.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("regenerative_circular", "06 · REGENERATIVE LOOP", "PCR Plastic Circularity, Claims & Markdowns", "Recycled resin loops, retail deduction audit & shelf-life", "Governs post-consumer recycled (PCR) packaging targets, retail returns/claims, and slow-mover clearance.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {},
         "processes": {},
@@ -451,12 +451,12 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "Hidden for Automotive OEM fit: discrete vehicle & spare-parts supply chain via vendor parks, auto-rakes, and dealerships (no cold-chain, perishable food expiry, or grocery planograms).",
         "custom_pillars": [
             ("model_variant_ibp", "01 · MODEL & VARIANT S&OP", "Model-Variant Demand, Trim Mix & Launch IBP", "Dealer booking velocity, EV/ICE trim mix & new model ramps", "Aligns regional dealership bookings and model/color/trim mix with multi-plant assembly capacity.", "#2563eb", "demand_wave", ["demand_forecasting", "sop_ibp", "portfolio_sku"]),
-            ("tier_n_vendor_park", "02 · VENDOR PARK & SOURCING", "Tier-1/2/3 Vendor Localization, Chips & Tooling", "JIS supplier parks, steel/aluminium coils, semiconductors & PPAP", "Governs multi-tier component risk, sheet-metal/alloy indexing, and automated vendor scheduling agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("tier_n_vendor_park", "02 · VENDOR PARK & SOURCING", "Tier-1/2/3 Vendor Localization, Chips & Tooling", "JIS supplier parks, steel/aluminium coils, semiconductors & PPAP", "Governs multi-tier component risk, sheet-metal/alloy indexing, and automated vendor scheduling agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("press_paint_assembly", "03 · PRESS, PAINT & ASSEMBLY", "Mixed-Model Line Sequencing, Paint-Shop & QA", "Color-batch paint optimization, weld robotics OEE & torque QA", "Sequences mixed-model assembly lines at takt-time while minimizing paint-shop purge waste and defects.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("parts_warehousing", "04 · GENUINE PARTS & YARDS", "Genuine Spare-Parts Depots & Vehicle Stockyards", "VOR spare-parts MEIO, high-bay bin slotting & VIN yard tracking", "Optimizes regional spare-parts fill rates and finished-vehicle factory stockyard staging.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility"]),
             ("auto_rake_carrier_fleet", "05 · AUTO-RAKE & CARRIERS", "Rail Auto-Wagons, Car-Carrier Trailers & Export", "Bi-level rail rakes, port Ro-Ro drayage & transporter audit", "Maximizes rail share via dedicated auto-wagons and optimizes multi-car trailer load consolidation.", "#4f46e5", "corridor_lifo", ["first_mid_mile", "route_carrier"]),
             ("dealer_allocation_vor", "06 · DEALER & SERVICE NETWORK", "Dealership Vehicle Allocation, Schemes & VOR Parts", "Dealer wholesale dispatch, exchange schemes & workshop milk-runs", "Coordinates dealer inventory allocation, retail finance/exchange schemes, and rapid workshop parts delivery.", "#059669", "demand_wave", ["trade_promotion", "store_replenishment", "last_mile_delivery"]),
-            ("warranty_returnable_racks", "07 · WARRANTY & STEEL RACKS", "Warranty Part Recovery, Remanufacturing & Racks", "Failed-part RMA root cause, transit damage & returnable stillages", "Tracks returnable vendor steel racks/dunnage, transit scratch claims, and warranty part remanufacturing.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("warranty_returnable_racks", "07 · WARRANTY & STEEL RACKS", "Warranty Part Recovery, Remanufacturing & Racks", "Failed-part RMA root cause, transit damage & returnable stillages", "Tracks returnable vendor steel racks/dunnage, transit scratch claims, and warranty part remanufacturing.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {
             "demand_forecasting": "Regional Dealership Booking & Trim-Mix Sensing",
@@ -465,7 +465,7 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "portfolio_sku": "Model-Variant, Color & Trim Rationalization",
             "supplier_network": "Tier-1/2/3 Vendor Park & Semiconductor Risk",
             "material_packaging": "Auto-Grade Steel, Aluminium & Tooling Should-Cost",
-            "contract_po": "Blanket Scheduling Agreements & 3-Way Match",
+            "contract_po_mgmt": "Blanket Scheduling Agreements & 3-Way Match",
             "production_scheduling": "Mixed-Model Takt & Paint-Batch Sequencing",
             "capacity_planning": "Weld/Press Robotics OEE & Shift Manning",
             "quality_compliance": "End-of-Line Vision, Torque & PPAP Traceability",
@@ -476,9 +476,9 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
             "store_replenishment": "Dealership Stock & Workshop VOR Replenishment",
             "last_mile_delivery": "Multi-Car Carrier & City Parts Milk-Run Routing",
             "route_carrier": "Car-Carrier Fleet & Freight Detention Audit",
-            "returns_claims": "Warranty Part RMA & Transit Damage Claims",
+            "returns_claims_mgmt": "Warranty Part RMA & Transit Damage Claims",
             "expiry_markdowns": "Model-Year Changeover & Slow-Moving Parts Clearance",
-            "pallet_tote": "Vendor Returnable Steel Rack & Dunnage Loop",
+            "pallet_tote_reclamation": "Vendor Returnable Steel Rack & Dunnage Loop",
         },
         "processes": {
             "f2f": ("Booking-to-Assembly Forecast-to-Fulfill", "Connecting dealer variant bookings to vendor-park JIS call-offs and mixed-model assembly."),
@@ -517,11 +517,11 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "Hidden for Regulated Pharma fit: prescription hospital/wholesaler/pharmacy GDP distribution (no fashion keep-it refunds or supermarket aisle planograms).",
         "custom_pillars": [
             ("therapeutic_ibp", "01 · THERAPEUTIC & TENDER IBP", "Epidemiology Demand, Tender Bids & Launch IBP", "Seasonal disease surges, institutional tenders & LOE/launch ramps", "Forecasts prescription, hospital tender, and seasonal demand synchronized with regulatory market authorizations.", "#2563eb", "demand_wave", ["demand_forecasting", "trade_promotion", "sop_ibp", "portfolio_sku"]),
-            ("api_excipient_sourcing", "02 · API & STERILE SOURCING", "API Intermediates, Excipients, Vials & CMO Sourcing", "DMF-qualified suppliers, sterile glass/stoppers & CMO governance", "Qualifies multi-source API/excipient vendors and manages contract manufacturing (CMO) supply agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("api_excipient_sourcing", "02 · API & STERILE SOURCING", "API Intermediates, Excipients, Vials & CMO Sourcing", "DMF-qualified suppliers, sterile glass/stoppers & CMO governance", "Qualifies multi-source API/excipient vendors and manages contract manufacturing (CMO) supply agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("gmp_formulation_qa", "03 · cGMP PLANTS & eBR QA", "API Synthesis, Sterile Fill-Finish & Batch Release", "Campaign scheduling, cleanroom OEE & LIMS/eBR release-by-exception", "Optimizes sterile/OSD suite changeovers and cuts batch record quality release lead-times from weeks to hours.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("gdp_vault_warehousing", "04 · GDP & SERIALIZED HUBS", "GDP Cold-Vaults, FEFO Buffers & Lot Serialization", "2–8°C / -20°C vaults, quarantine holds & serialized stock ATP", "Positions lot-tracked safety stock across regional GDP depots while preventing patient drug shortages.", "#0284c7", "warehouse_rack", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility"]),
             ("validated_cold_logistics", "05 · 2–8°C COLD LOGISTICS", "Validated Air/Ocean Reefers & Wholesaler Dispatch", "Thermal lane qualification, excursion triage & hospital delivery", "Monitors real-time thermal logger telemetry across air/road lanes and prioritizes life-critical hospital orders.", "#059669", "corridor_lifo", ["first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier"]),
-            ("recall_expiry_containers", "06 · RECALL, FEFO & PASSIVE", "FEFO Expiry Prevention, DSCSA Recalls & Thermal Shippers", "Short-dated stock reallocation, recall trace & reusable phase-change boxes", "Minimizes expiry destruction, automates serialized lot returns, and recovers high-cost passive thermal shippers.", "#e11d48", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("recall_expiry_containers", "06 · RECALL, FEFO & PASSIVE", "FEFO Expiry Prevention, DSCSA Recalls & Thermal Shippers", "Short-dated stock reallocation, recall trace & reusable phase-change boxes", "Minimizes expiry destruction, automates serialized lot returns, and recovers high-cost passive thermal shippers.", "#e11d48", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {},
         "processes": {
@@ -561,10 +561,10 @@ DIVISION_ARCHETYPES: Dict[str, Dict[str, Any]] = {
         "hide_reason": "Hidden for Enterprise Tech & Hardware Operations fit: B2B server/device staging, FSL spares, and ODM sourcing (no cold-chain, perishable food, or retail grocery aisles).",
         "custom_pillars": [
             ("program_demand_ibp", "01 · DEPLOYMENT & SPARES IBP", "Client Rollout Demand, Refresh S&OP & Lifecycle", "Data-center rack rollouts, enterprise refresh cycles & EOL transitions", "Synchronizes enterprise deployment pipelines and 4-hour SLA spare-part buffers with ODM lead-times.", "#2563eb", "demand_wave", ["demand_forecasting", "trade_promotion", "sop_ibp", "portfolio_sku"]),
-            ("odm_semicon_sourcing", "02 · ODM, SILICON & CONTRACTS", "Semiconductor, Server ODM & Strategic Sourcing", "GPU/ASIC allocation, EMS should-costing & MSA contract governance", "Secures long-lead silicon, server/network hardware, and global vendor service-level agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po"]),
+            ("odm_semicon_sourcing", "02 · ODM, SILICON & CONTRACTS", "Semiconductor, Server ODM & Strategic Sourcing", "GPU/ASIC allocation, EMS should-costing & MSA contract governance", "Secures long-lead silicon, server/network hardware, and global vendor service-level agreements.", "#7c3aed", "supplier_graph", ["supplier_network", "material_packaging", "contract_po_mgmt"]),
             ("staging_integration_qa", "03 · RACK STAGING & ODM QA", "ODM Assembly, Rack Burn-In & ECO Cutovers", "Custom rack configuration, burn-in testing & zero-obsolescence ECOs", "Schedules rack integration centers, firmware/burn-in validation, and seamless hardware revision cutovers.", "#ea580c", "factory_arm", ["production_scheduling", "capacity_planning", "quality_compliance"]),
             ("fsl_global_logistics", "04 · FSL DEPOTS & GLOBAL TRADE", "Forward Stocking Locations (FSL) & White-Glove Logistics", "4-hour SLA spare hubs, customs/IOR clearance & air-ride delivery", "Positions critical spares across global FSLs and orchestrates customs-cleared white-glove site delivery.", "#0284c7", "corridor_lifo", ["positioning_optimization", "warehouse_operations", "omnichannel_visibility", "first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier"]),
-            ("rma_itad_circularity", "05 · RMA REPAIR & ITAD LOOP", "RMA Diagnostics, Refurbishment & Certified E-Waste", "Board-level RMA triage, harvest-for-spares & Scope-3 ledger", "Automates RMA failure triage, component refurbishment, and certified IT Asset Disposition (ITAD).", "#059669", "conveyor_rack", ["returns_claims", "expiry_markdowns", "pallet_tote"]),
+            ("rma_itad_circularity", "05 · RMA REPAIR & ITAD LOOP", "RMA Diagnostics, Refurbishment & Certified E-Waste", "Board-level RMA triage, harvest-for-spares & Scope-3 ledger", "Automates RMA failure triage, component refurbishment, and certified IT Asset Disposition (ITAD).", "#059669", "conveyor_rack", ["returns_claims_mgmt", "expiry_markdowns", "pallet_tote_reclamation"]),
         ],
         "sub_pillars": {},
         "processes": {
@@ -875,8 +875,10 @@ def synthesize_domain_twin(
     progress_cb: Optional[Callable[[Dict[str, Any]], None]] = None,
 ) -> TwinOverlaySpec:
     """Builds a complete, zero-breakage `TwinOverlaySpec` grounded in authentic industry & division structure."""
+    from datetime import datetime, timezone
     from enterprise_twin.tools.public_web_career_miner import (
         fetch_wikipedia_company_summary,
+        get_six_month_window,
         search_public_career_titles,
     )
 
@@ -1039,6 +1041,7 @@ def synthesize_domain_twin(
             )
         )
 
+    win = get_six_month_window()
     spec = TwinOverlaySpec(
         twin_slug=twin_slug,
         company_name=company_name,
@@ -1054,6 +1057,8 @@ def synthesize_domain_twin(
         grounding_citations=citations,
         career_title_examples=merged_career_titles[:8],
         terminology_highlights=arch["terms"],
+        research_window_label=f"{win['window_label']} · Verified Career Portals & Domain Synthesis",
+        research_refreshed_at=datetime.now(timezone.utc).isoformat(),
         generation_model="Enterprise Twin Career & Domain Engine + Live Web/Logo Grounding",
     )
     return validate_and_normalize_overlay(spec)

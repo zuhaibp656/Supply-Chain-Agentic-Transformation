@@ -921,16 +921,16 @@
 
         <div class="flow-node-card fly-up delay-1" id="stPillars">
           <div class="flow-icon">🧭</div>
-          <div class="flow-kicker">02 &middot; CAREER PORTALS &amp; ROLES</div>
-          <div class="flow-title">Job Portals &amp; Org Pillars</div>
-          <div class="flow-sub">Mines LinkedIn, Naukri, Glassdoor &amp; corporate careers to craft 4–8 custom pillars &amp; 60 role stories.</div>
+          <div class="flow-kicker">02 &middot; LAST 6 MO JDs &amp; VERIFIED ARTICLES</div>
+          <div class="flow-title">Dynamic Pillars &amp; Roles</div>
+          <div class="flow-sub">Mines active &amp; last-6-months JDs plus trusted articles to add/remove pillars (3–8) and stitch real workflows.</div>
         </div>
 
         <div class="flow-node-card fly-up delay-2" id="stFilter">
           <div class="flow-icon">✦</div>
-          <div class="flow-kicker">03 &middot; GEMINI 3.8 FLASH</div>
-          <div class="flow-title">Smart 60-Agent Stories</div>
-          <div class="flow-sub">Parallel specialists write crisp 2-line agent stories and hide inapplicable channel agents.</div>
+          <div class="flow-kicker">03 &middot; TIGHT AGENT ALIGNMENT</div>
+          <div class="flow-title">Pillar-Aligned AI Agents</div>
+          <div class="flow-sub">Aligns every persona and AI agent strictly to active company pillars while cleanly omitting inapplicable functions.</div>
         </div>
       </div>
 
@@ -1111,22 +1111,27 @@
       box.innerHTML = filtered.map(t => {
         const active = t.active_agents_count || 60;
         const pCount = t.active_pillars_count || 6;
+        const omittedCnt = t.omitted_sub_pillars_count || 0;
         const portalUrl = `/t/${encodeURIComponent(t.twin_slug)}`;
         const coName = t.canonical_name || t.company_name;
         const divName = t.division_name || '';
+        const refreshedRaw = t.research_refreshed_at || t.updated_at || '';
+        const refreshedShort = refreshedRaw ? new Date(refreshedRaw).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '';
         return `
-          <div class="twin-card">
+          <div class="twin-card" data-slug="${escHtml(t.twin_slug)}">
             <div class="twin-id-row">
               ${renderLogoPlate(t, coName)}
               <div style="min-width:0;">
                 <div class="twin-co-name">${escHtml(coName)}</div>
                 <span class="twin-div-pill">${escHtml(divName || 'Enterprise Supply Chain')}</span>
+                ${refreshedShort ? `<div style="font-size:11px; color:var(--text-muted); margin-top:5px;">Last verified: ${escHtml(refreshedShort)}${omittedCnt ? ` &middot; ${omittedCnt} inapplicable functions omitted` : ''}</div>` : ''}
               </div>
             </div>
+            <div class="twin-live-status" style="display:none; font-size:12px; color:var(--sc-cyan); font-weight:600; padding:8px 10px; border-radius:10px; background:rgba(56,189,248,0.09); border:1px solid rgba(56,189,248,0.28);"></div>
             <div class="twin-meta-row">
               <span class="twin-agent-count">${pCount} Pillars &middot; ${active}/60 Agents</span>
               <div class="twin-card-btns">
-                <button type="button" class="btn-sm" title="Re-fetch latest <=1 yr JDs & official company sources" onclick="refreshSavedTwin('${escHtml(t.twin_slug)}', '${escHtml(coName)}', '${escHtml(divName)}', this)">↻ Refresh</button>
+                <button type="button" class="btn-sm" title="Re-research active & last-6-months JDs and verified articles in-place" onclick="refreshSavedTwin('${escHtml(t.twin_slug)}', '${escHtml(coName)}', '${escHtml(divName)}', this)">↻ Refresh</button>
                 <button type="button" class="btn-sm" onclick="copyTwinUrl('${escHtml(t.twin_slug)}', this)">Copy Link</button>
                 <button type="button" class="btn-sm" onclick="openFineTuneModal('${escHtml(t.twin_slug)}')">Edit</button>
                 <a class="btn-sm launch" href="${portalUrl}">Launch &rarr;</a>
@@ -1138,24 +1143,26 @@
     }
 
     async function refreshSavedTwin(slug, companyName, divisionName, btnEl) {
-      if (!companyName || btnEl.dataset.busy === '1') return;
+      if (!slug || btnEl.dataset.busy === '1') return;
       btnEl.dataset.busy = '1';
       const orig = btnEl.textContent;
       btnEl.textContent = '↻ 5%...';
+      const cardEl = btnEl.closest('.twin-card');
+      const statusEl = cardEl ? cardEl.querySelector('.twin-live-status') : null;
+      if (statusEl) {
+        statusEl.style.display = 'block';
+        statusEl.textContent = `Mining active & last-6-months JDs and verified articles for ${companyName || slug}...`;
+      }
       try {
-        const resp = await fetch('/api/v1/twins/generate-stream', {
+        const resp = await fetch(`/api/v1/twins/${encodeURIComponent(slug)}/refresh-stream`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            company_name: companyName,
-            division_name: divisionName || '',
-            force_refresh: true
-          })
+          headers: { 'Content-Type': 'application/json' }
         });
-        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        if (!resp.ok || !resp.body) throw new Error('HTTP ' + resp.status);
         const reader = resp.body.getReader();
         const decoder = new TextDecoder();
         let buf = '';
+        let streamErr = '';
         while (true) {
           const { done, value } = await reader.read();
           if (done) break;
@@ -1163,22 +1170,33 @@
           const parts = buf.split('\n\n');
           buf = parts.pop() || '';
           for (const chunk of parts) {
-            const line = chunk.trim();
-            if (!line.startsWith('data:')) continue;
+            const dataLine = chunk.split('\n').find(l => l.startsWith('data:'));
+            if (!dataLine) continue;
+            let ev = null;
             try {
-              const ev = JSON.parse(line.slice(5).trim());
-              if (ev.pct) btnEl.textContent = `↻ ${ev.pct}%`;
-              if (ev.stage === 'error') throw new Error(ev.error || 'Refresh failed');
-            } catch (e) {}
+              ev = JSON.parse(dataLine.slice(5).trim());
+            } catch (parseErr) {
+              continue;
+            }
+            if (ev && ev.pct) btnEl.textContent = `↻ ${ev.pct}%`;
+            if (ev && ev.message && statusEl) {
+              statusEl.textContent = `[${ev.pct || 0}%] ${ev.message}`;
+            }
+            if (ev && ev.stage === 'error') {
+              streamErr = ev.error || 'Refresh failed';
+            }
           }
         }
-        await loadSavedTwins();
+        if (streamErr) throw new Error(streamErr);
+        await fetchSavedTwins();
         btnEl.textContent = '✓ Refreshed';
-        setTimeout(() => { btnEl.textContent = orig; btnEl.dataset.busy = ''; }, 2000);
+        if (statusEl) statusEl.textContent = '✓ Rebuilt with latest active/6-month JDs & verified articles.';
+        setTimeout(() => { btnEl.textContent = orig; btnEl.dataset.busy = ''; }, 2400);
       } catch (err) {
         btnEl.textContent = '⚠ Retry';
+        if (statusEl) statusEl.textContent = `Refresh error: ${err.message || err}`;
         btnEl.dataset.busy = '';
-        setTimeout(() => { btnEl.textContent = orig; }, 2200);
+        setTimeout(() => { btnEl.textContent = orig; }, 2600);
       }
     }
 

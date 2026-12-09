@@ -186,6 +186,8 @@ class JobDescriptionProofItem(BaseModel):
     process_clues_from_jd: str = Field(default="", description="Concrete internal workflows, ERP/APS modules, and operational cadences disclosed in the JD")
     jd_verification_url: str = Field(default="", description="Direct URL to the posted job requisition or official career team page")
     live_search_url: str = Field(default="", description="Always-live filtered Career / LinkedIn Jobs search URL scoped to this company and pillar function")
+    posted_recency: str = Field(default="", description="Active / posting recency window within the last 6 months (e.g. 'Active · Oct 2026')")
+    source_platform: str = Field(default="", description="Trusted career platform or ATS (e.g. 'Official Careers', 'LinkedIn Jobs', 'Workday', 'Greenhouse ATS')")
 
 
 class CustomPillarSpec(BaseModel):
@@ -261,14 +263,19 @@ class TwinOverlaySpec(BaseModel):
     process_overrides: Dict[str, ProcessJourneyOverrideSpec] = Field(default_factory=dict)
     hidden_agent_ids: List[str] = Field(default_factory=list)
     hidden_persona_ids: List[str] = Field(default_factory=list)
+    omitted_sub_pillar_ids: List[str] = Field(default_factory=list, description="Canonical sub-pillars intentionally removed because this enterprise does not operate those functions")
+    omitted_pillars_rationale: List[str] = Field(default_factory=list, description="Plain-English rationale explaining pillars added or removed to match the company's real operations")
     active_pillars_count: int = 6
     active_agents_count: int = 60
     active_personas_count: int = 60
     active_sub_pillars_count: int = 20
     architecture_methodology_note: str = ""
     grounding_citations: List[GroundingCitation] = Field(default_factory=list)
+    verified_articles: List[GroundingCitation] = Field(default_factory=list, description="Well-documented company websites, annual reports, and verified supply chain process articles")
     career_title_examples: List[str] = Field(default_factory=list)
     terminology_highlights: List[str] = Field(default_factory=list)
+    research_window_label: str = Field(default="", description="Active & last-6-months recency window used during synthesis")
+    research_refreshed_at: str = Field(default="", description="ISO-8601 UTC timestamp of the last live research refresh")
     created_at: str = ""
     updated_at: str = ""
     generation_model: str = "Gemini 3.1 Pro + Gemini 3.8 Flash (Google Search Grounded)"
@@ -311,11 +318,19 @@ def strip_unverified_currency_claims(val: Optional[str]) -> str:
 
 
 def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
-    """Enforces strict catalog integrity across 4–8 dynamic Operating Pillars so no view can ever break."""
+    """Enforces strict catalog integrity across 3–8 dynamic Operating Pillars (supporting pillar add/remove) so no view can ever break."""
+    from enterprise_twin.tools.public_web_career_miner import get_six_month_window, is_trusted_source_url
+
     cat = load_canonical_catalog()
     depts = cat["departments"]
     personas_cat = cat["personas"]
     agents_cat = cat["agents"]
+
+    _sp_alias_to_catalog = {
+        "contract_po": "contract_po_mgmt",
+        "returns_claims": "returns_claims_mgmt",
+        "pallet_tote": "pallet_tote_reclamation",
+    }
 
     spec.brand.brand_accent = clamp_brand_hex(spec.brand.brand_accent, "#38bdf8")
     spec.brand.canonical_name = clean_ui_text(spec.brand.canonical_name or spec.company_name, 90)
@@ -327,6 +342,8 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
         if spec.division_name
         else spec.canonical_name
     )
+    if not spec.research_window_label:
+        spec.research_window_label = f"{get_six_month_window()['window_label']} · Verified Career Portals, JDs & Official Articles"
 
     # Build canonical lookup of sub-pillars -> [(agentId, personaId)]
     sp_items_map: Dict[str, List[Dict[str, str]]] = {}
@@ -334,6 +351,7 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
     sp_default_dept: Dict[str, str] = {}
     dept_agents_map: Dict[str, List[str]] = {d_id: [] for d_id in depts}
     agent_to_persona: Dict[str, str] = {}
+    persona_to_agents: Dict[str, List[str]] = {}
     ordered_all_sp_ids: List[str] = []
 
     for d_id, d_obj in depts.items():
@@ -348,6 +366,7 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                 pid = item["personaId"]
                 dept_agents_map[d_id].append(aid)
                 agent_to_persona[aid] = pid
+                persona_to_agents.setdefault(pid, []).append(aid)
 
                 if sp_id not in spec.sub_pillar_overrides:
                     spec.sub_pillar_overrides[sp_id] = SubPillarOverrideSpec(
@@ -367,7 +386,7 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                         sub_pillar_id=sp_id,
                         canonical_name=agents_cat[aid]["name"],
                         is_relevant=True,
-                        division_context=f"Supports {spec.display_label} across {spo.custom_name}.",
+                        division_context=f"Supports {spec.display_label} across {spec.sub_pillar_overrides[sp_id].custom_name}.",
                     )
 
                 if pid in personas_cat and pid not in spec.persona_overrides:
@@ -385,86 +404,64 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                         agentic_impact=dil0.get("after", "Autonomous Gemini AI orchestration with governed write-back."),
                     )
 
-    # Safety Guardrail: Keep at least 3 relevant agents per canonical domain so no functional area vanishes completely
-    for d_id, aid_list in dept_agents_map.items():
-        rel_in_dept = [
-            a
-            for a in aid_list
-            if spec.agent_relevance.get(
-                a, AgentRelevanceSpec(agent_id=a, dept_id=d_id, sub_pillar_id="", canonical_name=a)
-            ).is_relevant
-        ]
-        if len(rel_in_dept) < 3:
-            for a in aid_list:
-                if a in spec.agent_relevance and not spec.agent_relevance[a].is_relevant:
-                    spec.agent_relevance[a].is_relevant = True
-                    spec.agent_relevance[a].hidden_reason = ""
-                    rel_in_dept.append(a)
-                    if len(rel_in_dept) >= 3:
-                        break
+    # Normalize intentionally omitted sub-pillars (canonical functions that do NOT exist at this company)
+    raw_omitted: List[str] = []
+    for raw_s in (spec.omitted_sub_pillar_ids or []):
+        mapped_s = _sp_alias_to_catalog.get(str(raw_s).strip(), str(raw_s).strip())
+        if mapped_s in sp_items_map and mapped_s not in raw_omitted:
+            raw_omitted.append(mapped_s)
+    # Never allow omitting more than 12 sub-pillars (must retain at least 8 core operating sub-pillars)
+    if len(raw_omitted) > 12:
+        raw_omitted = raw_omitted[:12]
+    omitted_sp_set = set(raw_omitted)
+    spec.omitted_sub_pillar_ids = raw_omitted
+    spec.omitted_pillars_rationale = [
+        clean_ui_text(strip_unverified_currency_claims(r), 260)
+        for r in (spec.omitted_pillars_rationale or [])
+        if str(r or "").strip()
+    ][:8]
 
-    # Clean all Persona & Agent strings (2-line plain-English story budgets, zero fabricated currency claims)
-    for pid, po in spec.persona_overrides.items():
-        p_base_name = personas_cat.get(pid, {}).get("name", pid)
-        po.title = clean_ui_text(po.title or p_base_name, 92)
-        po.role = clean_ui_text(po.role or p_base_name, 120)
-        po.summary = clean_ui_text(strip_unverified_currency_claims(po.summary), 340)
-        po.manual_toil = clean_ui_text(strip_unverified_currency_claims(po.manual_toil), 280)
-        po.agentic_impact = clean_ui_text(strip_unverified_currency_claims(po.agentic_impact), 280)
-        po.grounding_source = clean_ui_text(po.grounding_source, 120)
+    # Mark every agent inside an intentionally omitted sub-pillar as `is_relevant = False`
+    for om_sp in raw_omitted:
+        sp_lbl = sp_name_map.get(om_sp, om_sp)
+        for it in sp_items_map.get(om_sp, []):
+            aid = it["agentId"]
+            if aid in spec.agent_relevance:
+                spec.agent_relevance[aid].is_relevant = False
+                if not spec.agent_relevance[aid].hidden_reason:
+                    spec.agent_relevance[aid].hidden_reason = (
+                        f"Omitted function for {spec.canonical_name}: '{sp_lbl}' does not apply to this enterprise's verified operating model."
+                    )
 
-    hidden_agents: List[str] = []
-    hidden_personas: List[str] = []
-    for aid, ar in spec.agent_relevance.items():
-        ar.division_context = clean_ui_text(strip_unverified_currency_claims(ar.division_context), 300)
-        ar.hidden_reason = clean_ui_text(ar.hidden_reason, 175)
-        ar.custom_agent_name = clean_ui_text(ar.custom_agent_name, 56)
-        if not ar.is_relevant or ar.custom_agent_name == ar.canonical_name:
-            ar.custom_agent_name = ""
-        if not ar.is_relevant:
-            hidden_agents.append(aid)
-            paired_pid = agent_to_persona.get(aid)
-            if paired_pid:
-                hidden_personas.append(paired_pid)
+    # Safety Guardrail:
+    # - When no sub-pillars are omitted (full-chain enterprise), keep >=3 relevant agents per canonical domain.
+    # - When pillars/sub-pillars ARE dynamically omitted, NEVER re-enable omitted sub-pillars; enforce >=2 active agents per active custom pillar below instead!
+    if not omitted_sp_set:
+        for d_id, aid_list in dept_agents_map.items():
+            rel_in_dept = [
+                a
+                for a in aid_list
+                if spec.agent_relevance.get(
+                    a, AgentRelevanceSpec(agent_id=a, dept_id=d_id, sub_pillar_id="", canonical_name=a)
+                ).is_relevant
+            ]
+            if len(rel_in_dept) < 3:
+                for a in aid_list:
+                    if a in spec.agent_relevance and not spec.agent_relevance[a].is_relevant:
+                        spec.agent_relevance[a].is_relevant = True
+                        spec.agent_relevance[a].hidden_reason = ""
+                        rel_in_dept.append(a)
+                        if len(rel_in_dept) >= 3:
+                            break
 
-    spec.hidden_agent_ids = sorted(set(hidden_agents))
-    spec.hidden_persona_ids = sorted(set(hidden_personas))
-    spec.active_agents_count = len(agents_cat) - len(spec.hidden_agent_ids)
-    spec.active_personas_count = len(personas_cat) - len(spec.hidden_persona_ids)
-
-    active_sp_ids: List[str] = []
-    for sp_id in ordered_all_sp_ids:
-        items = sp_items_map.get(sp_id, [])
-        if any(it["agentId"] not in spec.hidden_agent_ids for it in items):
-            active_sp_ids.append(sp_id)
-    spec.active_sub_pillars_count = len(active_sp_ids)
-
-    # Filter bad disambiguation/unrelated grounding citations
-    clean_cites: List[GroundingCitation] = []
-    seen_cite_urls: set[str] = set()
-    for gc in spec.grounding_citations or []:
-        u = (gc.url or "").strip()
-        t = clean_ui_text(gc.title or u, 110)
-        if not u.startswith("http") or "Technical_standard" in u or u in seen_cite_urls:
-            continue
-        seen_cite_urls.add(u)
-        clean_cites.append(GroundingCitation(title=t, url=u, snippet=clean_ui_text(gc.snippet, 220)))
-    if not clean_cites and spec.brand.official_domain:
-        dom = spec.brand.official_domain.strip().lstrip("https://").lstrip("http://").strip("/")
-        if dom:
-            clean_cites.append(
-                GroundingCitation(
-                    title=f"{spec.canonical_name} — Official Corporate & Operations Portal ({dom})",
-                    url=f"https://{dom}",
-                )
-            )
-    spec.grounding_citations = clean_cites[:12]
-
-    # Normalize & Validate Dynamic `custom_pillars` (4 to 8 authentic organization pillars)
+    # Normalize & Validate Dynamic `custom_pillars` (3 to 8 authentic organization pillars — adding or removing as fits the company)
     raw_custom = list(spec.custom_pillars or [])
     if not raw_custom:
         for idx, (d_id, d_obj) in enumerate(depts.items()):
             po = spec.pillar_overrides.get(d_id)
+            sps_for_dept = [sp["id"] for sp in d_obj.get("subPillars", []) if sp["id"] not in omitted_sp_set]
+            if not sps_for_dept:
+                continue
             raw_custom.append(
                 CustomPillarSpec(
                     pillar_id=d_id,
@@ -475,18 +472,22 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                     subtitle=(po.custom_subtitle if po and po.custom_subtitle else d_obj.get("subtitle", "")),
                     color=d_obj.get("color", EXECUTIVE_PILLAR_PALETTE[idx % len(EXECUTIVE_PILLAR_PALETTE)]),
                     watermark_type=d_obj.get("watermarkType", "demand_wave"),
-                    sub_pillar_ids=[sp["id"] for sp in d_obj.get("subPillars", [])],
+                    sub_pillar_ids=sps_for_dept,
                 )
             )
 
-    # Deduplicate sub_pillar_ids across custom_pillars and ensure 100% coverage of all 20 sub-pillars
+    # Deduplicate sub_pillar_ids across custom_pillars, mapping legacy aliases to exact catalog IDs and respecting `omitted_sp_set`
     seen_sp: set[str] = set()
     normalized_pillars: List[CustomPillarSpec] = []
     seen_pids: set[str] = set()
 
     for idx, cp in enumerate(raw_custom[:8]):
-        clean_sps = [s for s in cp.sub_pillar_ids if s in sp_items_map and s not in seen_sp]
-        seen_sp.update(clean_sps)
+        clean_sps: List[str] = []
+        for raw_s in (cp.sub_pillar_ids or []):
+            s = _sp_alias_to_catalog.get(str(raw_s).strip(), str(raw_s).strip())
+            if s in sp_items_map and s not in seen_sp and s not in omitted_sp_set:
+                clean_sps.append(s)
+                seen_sp.add(s)
         raw_pid = re.sub(r"[^a-z0-9_]+", "_", (cp.pillar_id or cp.name or f"pillar_{idx+1}").lower()).strip("_")[:40]
         if not raw_pid or raw_pid in seen_pids:
             raw_pid = f"pillar_{idx + 1}_{raw_pid[:24]}".strip("_")
@@ -495,8 +496,8 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
         cp.sub_pillar_ids = clean_sps
         normalized_pillars.append(cp)
 
-    # Assign any unassigned canonical sub-pillars into the best-matching pillar so ZERO agents/personas are orphaned
-    missing_sps = [s for s in ordered_all_sp_ids if s not in seen_sp]
+    # Assign any remaining NON-omitted canonical sub-pillars into the best-matching pillar so ZERO active agents/personas are orphaned
+    missing_sps = [s for s in ordered_all_sp_ids if s not in seen_sp and s not in omitted_sp_set]
     if missing_sps and normalized_pillars:
         for ms in missing_sps:
             def_dept = sp_default_dept.get(ms, "")
@@ -505,16 +506,119 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                 wm = _infer_watermark_for_subpillars([ms])
                 matched_cp = next((c for c in normalized_pillars if c.watermark_type == wm), normalized_pillars[-1])
             matched_cp.sub_pillar_ids.append(ms)
+            seen_sp.add(ms)
+
+    # Ensure every active custom pillar retains at least 2 active agents so no rendered pillar is hollow
+    for cp in normalized_pillars:
+        if not cp.sub_pillar_ids:
+            continue
+        pillar_aids = [it["agentId"] for s in cp.sub_pillar_ids for it in sp_items_map.get(s, []) if it["agentId"] in spec.agent_relevance]
+        active_in_cp = [a for a in pillar_aids if spec.agent_relevance[a].is_relevant]
+        if len(active_in_cp) < min(2, len(pillar_aids)):
+            for a in pillar_aids:
+                if not spec.agent_relevance[a].is_relevant:
+                    spec.agent_relevance[a].is_relevant = True
+                    spec.agent_relevance[a].hidden_reason = ""
+                    active_in_cp.append(a)
+                    if len(active_in_cp) >= min(2, len(pillar_aids)):
+                        break
+
+    # Clean all Persona & Agent strings (2-line plain-English story budgets, zero fabricated currency claims)
+    for pid, po in spec.persona_overrides.items():
+        p_base_name = personas_cat.get(pid, {}).get("name", pid)
+        po.title = clean_ui_text(po.title or p_base_name, 92)
+        po.role = clean_ui_text(po.role or p_base_name, 120)
+        po.summary = clean_ui_text(strip_unverified_currency_claims(po.summary), 340)
+        po.manual_toil = clean_ui_text(strip_unverified_currency_claims(po.manual_toil), 280)
+        po.agentic_impact = clean_ui_text(strip_unverified_currency_claims(po.agentic_impact), 280)
+        po.grounding_source = clean_ui_text(po.grounding_source, 130)
+
+    hidden_agents: List[str] = []
+    for aid, ar in spec.agent_relevance.items():
+        ar.division_context = clean_ui_text(strip_unverified_currency_claims(ar.division_context), 300)
+        ar.hidden_reason = clean_ui_text(ar.hidden_reason, 200)
+        ar.custom_agent_name = clean_ui_text(ar.custom_agent_name, 56)
+        ar.target_persona_role = clean_ui_text(ar.target_persona_role, 92)
+        if not ar.is_relevant or ar.custom_agent_name == ar.canonical_name:
+            ar.custom_agent_name = ""
+        if not ar.is_relevant:
+            hidden_agents.append(aid)
+
+    hidden_agent_set = set(hidden_agents)
+    # Only mark a persona hidden if ALL of its mapped agents are hidden (prevents breaking cross-agent personas!)
+    hidden_personas: List[str] = [
+        pid
+        for pid, aids in persona_to_agents.items()
+        if aids and all(a in hidden_agent_set for a in aids)
+    ]
+
+    spec.hidden_agent_ids = sorted(hidden_agent_set)
+    spec.hidden_persona_ids = sorted(set(hidden_personas))
+    spec.active_agents_count = len(agents_cat) - len(spec.hidden_agent_ids)
+    spec.active_personas_count = len(personas_cat) - len(spec.hidden_persona_ids)
+
+    active_sp_ids: List[str] = []
+    for sp_id in ordered_all_sp_ids:
+        if sp_id in omitted_sp_set:
+            continue
+        items = sp_items_map.get(sp_id, [])
+        if any(it["agentId"] not in hidden_agent_set for it in items):
+            active_sp_ids.append(sp_id)
+    spec.active_sub_pillars_count = len(active_sp_ids)
+
+    # Filter grounding citations & verified articles through strict trusted-source filter
+    off_dom = spec.brand.official_domain or ""
+
+    def _clean_trusted_cites(raw_list: List[GroundingCitation], limit: int = 12) -> List[GroundingCitation]:
+        out: List[GroundingCitation] = []
+        seen_u: set[str] = set()
+        for gc in raw_list or []:
+            u = (gc.url or "").strip()
+            t = clean_ui_text(gc.title or u, 115)
+            if not u.startswith("http") or u in seen_u:
+                continue
+            trusted, _ = is_trusted_source_url(u, official_domain=off_dom)
+            if not trusted:
+                continue
+            seen_u.add(u)
+            out.append(GroundingCitation(title=t, url=u, snippet=clean_ui_text(gc.snippet, 240)))
+            if len(out) >= limit:
+                break
+        return out
+
+    clean_cites = _clean_trusted_cites(spec.grounding_citations, limit=12)
+    if not clean_cites and off_dom:
+        dom = off_dom.strip().lstrip("https://").lstrip("http://").strip("/")
+        if dom:
+            clean_cites.append(
+                GroundingCitation(
+                    title=f"{spec.canonical_name} — Official Corporate & Operations Portal ({dom})",
+                    url=f"https://{dom}",
+                )
+            )
+    spec.grounding_citations = clean_cites[:12]
+    spec.verified_articles = _clean_trusted_cites(spec.verified_articles, limit=8)
 
     # Filter out any custom pillar that ended up with 0 active sub-pillars
     final_pillars: List[CustomPillarSpec] = []
     for cp in normalized_pillars:
-        has_active = any(
-            any(it["agentId"] not in spec.hidden_agent_ids for it in sp_items_map.get(s, []))
-            for s in cp.sub_pillar_ids
-        )
-        if cp.sub_pillar_ids and has_active:
+        cp.sub_pillar_ids = [
+            s for s in cp.sub_pillar_ids
+            if any(it["agentId"] not in hidden_agent_set for it in sp_items_map.get(s, []))
+        ]
+        if cp.sub_pillar_ids:
             final_pillars.append(cp)
+
+    # Keep active custom_pillar `dept_id` aligned on every active persona/agent/sub-pillar override
+    for cp in final_pillars:
+        for s in cp.sub_pillar_ids:
+            if s in spec.sub_pillar_overrides:
+                spec.sub_pillar_overrides[s].dept_id = cp.pillar_id
+            for it in sp_items_map.get(s, []):
+                if it["agentId"] in spec.agent_relevance:
+                    spec.agent_relevance[it["agentId"]].dept_id = cp.pillar_id
+                if it["personaId"] in spec.persona_overrides and it["agentId"] not in hidden_agent_set:
+                    spec.persona_overrides[it["personaId"]].dept_id = cp.pillar_id
 
     # Re-sequence numbers, colors, watermarks, provenance rationale, and clean text
     distinct_colors = ensure_distinct_pillar_colors(
@@ -548,18 +652,18 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
         pillar_roles: List[PersonaOverrideSpec] = []
         for s in cp.sub_pillar_ids:
             for it in sp_items_map.get(s, []):
-                if it["agentId"] not in spec.hidden_agent_ids and it["personaId"] in spec.persona_overrides:
+                if it["agentId"] not in hidden_agent_set and it["personaId"] in spec.persona_overrides:
                     pillar_roles.append(spec.persona_overrides[it["personaId"]])
 
         short_pillar_kw = re.sub(r"\([^)]*\)", "", cp.name).split("—")[0].split(",")[0].strip() or "Supply Chain"
         li_search_q = urllib.parse.quote_plus(f'"{spec.canonical_name}" "{short_pillar_kw}"')
-        default_live_search_url = f"https://www.linkedin.com/jobs/search/?keywords={li_search_q}"
+        default_live_search_url = f"https://www.linkedin.com/jobs/search/?keywords={li_search_q}&f_TPR=r15552000"
 
         cp.pillar_naming_basis = clean_ui_text(
             strip_unverified_currency_claims(cp.pillar_naming_basis),
             400,
         ) or (
-            f"Named directly after {spec.canonical_name}'s internal '{cp.name}' function and job family "
+            f"Named directly after {spec.canonical_name}'s internal '{cp.name}' function and active job family "
             f"(hiring roles such as {pillar_roles[0].title if pillar_roles else short_pillar_kw})."
         )
 
@@ -567,8 +671,8 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
             strip_unverified_currency_claims(cp.provenance_rationale),
             440,
         ) or (
-            f"Verified from {spec.display_label}'s operating footprint ({spec.brand.industry_sector}) and career requisitions, "
-            f"unifying {', '.join(mapped_sp_labels[:4])} across {spec.brand.flagship_sites or 'its core supply network'}."
+            f"Verified from {spec.display_label}'s operating footprint ({spec.brand.industry_sector}), active last-6-months career requisitions, "
+            f"and documented disclosures unifying {', '.join(mapped_sp_labels[:4])} across {spec.brand.flagship_sites or 'its core supply network'}."
         )
         cleaned_signals = [
             clean_ui_text(strip_unverified_currency_claims(sig), 135)
@@ -583,7 +687,7 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
             cleaned_signals.extend([f"Process Scope: {lbl}" for lbl in mapped_sp_labels[:2]])
         cp.company_evidence_signals = cleaned_signals[:5]
 
-        # Normalize JD proof items (ensuring every pillar has concrete job-description process proof)
+        # Normalize JD proof items (ensuring every pillar has concrete <=6-month job-description process proof)
         norm_jds: List[JobDescriptionProofItem] = []
         for jd in (cp.jd_proof_items or [])[:3]:
             jt = clean_ui_text(jd.job_title, 115)
@@ -592,9 +696,9 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
             role_q = urllib.parse.quote_plus(f'"{spec.canonical_name}" "{jt.split("(")[0].strip()}"')
             l_url = (jd.live_search_url or "").strip()
             if not l_url.startswith("http"):
-                l_url = f"https://www.linkedin.com/jobs/search/?keywords={role_q}"
+                l_url = f"https://www.linkedin.com/jobs/search/?keywords={role_q}&f_TPR=r15552000"
             v_url = (jd.jd_verification_url or "").strip()
-            if not v_url.startswith("http"):
+            if not v_url.startswith("http") or not is_trusted_source_url(v_url, official_domain=off_dom)[0]:
                 v_url = l_url
             norm_jds.append(
                 JobDescriptionProofItem(
@@ -606,12 +710,14 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                     ),
                     jd_verification_url=v_url,
                     live_search_url=l_url,
+                    posted_recency=clean_ui_text(jd.posted_recency or "Active / Last 6 Months", 48),
+                    source_platform=clean_ui_text(jd.source_platform or "Verified Career Portal", 48),
                 )
             )
         if not norm_jds and pillar_roles:
             pr0 = pillar_roles[0]
             role_q = urllib.parse.quote_plus(f'"{spec.canonical_name}" "{pr0.title}"')
-            l_url = f"https://www.linkedin.com/jobs/search/?keywords={role_q}"
+            l_url = f"https://www.linkedin.com/jobs/search/?keywords={role_q}&f_TPR=r15552000"
             norm_jds.append(
                 JobDescriptionProofItem(
                     job_title=pr0.title,
@@ -622,28 +728,19 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
                     ),
                     jd_verification_url=l_url,
                     live_search_url=l_url,
+                    posted_recency="Active / Last 6 Months",
+                    source_platform="Verified Career Search",
                 )
             )
         cp.jd_proof_items = norm_jds
 
-        valid_p_sources: List[GroundingCitation] = []
-        seen_p_urls: set[str] = set()
-        for vs in cp.verification_sources or []:
-            vu = (vs.url or "").strip()
-            if vu.startswith("http") and "Technical_standard" not in vu and vu not in seen_p_urls:
-                seen_p_urls.add(vu)
-                valid_p_sources.append(
-                    GroundingCitation(
-                        title=clean_ui_text(vs.title or vu, 110),
-                        url=vu,
-                        snippet=clean_ui_text(vs.snippet, 180),
-                    )
-                )
+        valid_p_sources = _clean_trusted_cites(cp.verification_sources, limit=4)
+        seen_p_urls = {vs.url for vs in valid_p_sources}
         # Always include a pillar-specific live job-board search link if not already present so every pillar has unique verifiable JD links
         if default_live_search_url not in seen_p_urls and len(valid_p_sources) < 4:
             valid_p_sources.append(
                 GroundingCitation(
-                    title=f"Live '{short_pillar_kw}' Job Descriptions at {spec.canonical_name}",
+                    title=f"Live Last-6-Mo '{short_pillar_kw}' Jobs at {spec.canonical_name}",
                     url=default_live_search_url,
                 )
             )
@@ -659,11 +756,11 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
     spec.brand.erp_systems = clean_ui_text(spec.brand.erp_systems, 210)
     spec.architecture_methodology_note = clean_ui_text(
         strip_unverified_currency_claims(spec.architecture_methodology_note),
-        480,
+        520,
     ) or (
-        f"This {spec.active_pillars_count}-pillar operating architecture maps {spec.display_label}'s publicly disclosed "
-        f"value-chain segments, manufacturing/fulfillment nodes, and corporate supply-chain career roles onto the "
-        f"Association for Supply Chain Management (ASCM) Supply Chain Operations Reference (SCOR) Digital Standard."
+        f"This {spec.active_pillars_count}-pillar operating architecture stitches {spec.display_label}'s active & last-6-months "
+        f"job descriptions, verified company websites, and documented supply chain articles — dynamically adding company-specific "
+        f"pillars and omitting inapplicable functions ({len(spec.omitted_sub_pillar_ids)} omitted sub-pillars)."
     )
     _ = html.escape(spec.display_label)
 

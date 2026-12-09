@@ -205,3 +205,104 @@ def test_fastapi_welcome_hydration_and_sse_stream():
         "/api/v1/twins/unilever--home-personal-care",
         json={"executive_title": orig_title},
     )
+
+
+def test_six_month_recency_trusted_sources_and_dynamic_pillar_removal():
+    from datetime import datetime, timezone
+    from enterprise_twin.schema import (
+        CompanyBrandSpec,
+        CustomPillarSpec,
+        GroundingCitation,
+        TwinOverlaySpec,
+        validate_and_normalize_overlay,
+    )
+    from enterprise_twin.tools.public_web_career_miner import (
+        _is_recent_listing,
+        get_six_month_window,
+        is_trusted_source_url,
+    )
+    from enterprise_twin.tools.research_engine import ALL_20_SUBPILLAR_IDS
+
+    # 1. All 20 sub-pillar IDs in research_engine MUST match supply_chain_catalog.json verbatim
+    catalog = load_canonical_catalog()
+    cat_sps = [sp["id"] for d in catalog["departments"].values() for sp in d.get("subPillars", [])]
+    assert set(ALL_20_SUBPILLAR_IDS) == set(cat_sps)
+
+    # 2. Strict dynamic 6-month recency check
+    ref_now = datetime(2026, 12, 9, tzinfo=timezone.utc)
+    win = get_six_month_window(ref_now)
+    assert win["today_iso"] == "2026-12-09"
+    assert win["cutoff_iso"] == "2026-06-09"
+    assert _is_recent_listing("Posted 3 weeks ago - Supply Chain Manager", max_age_months=6, now=ref_now)
+    assert _is_recent_listing("Supply Chain Lead - October 2026", max_age_months=6, now=ref_now)
+    assert not _is_recent_listing("Posted 8 months ago - Logistics Lead", max_age_months=6, now=ref_now)
+    assert not _is_recent_listing("Procurement Manager - Jan 2026", max_age_months=6, now=ref_now)
+    assert not _is_recent_listing("Warehouse Manager 2024", max_age_months=6, now=ref_now)
+
+    # 3. Trusted vs untrusted source filtering
+    assert is_trusted_source_url("https://careers.swiggy.com/jobs/123", official_domain="swiggy.com")[0]
+    assert is_trusted_source_url("https://www.linkedin.com/jobs/view/123456")[0]
+    assert is_trusted_source_url("https://www.supplychaindive.com/news/example/")[0]
+    assert not is_trusted_source_url("https://www.quora.com/How-does-Swiggy-work")[0]
+    assert not is_trusted_source_url("https://www.reddit.com/r/supplychain/comments/abc")[0]
+    assert not is_trusted_source_url("https://www.ambitionbox.com/reviews/swiggy")[0]
+
+    # 4. Dynamic Pillar Removal (e.g., 4-pillar quick-commerce company omitting in-house factory manufacturing)
+    spec = TwinOverlaySpec(
+        twin_slug="test-qcomm-no-factory",
+        company_name="QuickPod Commerce",
+        canonical_name="QuickPod Commerce",
+        brand=CompanyBrandSpec(
+            company_name="QuickPod Commerce",
+            canonical_name="QuickPod Commerce",
+            twin_slug="test-qcomm-no-factory",
+            official_domain="quickpod.example.com",
+            industry_sector="Quick-Commerce & Dark-Store Fulfillment",
+        ),
+        omitted_sub_pillar_ids=["production_scheduling", "capacity_planning", "quality_compliance"],
+        omitted_pillars_rationale=["Removed Manufacturing & Production: QuickPod is an asset-light dark-store platform with no factories."],
+        custom_pillars=[
+            CustomPillarSpec(
+                pillar_id="category_demand_planning",
+                name="Category Demand & Assortment",
+                sub_pillar_ids=["demand_forecasting", "trade_promotion", "sop_ibp", "portfolio_sku"],
+            ),
+            CustomPillarSpec(
+                pillar_id="vendor_sourcing",
+                name="Brand & Fresh Vendor Sourcing",
+                sub_pillar_ids=["supplier_network", "material_packaging", "contract_po"],  # alias test -> contract_po_mgmt
+            ),
+            CustomPillarSpec(
+                pillar_id="dark_store_pods",
+                name="Dark Store Pods & Mother Hubs",
+                sub_pillar_ids=["positioning_optimization", "warehouse_operations", "omnichannel_visibility", "expiry_markdowns"],
+            ),
+            CustomPillarSpec(
+                pillar_id="rider_fleet_returns",
+                name="10-Min Fleet, Mid-Mile & Returns",
+                sub_pillar_ids=["first_mid_mile", "store_replenishment", "last_mile_delivery", "route_carrier", "returns_claims", "pallet_tote"],
+            ),
+        ],
+        grounding_citations=[
+            GroundingCitation(title="Official", url="https://quickpod.example.com/operations"),
+            GroundingCitation(title="Spam", url="https://www.quora.com/fake-spam"),
+        ],
+    )
+    norm = validate_and_normalize_overlay(spec)
+    assert norm.active_pillars_count == 4
+    assert norm.omitted_sub_pillar_ids == ["production_scheduling", "capacity_planning", "quality_compliance"]
+    all_active_sps = [s for cp in norm.custom_pillars for s in cp.sub_pillar_ids]
+    assert "production_scheduling" not in all_active_sps
+    assert "capacity_planning" not in all_active_sps
+    assert "quality_compliance" not in all_active_sps
+    assert "contract_po_mgmt" in all_active_sps
+    assert "returns_claims_mgmt" in all_active_sps
+    assert "pallet_tote_reclamation" in all_active_sps
+    assert len(all_active_sps) == 17
+    # Manufacturing agents MUST stay hidden (not forced back on!)
+    mfg_aids = [it["agentId"] for sp in catalog["departments"]["manufacturing_prod"]["subPillars"] for it in sp["items"]]
+    for aid in mfg_aids:
+        assert not norm.agent_relevance[aid].is_relevant
+        assert aid in norm.hidden_agent_ids
+    # Untrusted Quora citation must be stripped
+    assert all("quora.com" not in c.url for c in norm.grounding_citations)

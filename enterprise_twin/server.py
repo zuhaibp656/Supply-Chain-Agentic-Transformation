@@ -113,6 +113,7 @@ class GenerateTwinRequest(BaseModel):
     focus: str = Field(default="", max_length=2000)
     custom_logo_input: str = Field(default="")
     force_refresh: bool = Field(default=False)
+    twin_slug: str = Field(default="", max_length=120)
 
 
 class PatchTwinRequest(BaseModel):
@@ -165,9 +166,27 @@ async def serve_base_or_query_portal(twin: Optional[str] = Query(default=None)) 
 
 
 @app.api_route("/t/{twin_slug}", methods=["GET", "HEAD"], response_class=HTMLResponse)
-async def serve_tailored_company_portal(twin_slug: str) -> HTMLResponse:
+async def serve_tailored_company_portal(
+    twin_slug: str,
+    refresh: Optional[int] = Query(default=0),
+) -> HTMLResponse:
     spec = load_twin_spec(twin_slug)
-    if not spec:
+    if refresh == 1:
+        # Re-research & rebuild existing view in-place with active / last-6-months JDs & verified articles!
+        parts = twin_slug.split("--", 1)
+        co_name = (spec or {}).get("company_name") or (spec or {}).get("canonical_name") or parts[0].replace("-", " ").title()
+        div_name = (spec or {}).get("division_name") or (parts[1].replace("-", " ").title() if len(parts) > 1 else "")
+        geo = ((spec or {}).get("brand") or {}).get("geography") or "Global"
+        res = await asyncio.to_thread(
+            run_enterprise_twin_agent,
+            company_name=co_name,
+            division_name=div_name,
+            geography=geo,
+            force_refresh=True,
+            target_slug=twin_slug,
+        )
+        spec = res["overlay"]
+    elif not spec:
         # Auto-synthesize on the fly if someone visits a shared URL slug not yet in local cache
         parts = twin_slug.split("--", 1)
         co_guess = parts[0].replace("-", " ").title()
@@ -176,6 +195,7 @@ async def serve_tailored_company_portal(twin_slug: str) -> HTMLResponse:
             run_enterprise_twin_agent,
             company_name=co_guess,
             division_name=div_guess,
+            target_slug=twin_slug,
         )
         spec = res["overlay"]
     return HTMLResponse(content=_hydrate_portal_html("index.html", twin_spec=spec, inject_base_href=True))
@@ -295,6 +315,7 @@ async def api_generate_twin(req: GenerateTwinRequest) -> Dict[str, Any]:
         focus=req.focus.strip(),
         custom_logo_input=req.custom_logo_input.strip(),
         force_refresh=req.force_refresh,
+        target_slug=req.twin_slug.strip() or None,
     )
     ov = result["overlay"]
     return {
@@ -303,10 +324,62 @@ async def api_generate_twin(req: GenerateTwinRequest) -> Dict[str, Any]:
         "twin_slug": ov["twin_slug"],
         "portal_url": f"/t/{ov['twin_slug']}",
         "display_label": ov["display_label"],
+        "active_pillars_count": ov.get("active_pillars_count", 6),
         "active_agents_count": ov["active_agents_count"],
         "hidden_agent_ids": ov["hidden_agent_ids"],
+        "omitted_sub_pillar_ids": ov.get("omitted_sub_pillar_ids") or [],
         "overlay": ov,
+        "twin": ov,
     }
+
+
+@app.post("/api/v1/twins/{twin_slug}/refresh")
+async def api_refresh_twin(twin_slug: str) -> Dict[str, Any]:
+    """Re-researches an existing Twin in-place using active/last-6-months JDs and verified articles."""
+    existing = await asyncio.to_thread(load_twin_spec, twin_slug)
+    parts = twin_slug.split("--", 1)
+    co_name = (existing or {}).get("company_name") or (existing or {}).get("canonical_name") or parts[0].replace("-", " ").title()
+    div_name = (existing or {}).get("division_name") or (parts[1].replace("-", " ").title() if len(parts) > 1 else "")
+    geo = ((existing or {}).get("brand") or {}).get("geography") or "Global"
+    result = await asyncio.to_thread(
+        run_enterprise_twin_agent,
+        company_name=co_name,
+        division_name=div_name,
+        geography=geo,
+        force_refresh=True,
+        target_slug=twin_slug,
+    )
+    ov = result["overlay"]
+    return {
+        "status": "success",
+        "source": result["source"],
+        "twin_slug": ov["twin_slug"],
+        "portal_url": f"/t/{ov['twin_slug']}",
+        "display_label": ov["display_label"],
+        "active_pillars_count": ov.get("active_pillars_count", 6),
+        "active_agents_count": ov["active_agents_count"],
+        "omitted_sub_pillar_ids": ov.get("omitted_sub_pillar_ids") or [],
+        "overlay": ov,
+        "twin": ov,
+    }
+
+
+@app.post("/api/v1/twins/{twin_slug}/refresh-stream")
+async def api_refresh_twin_stream(twin_slug: str) -> StreamingResponse:
+    """Streams real-time SSE progress while re-processing & rebuilding an existing Twin view in-place."""
+    existing = await asyncio.to_thread(load_twin_spec, twin_slug)
+    parts = twin_slug.split("--", 1)
+    co_name = (existing or {}).get("company_name") or (existing or {}).get("canonical_name") or parts[0].replace("-", " ").title()
+    div_name = (existing or {}).get("division_name") or (parts[1].replace("-", " ").title() if len(parts) > 1 else "")
+    geo = ((existing or {}).get("brand") or {}).get("geography") or "Global"
+    req = GenerateTwinRequest(
+        company_name=co_name,
+        division_name=div_name,
+        geography=geo,
+        force_refresh=True,
+        twin_slug=twin_slug,
+    )
+    return await api_generate_twin_stream(req)
 
 
 @app.post("/api/v1/twins/generate-stream")
@@ -329,6 +402,7 @@ async def api_generate_twin_stream(req: GenerateTwinRequest) -> StreamingRespons
                 custom_logo_input=req.custom_logo_input.strip(),
                 force_refresh=req.force_refresh,
                 progress_cb=progress_callback,
+                target_slug=req.twin_slug.strip() or None,
             )
             ov = res["overlay"]
             loop.call_soon_threadsafe(
@@ -341,10 +415,15 @@ async def api_generate_twin_stream(req: GenerateTwinRequest) -> StreamingRespons
                     "display_label": ov["display_label"],
                     "active_pillars_count": ov.get("active_pillars_count", 6),
                     "active_agents_count": ov["active_agents_count"],
+                    "active_personas_count": ov.get("active_personas_count", 60),
                     "hidden_agents_count": len(ov.get("hidden_agent_ids") or []),
+                    "omitted_sub_pillars_count": len(ov.get("omitted_sub_pillar_ids") or []),
                     "redirect_url": f"/t/{ov['twin_slug']}",
                     "overlay": ov,
-                    "message": f"Portal ready: {ov['display_label']} ({ov.get('active_pillars_count', 6)} Pillars · {ov['active_agents_count']}/60 Agents)",
+                    "message": (
+                        f"Portal ready: {ov['display_label']} "
+                        f"({ov.get('active_pillars_count', 6)} Pillars · {ov['active_agents_count']}/60 Aligned Agents)"
+                    ),
                 },
             )
         except Exception as exc:
@@ -356,7 +435,8 @@ async def api_generate_twin_stream(req: GenerateTwinRequest) -> StreamingRespons
     threading.Thread(target=worker, daemon=True).start()
 
     async def event_generator() -> AsyncGenerator[str, None]:
-        yield f"data: {json.dumps({'pct': 5, 'stage': 'accepted', 'message': f'Starting live research & synthesis for {req.company_name}...'})}\n\n"
+        action_word = "Re-researching latest last-6-months JDs & verified articles" if req.force_refresh else "Starting live research & synthesis"
+        yield f"data: {json.dumps({'pct': 5, 'stage': 'accepted', 'message': f'{action_word} for {req.company_name}...'})}\n\n"
         while True:
             ev = await queue.get()
             yield f"data: {json.dumps(ev, ensure_ascii=False)}\n\n"
