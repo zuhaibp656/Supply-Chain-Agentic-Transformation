@@ -1867,5 +1867,169 @@
   ],
   "created_at": "2026-11-03T06:13:50.393755+00:00",
   "updated_at": "2026-11-03T06:13:50.393755+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Heavy Materials, Cement & Metals",
+    "overview_kicker": "ADITYA BIRLA GROUP · HEAVY MATERIALS, CEMENT & METALS BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Industrial Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & MES Coil & Cast-House Genealogy as your system of record. Plug in Gemini Agents to cut primary/secondary lead-distance freight, optimize fuel/kiln economics, and eliminate rail demurrage.",
+    "overview_hero_chain": "Bauxite → Smelter-to-Mill S&OP → Refining → Heavy Coil Yards → Closed-Loop Scrap Reme",
+    "overview_hero_badge": "5 Pillars · 53 Tailored Agents",
+    "pillar_prompts": {
+      "mine_concentrate_sourcing": "Flag Aditya Birla Group Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "metal_ibp_margin_mix": "Which Aditya Birla Group regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "smelters_rolling_mills": "Re-sequence Aditya Birla Group's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "coil_yards_oem_dispatch": "Flag Aditya Birla Group Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "closed_loop_scrap_cbam": "Audit Aditya Birla Group's pending freight, damage, and return claims to recover billing leakage and accelerate returnable asset turnaround before monthly close."
+    },
+    "capital_kicker": "HEAVY MATERIALS, CEMENT & METALS REALITY",
+    "capital_headline_accent": "Heavy Industrial networks",
+    "capital_headline_tail": "make or lose EBITDA on freight, energy & kiln uptime.",
+    "capital_subtitle": "Freight and energy dominate delivered cost — suboptimal plant-to-market allocation, fuel calorific drift, or rail rake demurrage hits margin immediately.",
+    "capital_chips": [
+      [
+        "25%–35%",
+        "Logistics Share of Cost"
+      ],
+      [
+        "30%–45%",
+        "Energy & Fuel COGS Share"
+      ],
+      [
+        "60%–70%",
+        "Kiln / Mill OEE Baseline"
+      ]
+    ],
+    "capital_photo_badge": "HEAVY INDUSTRIAL BENCHMARK",
+    "capital_photo_caption": "Alumina Refineries & Aluminium/Copper Smelters",
+    "capital_photo_pill": "Freight · Energy · Plant OEE",
+    "capital_cards": [
+      {
+        "num": "25%–35%",
+        "label": "Freight & Lead-Distance Cost Share",
+        "source": "Bulk Logistics Audit",
+        "title": "Primary Rail/Road Mix & Empty Backhauls",
+        "body": "Sub-optimal plant-to-dealer sourcing, unnecessary road haulage over rail rakes, and empty bulker returns represent the single largest controllable EBITDA lever."
+      },
+      {
+        "num": "30%–45%",
+        "label": "Fuel, Petcoke & Power COGS",
+        "source": "Industrial Energy",
+        "title": "Calorific Mix & Peak-Tariff Grinding/Smelting",
+        "body": "Coal/petcoke price swings, sub-optimal Alternative Fuel & Raw Material (AFR) blending, and peak-hour power tariffs directly compress realized margin per ton."
+      },
+      {
+        "num": "60%–70%",
+        "label": "Kiln, Smelter & Mill OEE",
+        "source": "Process Reliability",
+        "title": "Unplanned Stoppages & Grade Changeover Loss",
+        "body": "Refractory hot-spots, mill trips, and suboptimal campaign runs create steep fixed-cost absorption losses across integrated plants and grinding/rolling units."
+      },
+      {
+        "num": "3%–7%",
+        "label": "Demurrage & Freight Bill Leakage",
+        "source": "Transport Audit",
+        "title": "Rail Wharfage, Detention & Unaudited Claims",
+        "body": "Railway siding bottlenecks, packer bay queues, and manual transporter invoice verification quietly leak 3%–7% of annual bulk logistics spend."
+      }
+    ],
+    "barriers_kicker": "INDUSTRIAL DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "Margin erosion per ton is",
+    "barriers_headline_accent": "never a single bottleneck.",
+    "barriers_subtitle_bad": "Aligned gaps across plant-market S&OP, fuel/ore sourcing, kiln/mill OEE & rail-road dispatch — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents co-optimize landed cost per ton from mine/fuel intake to dealer/site delivery — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · BLEND & S&OP",
+        "layer": "01 · PLANT-TO-MARKET S&OP",
+        "bad_num": "Margin Drag",
+        "bad_label": "Sub-Optimal Sourcing & Lead Distance",
+        "bad_body": "Static monthly allocation assigns markets to distant mother plants instead of dynamically balancing kiln/smelter cost, power tariffs, and freight.",
+        "good_num": "Optimal Mix",
+        "good_label": "Live Landed-Cost S&OP Math",
+        "good_body": "Network S&OP agents continuously re-solve plant, grinding/rolling unit, and market assignments to maximize contribution per ton."
+      },
+      {
+        "plate_tag": "02 · FUEL & ORE",
+        "layer": "02 · FUEL, ORE & RAW MATERIALS",
+        "bad_num": "30%–45% COGS",
+        "bad_label": "Calorific & Commodity Volatility",
+        "bad_body": "Disconnected procurement misses import coal/petcoke landed-kcal arbitrages, thermal fly-ash linkages, and port congestion penalties.",
+        "good_num": "Kcal Guard",
+        "good_label": "Fuel Mix & Contract Optimization",
+        "good_body": "Commodity & Fuel agents track landed energy cost and port queues daily to stage lowest-cost fuel blends and contract switches."
+      },
+      {
+        "plate_tag": "03 · KILN & MILL",
+        "layer": "03 · KILNS, SMELTERS & QUALITY",
+        "bad_num": "60%–70% OEE",
+        "bad_label": "Unplanned Trips & Energy Waste",
+        "bad_body": "Reactive maintenance and manual campaign scheduling trigger unplanned kiln/mill downtime and off-peak energy tariff misses.",
+        "good_num": "+8–12% OEE",
+        "good_label": "Predictive Reliability & Off-Peak Math",
+        "good_body": "Predictive OEE & Campaign agents align grinding/rolling runs with off-peak power windows and flag equipment drift before failure."
+      },
+      {
+        "plate_tag": "04 · RAIL & BULK",
+        "layer": "04 · RAIL RAKES, FLEET & DEALERS",
+        "bad_num": "3%–7% Leak",
+        "bad_label": "Demurrage, Detention & Bill Errors",
+        "bad_body": "Uncoordinated rake loading, truck yard turnaround delays, and manual transporter billing audits bleed cash across hundreds of depots.",
+        "good_num": "-12% Freight",
+        "good_label": "Rake/Fleet Routing & Auto-Audit",
+        "good_body": "OR-Tools Bulk Dispatch & Freight Audit agents cut turnaround times, eliminate rail demurrage, and verify every ton-km invoice automatically."
+      }
+    ],
+    "squeeze_kicker": "THE INDUSTRIAL EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Energy, rail & market volatility",
+    "squeeze_headline_tail": "moves faster than monthly S&OP spreadsheets.",
+    "squeeze_subtitle": "Dynamic power tariffs, railway rake availability, and regional infra/dealer demand spikes punish static plant-to-market plans.",
+    "squeeze_chart_label": "Energy / Rake / Demand Volatility",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual Dispatch & S&OP Re-Planning",
+        "body": "Zonal logistics and plant planners spend half their week juggling rake indents, transporter rate cards, and depot stock spreadsheets."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Plant & Rail Shock Recovery (WEF)",
+        "body": "Solver-backed re-allocation instantly shifts dealer orders across plants, grinding units, and rail/road lanes when outages or monsoons hit."
+      },
+      {
+        "num": "2%–5% EBITDA",
+        "label": "Delivered Margin Protection",
+        "body": "Co-optimizing landed fuel cost, off-peak mill utilization, and shorter primary lead distances compounds directly into EBITDA per ton."
+      }
+    ],
+    "plug_headline_tail": "cut Aditya Birla Group's landed cost per ton — without ripping out SAP S, 4HANA & MES Coil & Cast-House Genealogy.",
+    "plug_criteria": [
+      {
+        "short_sub": "Lead distance, fuel & OEE seams",
+        "body": "Targets the highest-leverage heavy industrial drivers: plant-to-market allocation, rail-road rake mix, off-peak energy scheduling, and freight bill audits."
+      },
+      {
+        "short_sub": "24/7 plant & siding triggers",
+        "body": "Monitors kiln/mill telemetry, silo levels, rail siding queues, and port fuel vessels continuously to prevent demurrage and stockouts."
+      },
+      {
+        "short_sub": "Unified ERP + Historian + GPS",
+        "body": "Combines SAP ledgers, plant PLC/historian signals, and GPS fleet/rail trackers into one governed operational view."
+      },
+      {
+        "short_sub": "1-click Unit & Zonal Sign-Off",
+        "body": "Stages allocation shifts, rake indents, and freight audit holds with exact per-ton margin math for unit heads to approve."
+      },
+      {
+        "short_sub": "OR-Tools Network & Rake Math",
+        "body": "Deterministic linear/mixed-integer optimization solves multi-plant allocation, lead distance, and truck scheduling with mathematical precision."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & MES Coil & Cast-House Genealogy",
+    "plug_systems_sub": "Aditya Birla Group Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Lower Landed Cost / Ton",
+    "plug_outcome_sub": "Shorter Lead Distance · Higher Kiln/Mill OEE",
+    "plug_layer3_leads": "Unit Heads · Zonal Logistics · Procurement Leads",
+    "plug_layer1_systems": "SAP S/4HANA · MES Coil & Cast-House Genealogy · LME Hedging & Commodity Risk"
+  }
 }

@@ -306,3 +306,66 @@ def test_six_month_recency_trusted_sources_and_dynamic_pillar_removal():
         assert aid in norm.hidden_agent_ids
     # Untrusted Quora citation must be stripped
     assert all("quora.com" not in c.url for c in norm.grounding_citations)
+    # Executive Briefing auto-built for Quick Commerce
+    assert norm.executive_briefing is not None
+    assert "Quick Commerce" in norm.executive_briefing.industry_category
+    assert len(norm.executive_briefing.capital_cards) == 4
+    assert len(norm.executive_briefing.barriers_slices) == 4
+    assert len(norm.executive_briefing.squeeze_cards) == 3
+    assert len(norm.executive_briefing.plug_criteria) == 5
+
+
+def test_industry_correlated_executive_briefing_across_verticals():
+    """Verifies distinct industry-correlated executive briefings across CPG, Quick Commerce, E-Com, Auto, Chemicals, and Pharma Twins."""
+    itc_foods = load_twin_spec("itc-limited--foods-division-icml-agri")
+    unilever = load_twin_spec("unilever--home-personal-care")
+    swiggy = load_twin_spec("swiggy")
+    flipkart = load_twin_spec("flipkart--ecommerce")
+    maruti = load_twin_spec("maruti-suzuki")
+    hyundai = load_twin_spec("hyundai")
+    asian_paints = load_twin_spec("asian-paints")
+    pfizer = load_twin_spec("pfizer")
+
+    for spec in (itc_foods, unilever, swiggy, flipkart, maruti, hyundai, asian_paints, pfizer):
+        assert spec is not None
+        eb = spec.get("executive_briefing")
+        assert isinstance(eb, dict), f"Missing executive_briefing on {spec['twin_slug']}"
+        assert len(eb.get("capital_cards") or []) == 4
+        assert len(eb.get("barriers_slices") or []) == 4
+        assert len(eb.get("squeeze_cards") or []) == 3
+        assert len(eb.get("plug_criteria") or []) == 5
+        assert len(eb.get("pillar_prompts") or {}) >= 3
+
+    # CPG (ITC Foods + Unilever) must classify strictly as CPG & address OSA + OTIF
+    for cpg_spec in (itc_foods, unilever):
+        assert "CPG" in cpg_spec["executive_briefing"]["industry_category"]
+        blob = json.dumps(cpg_spec["executive_briefing"])
+        assert "On-Shelf Availability (OSA)" in blob
+        assert "On-Time In-Full (OTIF)" in blob
+
+    # Quick Commerce (Swiggy) addresses Dark-Store OSA & Perishable Shrink
+    assert "Quick Commerce" in swiggy["executive_briefing"]["industry_category"]
+    sw_blob = json.dumps(swiggy["executive_briefing"])
+    assert "Dark-Store" in sw_blob or "dark-store" in sw_blob
+    assert "Shrink" in sw_blob or "shrink" in sw_blob
+
+    # E-Commerce (Flipkart) classifies as E-Commerce & addresses Return-to-Origin (RTO)
+    assert "E-Commerce" in flipkart["executive_briefing"]["industry_category"]
+    assert "Return-to-Origin (RTO)" in json.dumps(flipkart["executive_briefing"])
+
+    # Automotive (Maruti + Hyundai) classifies strictly as Automotive & addresses OEE + Tier-N
+    for auto_spec in (maruti, hyundai):
+        assert "Automotive" in auto_spec["executive_briefing"]["industry_category"]
+        ab = json.dumps(auto_spec["executive_briefing"])
+        assert "Overall Equipment Effectiveness (OEE)" in ab
+        assert "Tier-N" in ab
+
+    # Coatings (Asian Paints) classifies as Chemicals/Paints
+    assert "Paints" in asian_paints["executive_briefing"]["industry_category"]
+
+    # Pharma (Pfizer) addresses 2–8°C Cold-Chain & GMP
+    assert "Pharma" in pfizer["executive_briefing"]["industry_category"]
+    pf_blob = json.dumps(pfizer["executive_briefing"])
+    assert "Cold-Chain" in pf_blob or "cold-chain" in pf_blob
+    assert "GMP" in pf_blob
+

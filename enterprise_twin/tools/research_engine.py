@@ -576,6 +576,54 @@ Return ONLY a valid JSON object matching this exact structure:
     "o2d": {{"title": "Company-specific Order-to-Delivery workflow title", "subtitle": "1-sentence description"}},
     "s2p": {{"title": "Company-specific Source-to-Pay workflow title", "subtitle": "1-sentence description"}},
     "p2r": {{"title": "Company-specific Returns / Asset Circularity workflow title", "subtitle": "1-sentence description"}}
+  }},
+  "executive_briefing": {{
+    "industry_category": "Clean industry category e.g. 'Consumer Packaged Goods (CPG) & FMCG', 'Quick Commerce & Hyperlocal Delivery', 'Automotive Manufacturing', 'Pharmaceuticals & Life Sciences'",
+    "overview_headline_accent": "Short 2-4 word phrase e.g. 'CPG Supply Chain' or 'Quick Commerce Network'",
+    "overview_subtitle": "1 crisp sentence mentioning this company's real ERP/WMS/OMS systems and top operational pain points (<= 190 chars)",
+    "capital_kicker": "SHORT UPPERCASE INDUSTRY REALITY KICKER",
+    "capital_headline_accent": "Short 2-4 word subject e.g. 'CPG Supply Chains'",
+    "capital_headline_tail": "Punchy second half of headline addressing their core industry margin/KPI leakage (<= 75 chars)",
+    "capital_subtitle": "1 crisp sentence describing this industry's margin & execution pressure (<= 165 chars)",
+    "capital_chips": [
+      ["Industry KPI 1 e.g. 8%–10%", "Short Label e.g. On-Shelf Availability (OSA) Loss"],
+      ["Industry KPI 2 e.g. 1%–3%", "Short Label e.g. Retailer OTIF Deductions"],
+      ["Industry KPI 3 e.g. 20%–30%", "Short Label e.g. Annual Carrying Cost"]
+    ],
+    "capital_cards": [
+      {{"num": "Short KPI 1", "label": "Pain Point 1 (spell out acronyms)", "source": "Published Benchmark", "title": "Expanded Card Title", "body": "2 crisp sentences explaining this industry/company pain point (NO fabricated company currency claims!)"}},
+      {{"num": "Short KPI 2", "label": "Pain Point 2", "source": "Published Benchmark", "title": "Expanded Card Title", "body": "2 crisp sentences"}},
+      {{"num": "Short KPI 3", "label": "Pain Point 3", "source": "Published Benchmark", "title": "Expanded Card Title", "body": "2 crisp sentences"}},
+      {{"num": "Short KPI 4", "label": "Pain Point 4", "source": "Published Benchmark", "title": "Expanded Card Title", "body": "2 crisp sentences"}}
+    ],
+    "barriers_headline_lead": "First half e.g. 'A shelf stockout or OTIF miss is'",
+    "barriers_headline_accent": "Second half e.g. 'never a single failure.'",
+    "barriers_slices": [
+      {{"plate_tag": "01 · SHORT TAG", "layer": "01 · LAYER NAME", "bad_num": "Short Pain Stat", "bad_label": "What Breaks Today", "bad_body": "1-2 sentences on this baseline gap", "good_num": "Short Fix Stat", "good_label": "How Agents Seal It", "good_body": "1-2 sentences naming the specific agent fix"}},
+      {{"plate_tag": "02 · SHORT TAG", "layer": "02 · LAYER NAME", "bad_num": "Short Pain Stat", "bad_label": "What Breaks Today", "bad_body": "1-2 sentences", "good_num": "Short Fix Stat", "good_label": "How Agents Seal It", "good_body": "1-2 sentences"}},
+      {{"plate_tag": "03 · SHORT TAG", "layer": "03 · LAYER NAME", "bad_num": "Short Pain Stat", "bad_label": "What Breaks Today", "bad_body": "1-2 sentences", "good_num": "Short Fix Stat", "good_label": "How Agents Seal It", "good_body": "1-2 sentences"}},
+      {{"plate_tag": "04 · SHORT TAG", "layer": "04 · LAYER NAME", "bad_num": "Short Pain Stat", "bad_label": "What Breaks Today", "bad_body": "1-2 sentences", "good_num": "Short Fix Stat", "good_label": "How Agents Seal It", "good_body": "1-2 sentences"}}
+    ],
+    "squeeze_headline_accent": "Industry velocity driver e.g. 'SKU & channel complexity'",
+    "squeeze_headline_tail": "Second half e.g. 'grows faster than teams can reconcile.'",
+    "squeeze_subtitle": "1 crisp sentence describing what drives operational complexity in this industry (<= 160 chars)",
+    "squeeze_chart_label": "Short 3-5 word chart series e.g. 'SKU / Promo / OTIF Velocity'",
+    "squeeze_cards": [
+      {{"num": "Stat 1", "label": "Industry Toil Driver", "body": "1-2 crisp sentences"}},
+      {{"num": "Stat 2", "label": "Recovery Speed Gain", "body": "1-2 crisp sentences"}},
+      {{"num": "Stat 3", "label": "Industry KPI Lift", "body": "1-2 crisp sentences"}}
+    ],
+    "plug_headline_tail": "seal {target_desc}'s exact gaps — without ripping out their core ERP/WMS.",
+    "plug_criteria": [
+      {{"short_sub": "3-5 word Surgical fit", "body": "1-2 crisp sentences for this company"}},
+      {{"short_sub": "3-5 word Autonomous fit", "body": "1-2 crisp sentences for this company"}},
+      {{"short_sub": "3-5 word Intelligent fit", "body": "1-2 crisp sentences for this company"}},
+      {{"short_sub": "3-5 word Governed fit", "body": "1-2 crisp sentences for this company"}},
+      {{"short_sub": "3-5 word Deterministic fit", "body": "1-2 crisp sentences for this company"}}
+    ],
+    "plug_outcome_headline": "Short 3-4 word target outcome e.g. 'Higher OSA & OTIF'",
+    "plug_outcome_sub": "Short 4-7 word outcome subline",
+    "plug_layer3_leads": "3 real functional leader titles separated by ' · '"
   }}
 }}"""
 
@@ -584,7 +632,7 @@ Return ONLY a valid JSON object matching this exact structure:
         prompt=prompt,
         use_google_search=False,
         json_mode=True,
-        max_tokens=10240,
+        max_tokens=12288,
         fast_thinking=False,
     )
     parsed = _extract_json_obj(raw)
@@ -1240,4 +1288,12 @@ def synthesize_enterprise_twin_live(
         research_refreshed_at=refreshed_iso,
         generation_model=f"{pro_model} + Parallel Pillar Specialists (Google Search Grounded · 6-Mo JDs)",
     )
-    return validate_and_normalize_overlay(spec)
+    norm_spec = validate_and_normalize_overlay(spec)
+    if isinstance(dossier.get("executive_briefing"), dict):
+        from enterprise_twin.tools.briefing_builder import build_industry_executive_briefing
+
+        norm_spec.executive_briefing = build_industry_executive_briefing(
+            norm_spec,
+            ai_briefing_raw=dossier.get("executive_briefing"),
+        )
+    return norm_spec

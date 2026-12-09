@@ -1837,5 +1837,170 @@
   ],
   "created_at": "2026-11-13T09:54:47.660302+00:00",
   "updated_at": "2026-11-13T09:54:47.660302+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Consumer Packaged Goods (CPG) & FMCG",
+    "overview_kicker": "ITC LIMITED · CONSUMER PACKAGED GOODS (CPG) & FMCG BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "CPG Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & SAP APO as your system of record. Plug in Gemini Agents to protect On-Shelf Availability (OSA), stop On-Time In-Full (OTIF) deductions, and turn trade firefighting into 1-click sign-off.",
+    "overview_hero_chain": "Agri Business Division → Integrated Consumer Go → Category Planning & As → TM&D Warehousing & Inv → UNNATI eB2B & Trade Pr",
+    "overview_hero_badge": "6 Pillars · 60 Tailored Agents",
+    "pillar_prompts": {
+      "agri_sourcing_echoupal": "Flag ITC Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "icml_manufacturing": "Re-sequence ITC Limited's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "category_planning_astra": "Which ITC Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "tmd_warehousing": "Which ITC Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "unnati_eb2b": "Which ITC Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "green_logistics_rtm": "Optimize today's ITC Limited multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance."
+    },
+    "capital_kicker": "CONSUMER PACKAGED GOODS (CPG) & FMCG REALITY",
+    "capital_headline_accent": "CPG Supply Chains",
+    "capital_headline_tail": "lose margin silently to OSA, OTIF & promo leakage.",
+    "capital_subtitle": "High SKU velocity, multi-tier distributor networks, and thin pack margins turn manual planning lag straight into stockouts and retailer chargebacks.",
+    "capital_chips": [
+      [
+        "8%–10%",
+        "On-Shelf Availability (OSA)"
+      ],
+      [
+        "1%–3%",
+        "Retailer OTIF Deductions"
+      ],
+      [
+        "20%–30%",
+        "Carrying Cost"
+      ]
+    ],
+    "capital_photo_badge": "CPG & FMCG INDUSTRY BENCHMARK",
+    "capital_photo_caption": "ICML Ranjangaon (Maharashtra) · ICML Khordha (Odisha)",
+    "capital_photo_pill": "OSA · OTIF · Promo ROI",
+    "capital_cards": [
+      {
+        "num": "8%–10%",
+        "label": "On-Shelf Availability (OSA) Loss",
+        "source": "NielsenIQ · IHL",
+        "title": "Out-of-Stocks Across General, Modern & Quick Trade",
+        "body": "CPG brands lose 8%–10% of potential sales to shelf and dark-store stockouts when lagged distributor exports hide regional velocity spikes until shelves sit empty."
+      },
+      {
+        "num": "1%–3%",
+        "label": "On-Time In-Full (OTIF) Penalties",
+        "source": "Retail Compliance",
+        "title": "Modern Trade Chargebacks & Short-Ship Deductions",
+        "body": "Late trucks, short case fills, and uncoordinated Carrying & Forwarding Agent (CFA) allocations trigger 1%–3% invoice deductions and lost shelf facings across Modern Trade chains."
+      },
+      {
+        "num": "59% Waste",
+        "label": "Trade Promotions Not Breaking Even",
+        "source": "NielsenIQ",
+        "title": "Trade Spend & Distributor Scheme Leakage",
+        "body": "Nearly 6 in 10 trade promotions fail to generate incremental lift due to distributor forward-buying, unverified display claims, and disconnected demand-supply execution."
+      },
+      {
+        "num": "20%–30%",
+        "label": "Working Capital & Freshness Cost",
+        "source": "Working Capital",
+        "title": "Carrying Cost & Near-Expiry Write-Offs",
+        "body": "Static safety stocks across plants, mother godowns, and distributor depots burn 20%–30% annually in carrying cost while driving avoidable First-Expired-First-Out (FEFO) write-offs."
+      }
+    ],
+    "barriers_kicker": "CPG DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "A shelf stockout or OTIF miss is",
+    "barriers_headline_accent": "never a single failure.",
+    "barriers_subtitle_bad": "Aligned gaps across promo planning, sourcing, manufacturing & distributor delivery — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents seal every CPG seam from demand sensing to distributor replenishment — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · DEMAND & PROMO",
+        "layer": "01 · DEMAND & TRADE PROMO",
+        "bad_num": "8%–10% OSA",
+        "bad_label": "Stockouts & Promo Blindspots",
+        "bad_body": "Disconnected distributor sell-out feeds, seasonal peaks, and uncalibrated trade schemes drive 20%–50% forecast error and chronic stockouts on hero SKUs.",
+        "good_num": "-20% to -50%",
+        "good_label": "Forecast Error & OSA Lift",
+        "good_body": "Demand Sensing & Promo Lift agents fuse POS velocity, weather, and distributor orders daily to rebalance stock before shelves run dry."
+      },
+      {
+        "plate_tag": "02 · AGRI & PACKS",
+        "layer": "02 · COMMODITY & PACKAGING",
+        "bad_num": "Tier-1 Only",
+        "bad_label": "Commodity & Laminate Shocks",
+        "bad_body": "Siloed procurement misses raw-material harvest volatility, edible oil/resin swings, and flexible-laminate lead-time slips until packing lines halt.",
+        "good_num": "Tier-N Live",
+        "good_label": "Early Risk & Split-PO Staging",
+        "good_body": "Commodity & Tier-N Risk agents detect supplier disruptions early and stage alternate Purchase Order splits inside pre-approved contract slabs."
+      },
+      {
+        "plate_tag": "03 · PLANT OEE",
+        "layer": "03 · PLANTS & QUALITY",
+        "bad_num": "55%–60%",
+        "bad_label": "Overall Equipment Effectiveness (OEE)",
+        "bad_body": "Frequent pack-size changeovers, unpredicted line stops, and manual quality checks trap 20+ points of plant capacity and inflate unit conversion cost.",
+        "good_num": "+10–15% OEE",
+        "good_label": "Optimal Scheduling & Vision QA",
+        "good_body": "Finite Line Scheduling & Inline Quality Vision agents sequence changeovers mathematically and flag seal/weight defects in real time."
+      },
+      {
+        "plate_tag": "04 · CFA & OTIF",
+        "layer": "04 · CFA, FLEET & CLAIMS",
+        "bad_num": "1%–3% OTIF",
+        "bad_label": "Deductions & 20%–35% Empty Miles",
+        "bad_body": "Manual primary/secondary truck loading, unaudited freight invoices, and slow distributor damage claim checks erode net realized trade margin.",
+        "good_num": "-15% Freight",
+        "good_label": "3D LIFO Dispatch & Auto-Audit",
+        "good_body": "OR-Tools Route/Load & Freight Audit agents maximize truck fill, defend On-Time In-Full (OTIF) SLAs, and catch overbilling pre-settlement."
+      }
+    ],
+    "squeeze_kicker": "THE CPG EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "SKU & channel complexity",
+    "squeeze_headline_tail": "grows faster than teams can reconcile.",
+    "squeeze_subtitle": "Multi-channel On-Time In-Full (OTIF) SLAs, quick-commerce replenishment, and trade schemes keep accelerating — spreadsheet workflows cannot keep up.",
+    "squeeze_chart_label": "SKU / Promo / OTIF Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Planner Time in Spreadsheets (APQC)",
+        "body": "Demand, CFA, and trade-ops planners spend half their week exporting Distributor Management System (DMS) and ERP CSVs instead of resolving real stockout and OTIF exceptions."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Stockout & Shock Recovery (WEF)",
+        "body": "Autonomous sensing and solver-backed reallocation collapse multi-day crisis fire-drills into hours with cited margin and fill-rate trade-offs."
+      },
+      {
+        "num": "+3%–5% OSA",
+        "label": "Shelf Availability & Margin Lift",
+        "body": "Sealing demand sensing, Multi-Echelon Inventory Optimization (MEIO), and secondary dispatch unlocks immediate revenue recovery without adding working capital."
+      }
+    ],
+    "plug_headline_tail": "seal ITC Limited's OSA & OTIF gaps — without ripping out SAP S, 4HANA & SAP APO.",
+    "plug_criteria": [
+      {
+        "short_sub": "OSA & OTIF value seams",
+        "body": "Targeted directly at high-leakage CPG seams: promo lift calibration, CFA safety-stock norms, changeover scheduling, and pre-settlement freight & trade claim audits."
+      },
+      {
+        "short_sub": "24/7 sell-out triggers",
+        "body": "Agents continuously monitor distributor orders, Modern Trade POS velocity, and plant telemetry — surfacing exceptions before shelves stock out."
+      },
+      {
+        "short_sub": "Unified ERP + DMS context",
+        "body": "Joins SAP/ERP ledgers, Distributor Management System (DMS) feeds, and external weather/commodity signals into one governed reasoning layer."
+      },
+      {
+        "short_sub": "1-click Planner Sign-Off",
+        "body": "Every stock transfer order, Purchase Order split, or trade claim credit is staged with full citations for a named manager to approve in one click."
+      },
+      {
+        "short_sub": "TimesFM & OR-Tools math",
+        "body": "Deterministic forecasting, Multi-Echelon Inventory Optimization (MEIO), and 3D LIFO truck loading compute exact numbers — never LLM guesses."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & SAP APO",
+    "plug_systems_sub": "ITC Limited Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Higher OSA & OTIF",
+    "plug_outcome_sub": "-62% Shock Recovery · Lower Working Capital",
+    "plug_layer3_leads": "Demand · Plant · CFA & Trade Logistics Leads",
+    "plug_layer1_systems": "SAP S/4HANA · SAP APO · Astra AI (Demand Forecasting) · UNNATI (eB2B Platform)"
+  }
 }

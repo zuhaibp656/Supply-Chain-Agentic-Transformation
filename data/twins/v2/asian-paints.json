@@ -1946,5 +1946,171 @@
   ],
   "created_at": "2026-11-03T07:20:39.093862+00:00",
   "updated_at": "2026-11-03T07:20:39.093862+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Chemicals, Paints & Coatings",
+    "overview_kicker": "ASIAN PAINTS LIMITED · CHEMICALS, PAINTS & COATINGS BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Coatings & Chemical Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & o9 Solutions IBP as your system of record. Plug in Gemini Agents to lift dealer shade On-Shelf Availability (OSA), slash batch washout waste, and protect feedstock margins.",
+    "overview_hero_chain": "Dealer Demand & Networ → Chemical & Packaging S → Base Paint Manufacturi → Regional Depot & Inven → Omnichannel & Dealer F",
+    "overview_hero_badge": "7 Pillars · 60 Tailored Agents",
+    "pillar_prompts": {
+      "demand_dealer_planning": "Which Asian Paints Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "chemical_sourcing": "Flag Asian Paints Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "paint_manufacturing": "Re-sequence Asian Paints Limited's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "depot_inventory_ops": "Which Asian Paints Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "dealer_fulfillment": "Which Asian Paints Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "high_frequency_logistics": "Which Asian Paints Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "reverse_claims_mgmt": "Audit Asian Paints Limited's pending freight, damage, and return claims to recover billing leakage and accelerate returnable asset turnaround before monthly close."
+    },
+    "capital_kicker": "CHEMICALS, PAINTS & COATINGS REALITY",
+    "capital_headline_accent": "Coatings & Chemical networks",
+    "capital_headline_tail": "juggle extreme SKU counts, batch waste & volatile inputs.",
+    "capital_subtitle": "Thousands of shades, tint bases, and seasonal dealer demand spikes turn forecasting lag and poor batch sequencing straight into lost dealer fill rates and solvent waste.",
+    "capital_chips": [
+      [
+        "8%–12%",
+        "Dealer Shade OSA Risk"
+      ],
+      [
+        "15%–25%",
+        "Batch Changeover & Washout"
+      ],
+      [
+        "40%–55%",
+        "Crude-Linked Input COGS"
+      ]
+    ],
+    "capital_photo_badge": "COATINGS & CHEMICALS BENCHMARK",
+    "capital_photo_caption": "Khandala Plant · Rohtak Plant · Sriperumbudur Facility",
+    "capital_photo_pill": "Shade OSA · Batch Yield · Margin",
+    "capital_cards": [
+      {
+        "num": "8%–12%",
+        "label": "Dealer Shade & Tint-Base OSA Risk",
+        "source": "Coatings Benchmark",
+        "title": "Seasonal & Hyperlocal Dealer Stockouts",
+        "body": "Thousands of pack-size and tint-base combinations across regional depots leave high-turn decorative shades stocked out during festive and post-monsoon surges."
+      },
+      {
+        "num": "15%–25%",
+        "label": "Batch Changeover & Washout Loss",
+        "source": "Process Mfg Audit",
+        "title": "Sub-Optimal Reactor & Mixer Sequencing",
+        "body": "Poor light-to-dark pigment and resin scheduling multiplies tank cleaning cycles, solvent washout waste, and lost plant reactor availability."
+      },
+      {
+        "num": "40%–55%",
+        "label": "Feedstock & Resin COGS Volatility",
+        "source": "Chemical Sourcing",
+        "title": "Crude, Monomer & Titanium Dioxide Swings",
+        "body": "Sharp moves in petrochemical monomers, solvents, and pigments squeeze gross margins unless procurement aligns contract timing with live production plans."
+      },
+      {
+        "num": "20%–30%",
+        "label": "Depot Carrying & Freight Leakage",
+        "source": "Distribution Audit",
+        "title": "Fragmented Dealer Replenishment & Hazmat Cost",
+        "body": "Frequent small-drop dealer deliveries, static depot buffers, and manual transporter audits inflate carrying and secondary freight costs."
+      }
+    ],
+    "barriers_kicker": "COATINGS & CHEMICAL DEFENSE-IN-DEPTH MODEL",
+    "barriers_headline_lead": "A dealer stockout or batch yield loss is",
+    "barriers_headline_accent": "never a single miss.",
+    "barriers_subtitle_bad": "Aligned gaps across dealer demand, feedstock sourcing, reactor sequencing & depot replenishment — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents synchronize tint-base forecasting, reactor sequencing, and dealer delivery — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · SHADE & DEALER",
+        "layer": "01 · DEALER & SHADE SENSING",
+        "bad_num": "8%–12% OSA",
+        "bad_label": "Festive & Tint-Base Stockouts",
+        "bad_body": "Slow aggregation of dealer tinting-machine consumption misses regional weather and festive shifts, driving both hero stockouts and slow-mover buildup.",
+        "good_num": "98%+ Fill",
+        "good_label": "Hyper-SKU Dealer Demand Sensing",
+        "good_body": "TimesFM Sensing reads daily dealer orders, weather, and regional paint seasons to position exact base/pack stock before demand peaks."
+      },
+      {
+        "plate_tag": "02 · FEEDSTOCK",
+        "layer": "02 · RESIN, PIGMENT & SOLVENT",
+        "bad_num": "Volatile COGS",
+        "bad_label": "Monomer & Import Lead-Time Shocks",
+        "bad_body": "Crude-linked price spikes and port delays on titanium dioxide (TiO2) and additives catch formulation plants unprepared.",
+        "good_num": "Index Guard",
+        "good_label": "Commodity Index & Alternate Sourcing",
+        "good_body": "Commodity & Tier-N agents monitor port arrivals and feedstock indices daily to stage optimal Purchase Order timing and approved alternates."
+      },
+      {
+        "plate_tag": "03 · REACTOR SEQ",
+        "layer": "03 · MIXING, BATCHING & QC",
+        "bad_num": "15%–25% Loss",
+        "bad_label": "Changeover Washout & Shade Drift",
+        "bad_body": "Manual batch scheduling causes excess reactor washouts, solvent loss, and off-spec viscosity or color adjustments.",
+        "good_num": "-30% Washout",
+        "good_label": "Light-to-Dark Optimal Sequencing",
+        "good_body": "Finite Batch Scheduler sequences compatible chemistry families mathematically while inline quality models prevent off-spec rework."
+      },
+      {
+        "plate_tag": "04 · DEPOT & FLEET",
+        "layer": "04 · REGIONAL DEPOTS & DEALER FLEET",
+        "bad_num": "3%–7% Leak",
+        "bad_label": "Small-Drop Freight & Bill Leakage",
+        "bad_body": "Under-utilized multi-drop dealer trucks, hazmat compliance delays, and unverified freight bills erode net distribution margin.",
+        "good_num": "-15% Freight",
+        "good_label": "3D Load Consolidation & Auto-Audit",
+        "good_body": "OR-Tools Routing & Freight Audit agents consolidate multi-dealer runs, balance axle weights, and catch invoice variances pre-payment."
+      }
+    ],
+    "squeeze_kicker": "THE CHEMICAL & COATINGS EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "SKU & formulation complexity",
+    "squeeze_headline_tail": "outpaces manual batch and depot planning.",
+    "squeeze_subtitle": "Expanding decorative/industrial catalogs, same-day dealer expectations, and volatile petrochemical inputs stretch static planning tools.",
+    "squeeze_chart_label": "Shade / Batch / Feedstock Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual Depot & Batch Re-Planning",
+        "body": "Plant schedulers and depot controllers burn half their week adjusting batch sequences, chasing raw-material imports, and reconciling dealer backorders."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Feedstock & Surge Recovery (WEF)",
+        "body": "Agentic coordination across plants, regional depots, and suppliers resolves shortages and demand spikes in hours rather than days."
+      },
+      {
+        "num": "-25% Washout",
+        "label": "Higher Plant Yield & Lower Waste",
+        "body": "Deterministic light-to-dark batch sequencing cuts solvent waste, lowers effluent load, and frees hidden reactor capacity."
+      }
+    ],
+    "plug_headline_tail": "seal Asian Paints Limited's shade, batch & depot gaps — without ripping out SAP S, 4HANA & o9 Solutions IBP.",
+    "plug_criteria": [
+      {
+        "short_sub": "Dealer OSA & batch yield seams",
+        "body": "Targets coatings/chemical value pools directly: hyper-SKU tint-base sensing, light-to-dark reactor sequencing, depot MEIO, and multi-drop dealer fleet routing."
+      },
+      {
+        "short_sub": "24/7 dealer & tank triggers",
+        "body": "Continuously monitors dealer order velocity, depot safety buffers, and monomer ship arrivals to trigger early corrective staging."
+      },
+      {
+        "short_sub": "Unified ERP + Plant + Dealer",
+        "body": "Connects ERP ledgers, batch execution data, and dealer order portals without disturbing core systems of record."
+      },
+      {
+        "short_sub": "1-click Plant & Depot Sign-Off",
+        "body": "Stages optimized batch schedules, depot transfers, and vendor orders with transparent cost and service impact for instant sign-off."
+      },
+      {
+        "short_sub": "OR-Tools & TimesFM math",
+        "body": "Deterministic batch scheduling, multi-echelon stock math, and 3D truck packing compute exact operational plans every cycle."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & o9 Solutions IBP",
+    "plug_systems_sub": "Asian Paints Limited Ledgers, Orders & Truth",
+    "plug_outcome_headline": "98%+ Dealer Fill & Yield",
+    "plug_outcome_sub": "Lower Washout Waste · Faster Replenishment",
+    "plug_layer3_leads": "Demand · Plant Batch · Regional Depot Leads",
+    "plug_layer1_systems": "SAP S/4HANA · o9 Solutions IBP · Blue Yonder WMS · SAP Ariba"
+  }
 }

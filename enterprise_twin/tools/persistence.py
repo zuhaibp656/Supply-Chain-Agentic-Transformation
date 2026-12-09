@@ -21,6 +21,7 @@ import threading
 from typing import Any, Dict, List, Optional
 
 from enterprise_twin.schema import TwinOverlaySpec, make_twin_slug, validate_and_normalize_overlay
+from enterprise_twin.tools.briefing_builder import ensure_executive_briefing_dict
 from enterprise_twin.tools.gcp_auth import (
     DEFAULT_BQ_DATASET,
     DEFAULT_BQ_TABLE,
@@ -197,7 +198,7 @@ def load_twin_spec(slug_or_company: str, division_name: Optional[str] = None) ->
             mtime = local_file.stat().st_mtime
             if slug in _MEMORY_CACHE and _MEMORY_MTIME.get(slug) == mtime:
                 return _MEMORY_CACHE[slug]
-            data = json.loads(local_file.read_text(encoding="utf-8"))
+            data = ensure_executive_briefing_dict(json.loads(local_file.read_text(encoding="utf-8")))
             _MEMORY_CACHE[slug] = data
             _MEMORY_MTIME[slug] = mtime
             return data
@@ -214,7 +215,7 @@ def load_twin_spec(slug_or_company: str, division_name: Optional[str] = None) ->
             blob = bucket.blob(f"enterprise-twins/{slug}.json")
             if blob.exists():
                 raw = blob.download_as_text(encoding="utf-8")
-                data = json.loads(raw)
+                data = ensure_executive_briefing_dict(json.loads(raw))
                 _MEMORY_CACHE[slug] = data
                 # Cache locally for sub-millisecond subsequent hits
                 try:

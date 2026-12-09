@@ -81321,33 +81321,61 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       circular_enable: 'Audit pending transporter detention claims and returned reusable pallet balances to recover leakage before monthly settlement.'
     };
 
+    function bfEsc(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function getActiveTwinBriefing() {
+      if (typeof CURRENT_TWIN === 'undefined' || !CURRENT_TWIN) return null;
+      const t = CURRENT_TWIN;
+      const brand = t.brand || {};
+      const co = brand.canonical_name || t.canonical_name || t.company_name || 'Enterprise';
+      const disp = t.display_label || co;
+      const eb = (t.executive_briefing && typeof t.executive_briefing === 'object') ? t.executive_briefing : null;
+      const pList = Object.values(PERSONAS || {});
+      const aList = Object.values(AGENTS || {});
+      const dList = Object.values(DEPARTMENTS || {});
+      const pCount = pList.length || t.active_personas_count || 51;
+      const aCount = aList.length || t.active_agents_count || 60;
+      const pillarCount = dList.length || t.active_pillars_count || 6;
+      const p1Count = Math.max(6, Math.round(aCount * 0.30));
+      const p2Count = Math.max(8, aCount - p1Count);
+      return { co, disp, brand, eb, pCount, aCount, pillarCount, p1Count, p2Count };
+    }
+
     function renderBf00PillarCockpit() {
+      const tb = getActiveTwinBriefing();
       const depts = Object.values(DEPARTMENTS || {});
       const activeDept = (DEPARTMENTS && DEPARTMENTS[briefingPillarActive]) || depts[0];
       if (!activeDept) return '';
       const samplePid = (activeDept.personaIds || [])[0];
       const sampleP = (PERSONAS && PERSONAS[samplePid]) || Object.values(PERSONAS || {})[0];
-      const sampleAg = (AGENTS && sampleP && AGENTS[sampleP.primaryAgentId]) || Object.values(AGENTS || {})[0];
-      const promptLine = BF_PILLAR_PROMPTS[activeDept.id] || (sampleAg && sampleAg.samplePrompt) || activeDept.tagline;
+      const sampleAg = (AGENTS && sampleP && AGENTS[sampleP.primaryAgentId]) || (AGENTS && activeDept.agentIds && AGENTS[activeDept.agentIds[0]]) || Object.values(AGENTS || {})[0];
+      const twinPrompt = tb && tb.eb && tb.eb.pillar_prompts && tb.eb.pillar_prompts[activeDept.id];
+      const promptLine = twinPrompt || BF_PILLAR_PROMPTS[activeDept.id] || (sampleAg && sampleAg.samplePrompt) || activeDept.tagline;
       return `
         <div class="bf-domain-bar">
           ${depts.map(d => `
             <button type="button" class="bf-dpill ${d.id === activeDept.id ? 'active' : ''}" onclick="setBriefingPillar('${d.id}')">
-              ${d.scorBadge || d.name}
+              ${bfEsc(d.scorBadge || d.name)}
             </button>
           `).join('')}
         </div>
         <div class="bf-prompt-cockpit">
           <div style="display:flex; align-items:center; gap:7px; font:700 10.5px var(--font-mono); color:var(--bf-blue-ink); text-transform:uppercase; letter-spacing:1px; margin-bottom:6px;">
             <img src="assets/cpg_media/brand/gemini_spark_fullcolor_768.png" alt="" style="width:14px; height:14px;">
-            <span>${activeDept.scorBadge || activeDept.name} &middot; LIVE AGENT QUERY</span>
+            <span>${bfEsc(activeDept.scorBadge || activeDept.name)} &middot; LIVE AGENT QUERY</span>
           </div>
           <p style="font:600 17px/1.42 var(--font-display); color:var(--bf-text); margin:0 0 10px;">
-            "${promptLine}"
+            "${bfEsc(promptLine)}"
           </p>
           <div style="display:flex; gap:16px; flex-wrap:wrap; font:600 11.5px var(--font-mono); color:var(--bf-dim);">
-            <span>Role: ${sampleP ? sampleP.name : 'Supply Chain Lead'}</span>
-            <span>Agent: ${sampleAg ? cleanAgentName(sampleAg.name) : 'Gemini Specialist'}</span>
+            <span>Role: ${bfEsc(sampleP ? sampleP.name : 'Supply Chain Lead')}</span>
+            <span>Agent: ${bfEsc(sampleAg ? cleanAgentName(sampleAg.name) : 'Gemini Specialist')}</span>
             <span>${(activeDept.personaIds || []).length} Personas Mapped</span>
           </div>
         </div>
@@ -81456,45 +81484,78 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       `;
     }
 
+    function renderBfFlipCardInline(bigNum, bigLbl, subCue, backSource, backBody, colorVar, accentHex, isTall = false) {
+      return `
+        <button type="button" class="bf-flip ${isTall ? 'is-tall' : ''}" style="--tc:${accentHex || '#3186FF'};" onclick="toggleBfFlipCard(this)">
+          <span class="bf-flip-inner">
+            <span class="bf-flip-face">
+              <span class="bf-big-num" style="color:${colorVar}; margin-bottom:8px;">${bfEsc(bigNum)}</span>
+              <span class="bf-big-lbl">${bfEsc(bigLbl)}</span>
+              <span class="bf-expand-cue">${bfEsc(subCue)} &middot; &#8635; Flip</span>
+            </span>
+            <span class="bf-flip-face bf-flip-back">
+              <span class="bf-flip-back-k">
+                <span>${bfEsc(backSource || bigLbl)}</span>
+                <span>&#8634; Back</span>
+              </span>
+              <span class="bf-flip-back-txt">${bfEsc(backBody)}</span>
+            </span>
+          </span>
+        </button>
+      `;
+    }
+
     function renderBf02SwissContent() {
       const good = briefingSwissFortified;
-      const SLICES = [
-        { kBad: 'sw_01_bad', kGood: 'sw_01_good', layer: '01 · PLAN & FORECAST', badNum: '40%–60%', badLbl: 'Manual Spreadsheet Toil', goodNum: '-20% to -50%', goodLbl: 'Forecast Error Reduction' },
-        { kBad: 'sw_02_bad', kGood: 'sw_02_good', layer: '02 · SOURCE & TIER-N', badNum: 'Tier-1 Only', badLbl: 'Blind Sub-Tier Shocks', goodNum: 'Tier-N Live', goodLbl: 'Early Risk & Alternate POs' },
-        { kBad: 'sw_03_bad', kGood: 'sw_03_good', layer: '03 · MAKE & FULFILL', badNum: '55%–60%', badLbl: 'Overall Equipment Effectiveness (OEE) vs. 85%', goodNum: '+65% Lift', goodLbl: 'Service Level & Buffer Cut' },
-        { kBad: 'sw_04_bad', kGood: 'sw_04_good', layer: '04 · DELIVER & RETURN', badNum: '20%–35%', badLbl: 'Empty Miles & 3–7% Leak', goodNum: '-15% Cost', goodLbl: 'Routing & Pre-Pay Audit' }
-      ];
+      const tb = getActiveTwinBriefing();
+      const eb = tb && tb.eb && Array.isArray(tb.eb.barriers_slices) && tb.eb.barriers_slices.length >= 4 ? tb.eb : null;
+      const SLICES = eb
+        ? eb.barriers_slices.slice(0, 4).map(s => ({
+            plate: s.plate_tag,
+            layer: s.layer,
+            badNum: s.bad_num,
+            badLbl: s.bad_label,
+            badBody: s.bad_body,
+            goodNum: s.good_num,
+            goodLbl: s.good_label,
+            goodBody: s.good_body
+          }))
+        : [
+            { plate: '01 · PLAN', layer: '01 · PLAN & FORECAST', badNum: '40%–60%', badLbl: 'Manual Spreadsheet Toil', badBody: BF_DETAIL_REGISTRY.sw_01_bad.body, goodNum: '-20% to -50%', goodLbl: 'Forecast Error Reduction', goodBody: BF_DETAIL_REGISTRY.sw_01_good.body },
+            { plate: '02 · SOURCE', layer: '02 · SOURCE & TIER-N', badNum: 'Tier-1 Only', badLbl: 'Blind Sub-Tier Shocks', badBody: BF_DETAIL_REGISTRY.sw_02_bad.body, goodNum: 'Tier-N Live', goodLbl: 'Early Risk & Alternate POs', goodBody: BF_DETAIL_REGISTRY.sw_02_good.body },
+            { plate: '03 · MAKE', layer: '03 · MAKE & FULFILL', badNum: '55%–60%', badLbl: 'Overall Equipment Effectiveness (OEE) vs. 85%', badBody: BF_DETAIL_REGISTRY.sw_03_bad.body, goodNum: '+65% Lift', goodLbl: 'Service Level & Buffer Cut', goodBody: BF_DETAIL_REGISTRY.sw_03_good.body },
+            { plate: '04 · DELIVER', layer: '04 · DELIVER & RETURN', badNum: '20%–35%', badLbl: 'Empty Miles & 3–7% Leak', badBody: BF_DETAIL_REGISTRY.sw_04_bad.body, goodNum: '-15% Cost', goodLbl: 'Routing & Pre-Pay Audit', goodBody: BF_DETAIL_REGISTRY.sw_04_good.body }
+          ];
+      const kickerTxt = eb && eb.barriers_kicker ? bfEsc(eb.barriers_kicker) : 'DEFENSE-IN-DEPTH BARRIER MODEL';
+      const h1Lead = eb && eb.barriers_headline_lead ? bfEsc(eb.barriers_headline_lead) : 'A supply chain failure is';
+      const h1Accent = eb && eb.barriers_headline_accent ? bfEsc(eb.barriers_headline_accent) : 'never a single miss.';
+      const leadGood = eb && eb.barriers_subtitle_good ? bfEsc(eb.barriers_subtitle_good) : 'Gemini Enterprise agents seal every layer before shocks compound — click any slice to expand inline.';
+      const leadBad = eb && eb.barriers_subtitle_bad ? bfEsc(eb.barriers_subtitle_bad) : 'Aligned gaps across disconnected Plan, Source, Make & Deliver silos — click any slice to expand inline.';
       return `
         <div style="display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:10px;">
           <div class="bf-kicker-row" style="margin:0;">
             <span class="bf-kicker-bar"></span>
-            <span class="bf-kicker-txt" style="color:var(--bf-text);">DEFENSE-IN-DEPTH BARRIER MODEL</span>
+            <span class="bf-kicker-txt" style="color:var(--bf-text);">${kickerTxt}</span>
           </div>
           <div class="bf-pill-toggle">
             <button type="button" class="bf-pt-btn ${!good ? 'active bad' : ''}" onclick="setBriefingSwissMode('legacy')">&#9888; Baseline: 4 Aligned Gaps</button>
             <button type="button" class="bf-pt-btn ${good ? 'active good' : ''}" onclick="setBriefingSwissMode('agentic')">&#128737; Fortified: Autonomous Agents</button>
           </div>
         </div>
-        <h1 class="bf-h1">A supply chain failure is <span class="bf-au-grad">never a single miss.</span></h1>
+        <h1 class="bf-h1">${h1Lead} <span class="bf-au-grad">${h1Accent}</span></h1>
         <p class="bf-lead" style="margin-bottom:16px;">
-          ${good
-            ? 'Gemini Enterprise agents seal every layer before shocks compound — click any slice to expand inline.'
-            : 'Aligned gaps across disconnected Plan, Source, Make & Deliver silos — click any slice to expand inline.'}
+          ${good ? leadGood : leadBad}
         </p>
         <div class="bf-cheese-layout">
           <div class="bf-cheese-canvas" onclick="openBriefingImageLightbox('${good ? 'assets/cpg_media/photos/sc_barriers_fortified_light.jpg' : 'assets/cpg_media/photos/sc_barriers_baseline_light.jpg'}', 'Swiss Cheese Barrier Model')" style="cursor:zoom-in;">
             <img src="assets/cpg_media/photos/sc_barriers_baseline_light.jpg" alt="Baseline Aligned Barrier Gaps" style="opacity:${good ? '0' : '1'};">
             <img src="assets/cpg_media/photos/sc_barriers_fortified_light.jpg" alt="Fortified Agentic Barrier Shields" style="opacity:${good ? '1' : '0'};">
             <div style="position:absolute; left:12px; right:12px; bottom:10px; display:grid; grid-template-columns:repeat(4,1fr); gap:8px; z-index:4; pointer-events:none;">
-              <div style="background:rgba(15,23,42,.86); color:#fff; padding:6px 8px; border-radius:8px; font:700 11px var(--font-mono); text-align:center;">01 · PLAN</div>
-              <div style="background:rgba(15,23,42,.86); color:#fff; padding:6px 8px; border-radius:8px; font:700 11px var(--font-mono); text-align:center;">02 · SOURCE</div>
-              <div style="background:rgba(15,23,42,.86); color:#fff; padding:6px 8px; border-radius:8px; font:700 11px var(--font-mono); text-align:center;">03 · MAKE</div>
-              <div style="background:rgba(15,23,42,.86); color:#fff; padding:6px 8px; border-radius:8px; font:700 11px var(--font-mono); text-align:center;">04 · DELIVER</div>
+              ${SLICES.map(s => `<div style="background:rgba(15,23,42,.86); color:#fff; padding:6px 6px; border-radius:8px; font:700 10.5px var(--font-mono); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${bfEsc(s.plate)}</div>`).join('')}
             </div>
           </div>
           <div style="display:grid; gap:11px;">
             ${SLICES.map(s => {
-              const d = BF_DETAIL_REGISTRY[good ? s.kGood : s.kBad] || {};
               return `
                 <button type="button" class="bf-slice-card bf-exp-card bf-sw-item ${good ? 'is-good' : ''}"
                         style="--tc:${good ? '#00AF57' : '#FC413D'}; padding:14px 18px;"
@@ -81502,18 +81563,18 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
                   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
                     <div>
                       <div style="font:700 11px var(--font-mono); color:var(--bf-dim); letter-spacing:.8px; text-transform:uppercase; margin-bottom:3px;">
-                        ${s.layer}${good ? ' · SEALED' : ' · GAP'}
+                        ${bfEsc(s.layer)}${good ? ' · SEALED' : ' · GAP'}
                       </div>
                       <div style="font:800 22px/1.12 var(--font-display); color:${good ? 'var(--bf-green-ink)' : 'var(--bf-red-ink)'};">
-                        ${good ? s.goodNum : s.badNum}
+                        ${bfEsc(good ? s.goodNum : s.badNum)}
                       </div>
                       <div style="font:600 14.5px/1.25 var(--font-display); color:var(--bf-text); margin-top:2px;">
-                        ${good ? s.goodLbl : s.badLbl}
+                        ${bfEsc(good ? s.goodLbl : s.badLbl)}
                       </div>
                     </div>
                     <span class="bf-exp-arrow" style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">&#9662;</span>
                   </div>
-                  <div class="bf-exp-body"><div><div class="bf-exp-inner">${d.body || ''}</div></div></div>
+                  <div class="bf-exp-body"><div><div class="bf-exp-inner">${bfEsc(good ? s.goodBody : s.badBody)}</div></div></div>
                 </button>
               `;
             }).join('')}
@@ -81813,32 +81874,50 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
 
     function renderBriefingSlideBody(idx) {
       const isLight = document.documentElement.getAttribute('data-theme') !== 'dark';
+      const tb = getActiveTwinBriefing();
+      const eb = tb && tb.eb ? tb.eb : null;
 
       // SLIDE 00 — EXECUTIVE OVERVIEW (Keynote Big Heading + Crisp 1-Liner + Interactive Query)
       if (idx === 0) {
+        const s0Kicker = eb && eb.overview_kicker ? bfEsc(eb.overview_kicker) : 'AGENTIC SUPPLY CHAIN TRANSFORMATION // GEMINI ENTERPRISE';
+        const s0Accent = eb && eb.overview_headline_accent ? bfEsc(eb.overview_headline_accent) : 'Supply Chain';
+        const s0Sub = eb && eb.overview_subtitle
+          ? bfEsc(eb.overview_subtitle)
+          : 'Keep SAP, Oracle &amp; Manhattan as your system of record. Plug in Gemini Agents to turn multi-day firefighting into 1-click sign-off.';
+        const s0Chain = eb && eb.overview_hero_chain
+          ? bfEsc(eb.overview_hero_chain)
+          : 'Plan &rarr; Source &rarr; Make &rarr; Fulfill &rarr; Deliver &rarr; Return';
+        const s0Badge = eb && eb.overview_hero_badge
+          ? bfEsc(eb.overview_hero_badge)
+          : (tb ? `${tb.pillarCount} Pillars &middot; ${tb.aCount} Agents` : '$507.5M / yr Modeled');
+        const s0OverlayKicker = tb
+          ? `EXECUTIVE BRIEFING &middot; ${bfEsc(tb.co.toUpperCase())}`
+          : 'EXECUTIVE BRIEFING &middot; OFFICE OF THE CSCO';
+        const s0NextLbl = tb ? 'Start Briefing: 01 Industry Reality &rarr;' : 'Start Briefing: 01 Capital Reality &rarr;';
+        const s0PersonaCount = tb ? tb.pCount : 51;
         return `
           <div class="bf-00-grid">
             <div>
               <div class="bf-kicker-row">
                 <span class="bf-kicker-bar"></span>
-                <span class="bf-kicker-txt">AGENTIC SUPPLY CHAIN TRANSFORMATION // GEMINI ENTERPRISE</span>
+                <span class="bf-kicker-txt">${s0Kicker}</span>
               </div>
-              <h1 class="bf-hero-title">Do more with the <span class="bf-au-grad">Supply Chain</span> you already own.</h1>
-              <p class="bf-lead">Keep SAP, Oracle &amp; Manhattan as your system of record. Plug in Gemini Agents to turn multi-day firefighting into 1-click sign-off.</p>
+              <h1 class="bf-hero-title">Do more with the <span class="bf-au-grad">${s0Accent}</span> you already own.</h1>
+              <p class="bf-lead">${s0Sub}</p>
               <div id="bf00PillarHost">${renderBf00PillarCockpit()}</div>
               <div style="display:flex; align-items:center; gap:10px; margin-top:20px; flex-wrap:wrap;">
-                <button type="button" class="bf-btn-spark" style="padding:12px 24px; font-size:15px;" onclick="openBriefingSlide(1, true, event)">Start Briefing: 01 Capital Reality &rarr;</button>
+                <button type="button" class="bf-btn-spark" style="padding:12px 24px; font-size:15px;" onclick="openBriefingSlide(1, true, event)">${s0NextLbl}</button>
                 <button type="button" class="bf-btn-sub" style="padding:11px 18px; font-size:14px;" onclick="openBriefingSlide(5, true, event)">&#9654; FleetFlow Demo</button>
-                <button type="button" class="bf-btn-sub" style="padding:11px 18px; font-size:14px;" onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)">51-Persona Value Board</button>
+                <button type="button" class="bf-btn-sub" style="padding:11px 18px; font-size:14px;" onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)">${s0PersonaCount}-Persona Value Board</button>
               </div>
             </div>
             <div class="bf-visual-card">
               <img src="assets/cpg_media/photos/sc_global_corridor_hero.jpg" alt="Global Supply Chain Corridor">
               <div class="bf-visual-overlay">
-                <div style="font:700 11px var(--font-mono); color:#93C5FD; letter-spacing:1.2px; margin-bottom:5px;">EXECUTIVE BRIEFING &middot; OFFICE OF THE CSCO</div>
+                <div style="font:700 11px var(--font-mono); color:#93C5FD; letter-spacing:1.2px; margin-bottom:5px;">${s0OverlayKicker}</div>
                 <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;">
-                  <div style="font:800 19px/1.2 var(--font-display);">Plan &rarr; Source &rarr; Make &rarr; Fulfill &rarr; Deliver &rarr; Return</div>
-                  <span style="padding:5px 12px; border-radius:999px; background:rgba(0,175,87,.94); color:#fff; font:700 12.5px var(--font-mono); white-space:nowrap;">$507.5M / yr Modeled</span>
+                  <div style="font:800 19px/1.2 var(--font-display);">${s0Chain}</div>
+                  <span style="padding:5px 12px; border-radius:999px; background:rgba(0,175,87,.94); color:#fff; font:700 12.5px var(--font-mono); white-space:nowrap;">${s0Badge}</span>
                 </div>
               </div>
             </div>
@@ -81846,21 +81925,49 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
         `;
       }
 
-      // SLIDE 01 — CAPITAL REALITY (Big Numbers + Click-to-Expand Research Popups, ZERO Paragraphs!)
+      // SLIDE 01 — CAPITAL / INDUSTRY REALITY (Big Numbers + Click-to-Flip Cards, ZERO Paragraphs!)
       if (idx === 1) {
+        const hasEb1 = eb && Array.isArray(eb.capital_cards) && eb.capital_cards.length >= 4;
+        const c1Kicker = hasEb1 && eb.capital_kicker ? bfEsc(eb.capital_kicker) : 'THE CAPITAL REALITY';
+        const c1Accent = hasEb1 && eb.capital_headline_accent ? bfEsc(eb.capital_headline_accent) : 'Global Supply Chains';
+        const c1Tail = hasEb1 && eb.capital_headline_tail ? bfEsc(eb.capital_headline_tail) : 'have zero margin for blind spots.';
+        const c1Sub = hasEb1 && eb.capital_subtitle
+          ? bfEsc(eb.capital_subtitle)
+          : 'High working capital, thin margins — manual spreadsheet lag turns local shocks straight into lost EBITDA.';
+        const chipColors = ['var(--bf-blue-ink)', 'var(--bf-cyan-ink)', 'var(--bf-green-ink)'];
+        const c1Chips = hasEb1 && Array.isArray(eb.capital_chips) && eb.capital_chips.length >= 3
+          ? eb.capital_chips.slice(0, 3)
+          : [['$5.0B', 'COGS Baseline'], ['$800M', 'Inventory'], ['$400M', 'Annual Freight']];
+        const c1PhotoBadge = hasEb1 && eb.capital_photo_badge ? bfEsc(eb.capital_photo_badge) : 'CROSS-INDUSTRY BASELINE';
+        const c1PhotoCap = hasEb1 && eb.capital_photo_caption ? bfEsc(eb.capital_photo_caption) : '12 Plants &middot; Global Hubs &middot; Multi-Tier Network';
+        const c1PhotoPill = hasEb1 && eb.capital_photo_pill ? bfEsc(eb.capital_photo_pill) : '$507.5M / yr Pool';
+        const cardStyles = [
+          ['var(--bf-blue-ink)', '#3186FF'],
+          ['var(--bf-cyan-ink)', '#12B5CB'],
+          ['var(--bf-green-ink)', '#00AF57'],
+          ['var(--bf-purple-ink)', '#4B31E3']
+        ];
+        const c1CardsHtml = hasEb1
+          ? eb.capital_cards.slice(0, 4).map((c, i) =>
+              renderBfFlipCardInline(c.num, c.label, c.source || 'Benchmark', c.source || c.title || c.label, c.body, cardStyles[i][0], cardStyles[i][1], true)
+            ).join('')
+          : `
+            ${renderBfFlipCardHtml('cap_ebitda', '45% EBITDA', '10-Year Shock Risk', 'McKinsey', 'var(--bf-blue-ink)', true)}
+            ${renderBfFlipCardHtml('cap_carry', '20%&ndash;30%', 'Annual Carrying Cost', 'Working Capital', 'var(--bf-cyan-ink)', true)}
+            ${renderBfFlipCardHtml('cap_distort', '$1.7T / yr', 'Inventory Distortion', 'IHL Group', 'var(--bf-green-ink)', true)}
+            ${renderBfFlipCardHtml('cap_toil', '40%&ndash;60%', 'Week in Spreadsheets', 'APQC', 'var(--bf-purple-ink)', true)}
+          `;
         return `
           <div class="bf-01-top">
             <div>
               <div class="bf-kicker-row">
                 <span class="bf-kicker-bar"></span>
-                <span class="bf-kicker-txt">THE CAPITAL REALITY</span>
+                <span class="bf-kicker-txt">${c1Kicker}</span>
               </div>
-              <h1 class="bf-h1"><span class="bf-au-grad">Global Supply Chains</span> have zero margin for blind spots.</h1>
-              <p class="bf-lead" style="margin:0;">High working capital, thin margins — manual spreadsheet lag turns local shocks straight into lost EBITDA.</p>
+              <h1 class="bf-h1"><span class="bf-au-grad">${c1Accent}</span> ${c1Tail}</h1>
+              <p class="bf-lead" style="margin:0;">${c1Sub}</p>
               <div class="bf-chip-row">
-                <span class="bf-stat-chip"><strong style="color:var(--bf-blue-ink);">$5.0B</strong> COGS Baseline</span>
-                <span class="bf-stat-chip"><strong style="color:var(--bf-cyan-ink);">$800M</strong> Inventory</span>
-                <span class="bf-stat-chip"><strong style="color:var(--bf-green-ink);">$400M</strong> Annual Freight</span>
+                ${c1Chips.map((ch, i) => `<span class="bf-stat-chip"><strong style="color:${chipColors[i % 3]};">${bfEsc(ch[0])}</strong> ${bfEsc(ch[1])}</span>`).join('')}
               </div>
             </div>
             <div class="bf-asset-card">
@@ -81868,19 +81975,16 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(18,19,23,.05) 0%, rgba(18,19,23,.25) 45%, rgba(18,19,23,.90) 100%);"></div>
               <div style="position:absolute; top:12px; left:14px; display:flex; align-items:center; gap:7px; padding:5px 11px; background:rgba(18,19,23,.76); border-radius:6px;">
                 <span style="width:7px; height:7px; border-radius:50%; background:#FC413D;"></span>
-                <span style="font:700 11px var(--font-mono); color:#fff; letter-spacing:.8px;">CROSS-INDUSTRY BASELINE</span>
+                <span style="font:700 11px var(--font-mono); color:#fff; letter-spacing:.8px;">${c1PhotoBadge}</span>
               </div>
               <div style="position:absolute; bottom:14px; left:16px; right:16px; display:flex; justify-content:space-between; align-items:flex-end; gap:10px;">
-                <div style="font:800 16px var(--font-display); color:#fff;">12 Plants &middot; Global Hubs &middot; Multi-Tier Network</div>
-                <span style="padding:5px 11px; border-radius:6px; background:rgba(49,134,255,.92); font:700 12px var(--font-mono); color:#fff; white-space:nowrap;">$507.5M / yr Pool</span>
+                <div style="font:800 15.5px/1.25 var(--font-display); color:#fff;">${c1PhotoCap}</div>
+                <span style="padding:5px 11px; border-radius:6px; background:rgba(49,134,255,.92); font:700 12px var(--font-mono); color:#fff; white-space:nowrap;">${c1PhotoPill}</span>
               </div>
             </div>
           </div>
           <div class="bf-metrics-4">
-            ${renderBfFlipCardHtml('cap_ebitda', '45% EBITDA', '10-Year Shock Risk', 'McKinsey', 'var(--bf-blue-ink)', true)}
-            ${renderBfFlipCardHtml('cap_carry', '20%&ndash;30%', 'Annual Carrying Cost', 'Working Capital', 'var(--bf-cyan-ink)', true)}
-            ${renderBfFlipCardHtml('cap_distort', '$1.7T / yr', 'Inventory Distortion', 'IHL Group', 'var(--bf-green-ink)', true)}
-            ${renderBfFlipCardHtml('cap_toil', '40%&ndash;60%', 'Week in Spreadsheets', 'APQC', 'var(--bf-purple-ink)', true)}
+            ${c1CardsHtml}
           </div>
         `;
       }
@@ -81892,19 +81996,39 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
 
       // SLIDE 03 — STAGE 04: VELOCITY VS. BANDWIDTH SQUEEZE (Chart + 3 Big Clickable Stat Cards)
       if (idx === 3) {
+        const hasEb3 = eb && Array.isArray(eb.squeeze_cards) && eb.squeeze_cards.length >= 3;
+        const s3Kicker = hasEb3 && eb.squeeze_kicker ? bfEsc(eb.squeeze_kicker) : 'THE EXECUTION SQUEEZE';
+        const s3Accent = hasEb3 && eb.squeeze_headline_accent ? bfEsc(eb.squeeze_headline_accent) : 'Complexity compounds';
+        const s3Tail = hasEb3 && eb.squeeze_headline_tail ? bfEsc(eb.squeeze_headline_tail) : 'faster than teams can reconcile.';
+        const s3Sub = hasEb3 && eb.squeeze_subtitle
+          ? bfEsc(eb.squeeze_subtitle)
+          : 'Network velocity and On-Time In-Full (OTIF) penalties keep climbing — manual spreadsheet capacity cannot keep up.';
+        const s3Legend = hasEb3 && eb.squeeze_chart_label ? bfEsc(eb.squeeze_chart_label) : 'SKU / Network / Risk Velocity';
+        const s3Cards = hasEb3
+          ? eb.squeeze_cards.slice(0, 3)
+          : [
+              { num: '40%–60% / wk', label: 'Manual Spreadsheets (APQC)', body: BF_DETAIL_REGISTRY.sq_toil.body },
+              { num: '62% Faster', label: 'Disruption Recovery (WEF)', body: BF_DETAIL_REGISTRY.sq_speed.body },
+              { num: '60% by 2031', label: 'Routine Shocks Automated (Gartner)', body: BF_DETAIL_REGISTRY.sq_auto.body }
+            ];
+        const sqColors = [
+          ['#FC413D', 'var(--bf-red-ink)'],
+          ['#3186FF', 'var(--bf-blue-ink)'],
+          ['#00AF57', 'var(--bf-green-ink)']
+        ];
         return `
           <div class="bf-kicker-row">
             <span class="bf-kicker-bar"></span>
-            <span class="bf-kicker-txt" style="color:var(--bf-cyan-ink);">THE EXECUTION SQUEEZE</span>
+            <span class="bf-kicker-txt" style="color:var(--bf-cyan-ink);">${s3Kicker}</span>
           </div>
-          <h1 class="bf-h1"><span class="bf-au-grad">Complexity compounds</span> faster than teams can reconcile.</h1>
-          <p class="bf-lead">Network velocity and On-Time In-Full (OTIF) penalties keep climbing — manual spreadsheet capacity cannot keep up.</p>
+          <h1 class="bf-h1"><span class="bf-au-grad">${s3Accent}</span> ${s3Tail}</h1>
+          <p class="bf-lead">${s3Sub}</p>
           <div class="bf-squeeze-grid">
             <div class="bf-chart-card">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
                 <div style="font:700 13px var(--font-mono); color:var(--bf-text); text-transform:uppercase; letter-spacing:.6px;">SIGNAL COMPLEXITY VS. MANUAL CAPACITY (INDEX)</div>
                 <div style="display:flex; gap:14px; font:700 12.5px var(--font-mono);">
-                  <span style="color:#3186FF;">&#9679; SKU / Network / Risk Velocity</span>
+                  <span style="color:#3186FF;">&#9679; ${s3Legend}</span>
                   <span style="color:#FC413D;">&#9679; Manual Bandwidth</span>
                 </div>
               </div>
@@ -81947,30 +82071,16 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
                 <div style="position:absolute; left:0; right:0; bottom:0; padding:9px 14px; background:linear-gradient(180deg, transparent 0%, rgba(12,16,24,.88) 100%); font:700 12px var(--font-mono); color:#fff;">HUMAN JUDGMENT REMAINS ESSENTIAL</div>
               </div>
               <div style="display:grid; gap:10px; flex:1;">
-                <button type="button" class="bf-kcard bf-exp-card bf-sq-item" style="--kc:#FC413D; --tc:#FC413D; padding:14px 18px;" onclick="toggleBfExpandCard(this, '.bf-sq-item')">
-                  <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <div style="font:800 26px/1.1 var(--font-display); color:var(--bf-red-ink);">40%&ndash;60% / wk</div>
-                    <span class="bf-exp-arrow" style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">&#9662;</span>
-                  </div>
-                  <div style="font:700 14.5px var(--font-display); color:var(--bf-text); margin-top:4px;">Manual Spreadsheets (APQC)</div>
-                  <div class="bf-exp-body"><div><div class="bf-exp-inner">${BF_DETAIL_REGISTRY.sq_toil.body}</div></div></div>
-                </button>
-                <button type="button" class="bf-kcard bf-exp-card bf-sq-item" style="--kc:#3186FF; --tc:#3186FF; padding:14px 18px;" onclick="toggleBfExpandCard(this, '.bf-sq-item')">
-                  <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <div style="font:800 26px/1.1 var(--font-display); color:var(--bf-blue-ink);">62% Faster</div>
-                    <span class="bf-exp-arrow" style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">&#9662;</span>
-                  </div>
-                  <div style="font:700 14.5px var(--font-display); color:var(--bf-text); margin-top:4px;">Disruption Recovery (WEF)</div>
-                  <div class="bf-exp-body"><div><div class="bf-exp-inner">${BF_DETAIL_REGISTRY.sq_speed.body}</div></div></div>
-                </button>
-                <button type="button" class="bf-kcard bf-exp-card bf-sq-item" style="--kc:#00AF57; --tc:#00AF57; padding:14px 18px;" onclick="toggleBfExpandCard(this, '.bf-sq-item')">
-                  <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <div style="font:800 26px/1.1 var(--font-display); color:var(--bf-green-ink);">60% by 2031</div>
-                    <span class="bf-exp-arrow" style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">&#9662;</span>
-                  </div>
-                  <div style="font:700 14.5px var(--font-display); color:var(--bf-text); margin-top:4px;">Routine Shocks Automated (Gartner)</div>
-                  <div class="bf-exp-body"><div><div class="bf-exp-inner">${BF_DETAIL_REGISTRY.sq_auto.body}</div></div></div>
-                </button>
+                ${s3Cards.map((sc, i) => `
+                  <button type="button" class="bf-kcard bf-exp-card bf-sq-item" style="--kc:${sqColors[i][0]}; --tc:${sqColors[i][0]}; padding:14px 18px;" onclick="toggleBfExpandCard(this, '.bf-sq-item')">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                      <div style="font:800 26px/1.1 var(--font-display); color:${sqColors[i][1]};">${bfEsc(sc.num)}</div>
+                      <span class="bf-exp-arrow" style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">&#9662;</span>
+                    </div>
+                    <div style="font:700 14.5px var(--font-display); color:var(--bf-text); margin-top:4px;">${bfEsc(sc.label)}</div>
+                    <div class="bf-exp-body"><div><div class="bf-exp-inner">${bfEsc(sc.body)}</div></div></div>
+                  </button>
+                `).join('')}
               </div>
             </div>
           </div>
@@ -81979,22 +82089,35 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
 
       // SLIDE 04 — STAGE 05: THE PLUG IS AN AGENT (5 Crisp Clickable Criteria + Coexistence Visual)
       if (idx === 4) {
-        const CRIT = [
+        const hasEb4 = eb && Array.isArray(eb.plug_criteria) && eb.plug_criteria.length >= 5;
+        const BASE_CRIT = [
           ['cr_01', '#3186FF', 'var(--bf-blue-ink)', '01', 'Surgical', 'Exact value seams'],
           ['cr_02', '#12B5CB', 'var(--bf-cyan-ink)', '02', 'Autonomous', '24/7 event triggers'],
           ['cr_03', '#00AF57', 'var(--bf-green-ink)', '03', 'Intelligent', 'Cortex v7 context'],
           ['cr_04', '#FEC700', 'var(--bf-amber-ink)', '04', 'Governed', '1-click Human Gate'],
           ['cr_05', '#4B31E3', 'var(--bf-purple-ink)', '05', 'Deterministic', 'OR-Tools & ML math']
         ];
+        const s4Tail = hasEb4 && eb.plug_headline_tail
+          ? bfEsc(eb.plug_headline_tail)
+          : 'seal the gaps &mdash; without ripping out SAP or Oracle.';
+        const s4SysTitle = hasEb4 && eb.plug_systems_title ? bfEsc(eb.plug_systems_title) : 'SAP / Oracle / Manhattan';
+        const s4SysSub = hasEb4 && eb.plug_systems_sub ? bfEsc(eb.plug_systems_sub) : 'Ledgers, POs &amp; Truth';
+        const s4AgTitle = tb ? `Autonomous ${bfEsc(tb.co)} Agents` : 'Autonomous Supply Chain Agents';
+        const s4OutHead = hasEb4 && eb.plug_outcome_headline ? bfEsc(eb.plug_outcome_headline) : '-62% Recovery';
+        const s4OutSub = hasEb4 && eb.plug_outcome_sub ? bfEsc(eb.plug_outcome_sub) : '$507.5M / yr Value Pool';
+        const s4Layer3 = hasEb4 && eb.plug_layer3_leads ? bfEsc(eb.plug_layer3_leads) : 'Planning · Plant · Logistics Leads';
+        const s4Layer1 = hasEb4 && eb.plug_layer1_systems ? bfEsc(eb.plug_layer1_systems) : 'SAP S/4HANA · Oracle · Manhattan WMS · TMS · EDI';
         return `
           <div class="bf-kicker-row">
             <span class="bf-kicker-bar"></span>
             <span class="bf-kicker-txt" style="color:var(--bf-purple-ink);">ARCHITECTURAL REQUISITES // CLICK ANY CARD TO FLIP</span>
           </div>
-          <h1 class="bf-h1" style="margin-bottom:16px;"><span class="bf-au-grad">AI Agents</span> seal the gaps &mdash; without ripping out SAP or Oracle.</h1>
+          <h1 class="bf-h1" style="margin-bottom:16px;"><span class="bf-au-grad">AI Agents</span> ${s4Tail}</h1>
           <div class="bf-crit-grid">
-            ${CRIT.map(c => {
+            ${BASE_CRIT.map((c, i) => {
               const d = BF_DETAIL_REGISTRY[c[0]] || {};
+              const shortSub = hasEb4 ? bfEsc(eb.plug_criteria[i].short_sub || c[5]) : c[5];
+              const backBody = hasEb4 ? bfEsc(eb.plug_criteria[i].body || d.body || '') : (d.body || '');
               return `
                 <button type="button" class="bf-flip" style="--tc:${c[1]}; min-height:146px;" onclick="toggleBfFlipCard(this)">
                   <span class="bf-flip-inner">
@@ -82004,12 +82127,12 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
                       </span>
                       <span style="display:block; margin-top:10px;">
                         <span style="display:block; font:800 20px/1.15 var(--font-display); color:var(--bf-text);">${c[4]}</span>
-                        <span style="display:block; font:600 13px/1.35 var(--font-body); color:var(--bf-muted); margin-top:4px;">${c[5]}</span>
+                        <span style="display:block; font:600 13px/1.35 var(--font-body); color:var(--bf-muted); margin-top:4px;">${shortSub}</span>
                       </span>
                     </span>
                     <span class="bf-flip-face bf-flip-back" style="padding:14px 15px;">
                       <span class="bf-flip-back-k"><span>${c[3]} &middot; ${c[4]}</span><span>&#8634;</span></span>
-                      <span class="bf-flip-back-txt" style="font-size:12.2px; line-height:1.4;">${d.body || ''}</span>
+                      <span class="bf-flip-back-txt" style="font-size:12.2px; line-height:1.4;">${backBody}</span>
                     </span>
                   </span>
                 </button>
@@ -82021,32 +82144,32 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
             <div class="bf-coex-row">
               <div class="bf-coex-box">
                 <div style="font:700 11px var(--font-mono); color:var(--bf-dim);">SYSTEMS OF RECORD</div>
-                <div style="font:800 19px var(--font-display); margin:4px 0; color:var(--bf-text);">SAP / Oracle / Manhattan</div>
-                <div style="font:600 12.5px var(--font-mono); color:var(--bf-dim);">Ledgers, POs &amp; Truth</div>
+                <div style="font:800 18px var(--font-display); margin:4px 0; color:var(--bf-text);">${s4SysTitle}</div>
+                <div style="font:600 12.5px var(--font-mono); color:var(--bf-dim);">${s4SysSub}</div>
               </div>
               <div style="text-align:center; font:800 26px var(--font-display); color:var(--bf-dim);">+</div>
               <div class="bf-coex-box agent">
                 <div style="font:700 11px var(--font-mono); color:var(--bf-green-ink);">GOOGLE CLOUD &amp; GEMINI ENTERPRISE</div>
-                <div style="font:800 19px var(--font-display); margin:4px 0; color:var(--bf-text);">Autonomous Supply Chain Agents</div>
+                <div style="font:800 18px var(--font-display); margin:4px 0; color:var(--bf-text);">${s4AgTitle}</div>
                 <div style="font:600 12.5px var(--font-mono); color:var(--bf-green-ink);">TimesFM &middot; OR-Tools &middot; Cortex v7</div>
               </div>
               <div style="text-align:center; font:800 26px var(--font-display); color:var(--bf-dim);">=</div>
               <div class="bf-coex-box outcome">
                 <div style="font:700 11px var(--font-mono); color:var(--bf-blue-ink);">MEASURED OUTCOME</div>
-                <div style="font:800 19px var(--font-display); margin:4px 0; color:var(--bf-text);">-62% Recovery</div>
-                <div style="font:700 13px var(--font-mono); color:var(--bf-blue-ink);">$507.5M / yr Value Pool</div>
+                <div style="font:800 18px var(--font-display); margin:4px 0; color:var(--bf-text);">${s4OutHead}</div>
+                <div style="font:700 12.5px var(--font-mono); color:var(--bf-blue-ink);">${s4OutSub}</div>
               </div>
             </div>
             <div style="margin-top:12px; border:1px solid var(--bf-bdr); border-radius:12px; background:var(--bf-sunk); padding:9px 14px;">
               <svg viewBox="0 0 980 120" style="width:100%; height:auto; display:block;">
                 <rect x="10" y="8" width="960" height="30" rx="8" fill="${isLight ? '#EEF4FF' : 'rgba(49,134,255,0.16)'}" stroke="#3186FF" stroke-width="1.5"/>
-                <text x="490" y="28" text-anchor="middle" fill="${isLight ? '#1A73E8' : '#93C5FD'}" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 3 · HUMAN-IN-THE-LOOP SIGN-OFF (Planning · Plant · Logistics Leads)</text>
+                <text x="490" y="28" text-anchor="middle" fill="${isLight ? '#1A73E8' : '#93C5FD'}" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 3 · HUMAN-IN-THE-LOOP SIGN-OFF (${s4Layer3})</text>
                 <path d="M245 38 V48 M490 38 V48 M735 38 V48" stroke="#3186FF" stroke-width="2" stroke-dasharray="3 3"/>
                 <rect x="10" y="48" width="960" height="30" rx="8" fill="${isLight ? '#ECFDF5' : 'rgba(0,175,87,0.16)'}" stroke="#00AF57" stroke-width="1.5"/>
                 <text x="490" y="68" text-anchor="middle" fill="${isLight ? '#059669' : '#6EE7B7'}" font-size="12.5" font-weight="700" font-family="JetBrains Mono">LAYER 2 · GEMINI ENTERPRISE AGENT PLUG (Sense · OR-Tools &amp; TimesFM · Model Armor + Apigee MCP)</text>
                 <path d="M245 78 V88 M490 78 V88 M735 78 V88" stroke="#00AF57" stroke-width="2" stroke-dasharray="3 3"/>
                 <rect x="10" y="88" width="960" height="28" rx="8" fill="${isLight ? '#F1F5F9' : 'rgba(148,163,184,0.14)'}" stroke="#94A3B8" stroke-width="1.2"/>
-                <text x="490" y="107" text-anchor="middle" fill="${isLight ? '#475569' : '#CBD5E1'}" font-size="12" font-weight="700" font-family="JetBrains Mono">LAYER 1 · PRESERVED SYSTEMS OF RECORD (SAP S/4HANA · Oracle · Manhattan WMS · TMS · EDI)</text>
+                <text x="490" y="107" text-anchor="middle" fill="${isLight ? '#475569' : '#CBD5E1'}" font-size="12" font-weight="700" font-family="JetBrains Mono">LAYER 1 · PRESERVED SYSTEMS OF RECORD (${s4Layer1})</text>
               </svg>
             </div>
           </div>
@@ -82127,6 +82250,25 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
 
       // SLIDE 06 — ONE AGENT TO MANY (Giant Keynote Headline + 4 Huge Clickable Number Cards, ZERO Paragraphs!)
       if (idx === 6) {
+        const s6CardsHtml = tb
+          ? `
+            ${renderBfFlipCardInline(`${tb.pillarCount} Pillars`, `Tailored for ${tb.co}`, eb ? eb.industry_category : 'Custom Fit', `${tb.co} Operating Architecture`, `Built directly from ${tb.co}'s active & last-6-months job descriptions and verified disclosures — keeping only applicable operating pillars and hiding irrelevant functions.`, 'var(--bf-blue-ink)', '#3186FF', true)}
+            ${renderBfFlipCardInline(`${tb.p1Count} Agents`, 'Priority 1 · <90d Payback', 'Wave 1', 'Wave 1 Rollout', `Fastest-payback ${tb.co} workflows focused on immediate demand/stockout defense, supplier risk alerts, and automated claims & freight audits.`, 'var(--bf-red-ink)', '#FC413D', true)}
+            ${renderBfFlipCardInline(`${tb.p2Count} Agents`, 'Priority 2 · Build Next', 'Wave 2', 'Wave 2 Rollout', `Cross-pillar S&OP consensus, warehouse slotting, scheduling optimization, and continuous partner collaboration across ${tb.co}'s network.`, 'var(--bf-amber-ink)', '#FEC700', true)}
+            ${renderBfFlipCardInline(`${tb.pCount} · ${tb.aCount}`, 'Unique Roles & Agents', '0 Duplicates', `${tb.co} Agentic Workforce`, `Every active persona mapped cleanly to ${tb.co}'s ${tb.pillarCount} Operating Pillars with tightly aligned Gemini Enterprise agents and 1-click human sign-off.`, 'var(--bf-green-ink)', '#00AF57', true)}
+          `
+          : `
+            ${renderBfFlipCardHtml('om_val', '$507.5M/yr', 'Modeled Annual Value', '4 Value Levers', 'var(--bf-blue-ink)', true)}
+            ${renderBfFlipCardHtml('om_p1', '18 Agents', 'Priority 1 &middot; &lt;90d Payback', 'Wave 1', 'var(--bf-red-ink)', true)}
+            ${renderBfFlipCardHtml('om_p2', '36 Agents', 'Priority 2 &middot; Build Next', 'Wave 2', 'var(--bf-amber-ink)', true)}
+            ${renderBfFlipCardHtml('om_map', '51 &middot; 66', 'Unique Roles &amp; Agents', '0 Duplicates', 'var(--bf-green-ink)', true)}
+          `;
+        const s6BtnLabel = tb
+          ? `Meet the ${tb.pCount}-Persona ${bfEsc(tb.co)} Workforce (${tb.aCount} Agents) &rarr;`
+          : 'Meet the 51-Persona Agentic Workforce (66 Agents) &rarr;';
+        const s6Sub = tb
+          ? `Now scale that exact pattern across every ${bfEsc(tb.co)} Supply Chain persona &mdash; click any card to flip for detail.`
+          : 'Now scale that exact pattern across every Supply Chain persona &mdash; click any card to flip for detail.';
         return `
           <div style="max-width:1360px; width:100%; margin:0 auto; text-align:center;">
             <div style="font:700 12.5px var(--font-mono); letter-spacing:1.5px; text-transform:uppercase; color:var(--bf-blue-ink); margin-bottom:14px;">
@@ -82136,17 +82278,14 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               What you saw was <span class="bf-au-grad">"One"</span> agentic workflow.
             </h1>
             <p style="font:500 clamp(17px, 1.4vw, 21px)/1.45 var(--font-body); color:var(--bf-muted); max-width:56ch; margin:0 auto 28px;">
-              Now scale that exact pattern across every Supply Chain persona &mdash; click any card to flip for detail.
+              ${s6Sub}
             </p>
             <div class="bf-metrics-4" style="text-align:left; border-top:none; padding-top:0; margin-bottom:28px;">
-              ${renderBfFlipCardHtml('om_val', '$507.5M/yr', 'Modeled Annual Value', '4 Value Levers', 'var(--bf-blue-ink)', true)}
-              ${renderBfFlipCardHtml('om_p1', '18 Agents', 'Priority 1 &middot; &lt;90d Payback', 'Wave 1', 'var(--bf-red-ink)', true)}
-              ${renderBfFlipCardHtml('om_p2', '36 Agents', 'Priority 2 &middot; Build Next', 'Wave 2', 'var(--bf-amber-ink)', true)}
-              ${renderBfFlipCardHtml('om_map', '51 &middot; 66', 'Unique Roles &amp; Agents', '0 Duplicates', 'var(--bf-green-ink)', true)}
+              ${s6CardsHtml}
             </div>
             <div style="display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
               <button type="button" class="bf-btn-spark" style="padding:15px 30px; font-size:16px;" onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)">
-                Meet the 51-Persona Agentic Workforce (66 Agents) &rarr;
+                ${s6BtnLabel}
               </button>
               <button type="button" class="bf-btn-sub" style="padding:14px 24px; font-size:15px;" onclick="openBriefingSlide(7, true, event)">
                 Continue to Architecture &rarr;
@@ -82326,8 +82465,8 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               </div>
               <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
                 <div>
-                  <div style="font:800 22px var(--font-display); color:var(--bf-text);">With 66 Supply Chain AI Agents</div>
-                  <div style="font:700 13px var(--font-mono); color:var(--bf-green-ink); margin-top:3px;">-62% RECOVERY &middot; $507.5M / YR FORTIFIED MESH</div>
+                  <div style="font:800 22px var(--font-display); color:var(--bf-text);">With ${tb ? tb.aCount : 66} Supply Chain AI Agents</div>
+                  <div style="font:700 13px var(--font-mono); color:var(--bf-green-ink); margin-top:3px;">${tb ? `-62% RECOVERY &middot; ${tb.pillarCount}-PILLAR FORTIFIED MESH` : '-62% RECOVERY &middot; $507.5M / YR FORTIFIED MESH'}</div>
                 </div>
                 <button type="button" class="bf-btn-sub" data-label="How It Holds" style="padding:8px 14px; font-size:12.5px;" onclick="toggleBfInlineDrawer('bfResGoodDr', this)">How It Holds &#9662;</button>
               </div>
@@ -82413,7 +82552,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               &larr; Prev
             </button>
             <button type="button" class="bf-btn-spark" style="padding:6px 15px; font-size:12.5px;" ${nextIdx === null ? `onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)"` : `onclick="openBriefingSlide(${nextIdx}, true, event)"`}>
-              <span>${nextIdx === null ? 'Explore 51-Persona Portal →' : 'Next Slide →'}</span>
+              <span>${nextIdx === null ? `Explore ${(getActiveTwinBriefing() || { pCount: 51 }).pCount}-Persona Portal →` : 'Next Slide →'}</span>
             </button>
           </div>
         </div>
@@ -85576,6 +85715,9 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
         openEvidenceHubPage('all', false);
       } else if (activeId === 'pageValueChain' && typeof openProcessesHubPage === 'function') {
         openProcessesHubPage(false);
+      } else if (activeId === 'pageBriefing' && typeof renderBriefingSlide === 'function') {
+        briefingPillarActive = Object.keys(DEPARTMENTS || {})[0] || briefingPillarActive;
+        renderBriefingSlide(currentBriefingIdx);
       }
 
       try {

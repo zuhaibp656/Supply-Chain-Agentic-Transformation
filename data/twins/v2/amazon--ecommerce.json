@@ -1952,5 +1952,171 @@
   ],
   "created_at": "2026-11-06T09:31:36.680608+00:00",
   "updated_at": "2026-11-06T09:31:36.680608+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "E-Commerce & Omnichannel Retail",
+    "overview_kicker": "AMAZON SELLER SERVICES PRIVATE LIMITED · E-COMMERCE & OMNICHANNEL RETAIL BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "E-Commerce Supply Chain",
+    "overview_subtitle": "Keep Amazon SCOT, AFT & AWS Cloud Infrastructure as your system of record. Plug in Gemini Agents to maximize On-Shelf Availability (OSA), cut split shipments, and slash Return-to-Origin (RTO) leakage.",
+    "overview_hero_chain": "Supply Chain Optimizat → Vendor & Seller Sourci → Inbound Cross-Dock  &  → Amazon Fulfillment Tec → Amazon Transportation ",
+    "overview_hero_badge": "7 Pillars · 60 Tailored Agents",
+    "pillar_prompts": {
+      "scot_selection_planning": "Which Amazon Seller Services Private Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "vendor_seller_sourcing": "Flag Amazon Seller Services Private Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "fc_inbound_capacity": "Re-sequence Amazon Seller Services Private Limited's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "aft_fulfillment_ops": "Identify imbalanced or near-expiry inventory across Amazon Seller Services Private Limited's hubs and stage 1-click First-Expired-First-Out (FEFO) stock transfers to high-turn locations.",
+      "ats_middle_mile": "Flag Amazon Seller Services Private Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "amzl_last_mile": "Optimize today's Amazon Seller Services Private Limited multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance.",
+      "reverse_recommerce": "Optimize today's Amazon Seller Services Private Limited multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance."
+    },
+    "capital_kicker": "E-COMMERCE & OMNICHANNEL RETAIL REALITY",
+    "capital_headline_accent": "Digital Retail networks",
+    "capital_headline_tail": "bleed contribution margin on split shipments & returns.",
+    "capital_subtitle": "Millions of SKUs, festival surges, and next-day delivery promises turn regional inventory imbalances straight into long-zone freight burn and lost conversion.",
+    "capital_chips": [
+      [
+        "8%–11%",
+        "Inventory Distortion Loss"
+      ],
+      [
+        "15%–30%",
+        "Return-to-Origin (RTO) Rate"
+      ],
+      [
+        "18%–28%",
+        "Split-Shipment Freight Drag"
+      ]
+    ],
+    "capital_photo_badge": "E-COMMERCE & RETAIL BENCHMARK",
+    "capital_photo_caption": "BOM5 Fulfillment Center (Bhiwandi) · DEL4 Fulfillment Center (Gurugram)",
+    "capital_photo_pill": "Local Placement · Lower RTO",
+    "capital_cards": [
+      {
+        "num": "8%–11%",
+        "label": "On-Shelf Availability (OSA) Distortion",
+        "source": "IHL Group",
+        "title": "Out-of-Stocks & Overstocks Across Fulfillment Centers",
+        "body": "Misaligned regional Fulfillment Center (FC) placement leaves fast-moving SKUs stocked out in top demand zones while tying up cash in slow-moving clusters."
+      },
+      {
+        "num": "15%–30%",
+        "label": "Return-to-Origin (RTO) & Reverse Drag",
+        "source": "Retail Returns Audit",
+        "title": "Failed Deliveries, Returns & Grading Backlog",
+        "body": "Address errors, Cash-on-Delivery (COD) refusals, and slow reverse-logistics grading trap 15%–30% of shipped volume in expensive round-trip freight."
+      },
+      {
+        "num": "18%–28%",
+        "label": "Split-Order & Long-Zone Shipping",
+        "source": "Parcel Benchmark",
+        "title": "Avoidable Air/Express Freight Burn",
+        "body": "When multi-item carts cannot be fulfilled from a single regional hub, split parcels and long-zone air shipments erase unit order profitability."
+      },
+      {
+        "num": "40%–60%",
+        "label": "Planner Time in Peak Spreadsheets",
+        "source": "APQC Benchmark",
+        "title": "Manual Festival Slot & Carrier Reconciliations",
+        "body": "Category, Fulfillment Center (FC), and hub managers spend half their week managing inbound dock bottlenecks, carrier caps, and manual inventory re-allocation."
+      }
+    ],
+    "barriers_kicker": "E-COMMERCE DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "A missed delivery promise or split parcel is",
+    "barriers_headline_accent": "never a single failure.",
+    "barriers_subtitle_bad": "Aligned gaps across demand sensing, seller inbound, FC placement & last-mile hubs — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents synchronize placement, promise accuracy, and last-mile delivery end to end — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · DEMAND & PEAK",
+        "layer": "01 · DEMAND & PROMO FORECAST",
+        "bad_num": "8%–11% OSA",
+        "bad_label": "Festival Surge & Long-Tail Drift",
+        "bad_body": "Static forecasts miss viral spikes and mega-sale elasticity, causing rapid regional stockouts on flagship products and post-sale overstock overhangs.",
+        "good_num": "-30% Stockout",
+        "good_label": "Live Clickstream & Demand Sensing",
+        "good_body": "TimesFM Demand Sensing blends browse velocity, price promos, and regional seasonality to pre-position stock ahead of demand waves."
+      },
+      {
+        "plate_tag": "02 · SELLER INBOUND",
+        "layer": "02 · SELLER & VENDOR INBOUND",
+        "bad_num": "20%+ Delays",
+        "bad_label": "Dock Congestion & PO Short-Fills",
+        "bad_body": "Unpredictable seller/vendor ASN arrivals create receiving dock queues while missing inventory delays online catalog availability.",
+        "good_num": "Sync Inbound",
+        "good_label": "Automated Dock & Compliance Triage",
+        "good_body": "Inbound & Vendor Agents predict late ASNs, auto-rebook receiving slots, and reroute high-priority Purchase Orders to alternate hubs."
+      },
+      {
+        "plate_tag": "03 · FC PLACEMENT",
+        "layer": "03 · FULFILLMENT CENTER PLACEMENT",
+        "bad_num": "18%–28% Split",
+        "bad_label": "Long-Zone Transfers & Pick Bottlenecks",
+        "bad_body": "Inventory parked in the wrong geographic zone forces expensive air linehaul, multi-box split shipments, and congested FC pick paths.",
+        "good_num": "Local-First",
+        "good_label": "Regional Placement & Smart Slotting",
+        "good_body": "Multi-Echelon Placement & Slotting agents keep 85%+ of multi-item orders single-box fulfilled from the nearest local Fulfillment Center."
+      },
+      {
+        "plate_tag": "04 · LAST MILE & RTO",
+        "layer": "04 · SORTATION, FLEET & RETURNS",
+        "bad_num": "15%–30% RTO",
+        "bad_label": "Failed Drops & Reverse Logistics Cost",
+        "bad_body": "Bad geocodes, overloaded delivery stations, and slow return liquidation turn reverse logistics into a silent margin drain.",
+        "good_num": "-20% RTO Cost",
+        "good_label": "Address AI, OR-Tools & Keep-It Routing",
+        "good_body": "Geocoding, Route Optimization, and Returns Triage agents lift first-attempt delivery success and route returns to highest-recovery channels."
+      }
+    ],
+    "squeeze_kicker": "THE E-COMMERCE EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Order & promise velocity",
+    "squeeze_headline_tail": "outpaces manual fulfillment orchestration.",
+    "squeeze_subtitle": "Same-day delivery expectations, massive seller catalogs, and festival volume surges stretch static rules and spreadsheet planning to the breaking point.",
+    "squeeze_chart_label": "SKU / Promise / Peak Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual FC & Hub Exception Toil",
+        "body": "Network planners spend half their week firefighting carrier capacity caps, misrouted linehaul loads, and stalled reverse-logistics claims across disconnected tools."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Network Bottleneck Recovery (WEF)",
+        "body": "Autonomous rerouting across Fulfillment Centers, mother hubs, and carriers absorbs weather or peak shocks before customer delivery promises slip."
+      },
+      {
+        "num": "-15% to -20%",
+        "label": "Fulfillment & Return Cost Reduction",
+        "body": "Local-first inventory placement, 3D linehaul consolidation, and automated RTO/returns triage compound directly into contribution margin."
+      }
+    ],
+    "plug_headline_tail": "seal Amazon Seller Services Private Limited's placement, promise & RTO gaps — without ripping out Amazon SCOT, AFT & AWS Cloud Infrastructure.",
+    "plug_criteria": [
+      {
+        "short_sub": "Placement, promise & RTO seams",
+        "body": "Targets the highest-ROI e-commerce levers: regional FC placement, Available-to-Promise (ATP) accuracy, linehaul cube fill, and Return-to-Origin (RTO) prevention."
+      },
+      {
+        "short_sub": "24/7 peak & carrier triggers",
+        "body": "Monitors cart velocity, FC backlog queues, and hub load factors continuously so imbalances are corrected before cut-off times pass."
+      },
+      {
+        "short_sub": "Unified OMS + WMS + Carrier",
+        "body": "Synthesizes order streams, warehouse capacity, seller scorecards, and live courier telemetry in one governed intelligence layer."
+      },
+      {
+        "short_sub": "1-click Network Ops Sign-Off",
+        "body": "Stages stock rebalance transfers, carrier re-allocations, and seller actions with transparent cost-vs-SLA math for one-click approval."
+      },
+      {
+        "short_sub": "OR-Tools & TimesFM math",
+        "body": "Deterministic routing, 3D load packing, and probabilistic demand solvers ensure reliable, auditable execution at peak scale."
+      }
+    ],
+    "plug_systems_title": "Amazon SCOT, AFT & AWS Cloud Infrastructure",
+    "plug_systems_sub": "Amazon Seller Services Private Limited Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Higher Local Fill & SLA",
+    "plug_outcome_sub": "Fewer Split Orders · Lower RTO Cost",
+    "plug_layer3_leads": "Inventory · Fulfillment Center · Last-Mile Leads",
+    "plug_layer1_systems": "Amazon SCOT · AFT · AWS Cloud Infrastructure · Coupa (Indirect Procurement)"
+  }
 }

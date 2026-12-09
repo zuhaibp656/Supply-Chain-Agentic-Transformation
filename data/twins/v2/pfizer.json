@@ -1909,5 +1909,170 @@
   ],
   "created_at": "2026-11-03T07:28:43.898037+00:00",
   "updated_at": "2026-11-03T07:28:43.898037+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Pharmaceuticals & Life Sciences",
+    "overview_kicker": "PFIZER INC. · PHARMACEUTICALS & LIFE SCIENCES BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Pharma Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & SAP Ariba as your validated system of record. Plug in Gemini Agents to prevent 2–8°C cold-chain excursions, accelerate Good Manufacturing Practice (GMP) batch release, and protect patient fill rates.",
+    "overview_hero_chain": "Commercial & Clinical  → API & Direct Materials → Biopharma Manufacturin → Global Distribution &  → Logistics & Healthcare",
+    "overview_hero_badge": "6 Pillars · 57 Tailored Agents",
+    "pillar_prompts": {
+      "commercial_clinical_planning": "Which Pfizer Inc. regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "api_direct_sourcing": "Flag Pfizer Inc. Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "biopharma_manufacturing": "Re-sequence Pfizer Inc.'s next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "global_distribution_storage": "Identify imbalanced or near-expiry inventory across Pfizer Inc.'s hubs and stage 1-click First-Expired-First-Out (FEFO) stock transfers to high-turn locations.",
+      "logistics_patient_delivery": "Flag Pfizer Inc. Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "reverse_logistics_expiry": "Optimize today's Pfizer Inc. multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance."
+    },
+    "capital_kicker": "PHARMACEUTICALS & LIFE SCIENCES REALITY",
+    "capital_headline_accent": "Life Sciences Supply Chains",
+    "capital_headline_tail": "have zero tolerance for cold-chain or shortage gaps.",
+    "capital_subtitle": "Strict regulatory compliance, multi-month Active Pharmaceutical Ingredient (API) lead times, and sensitive biologics lanes turn manual delays straight into batch loss and patient shortages.",
+    "capital_chips": [
+      [
+        "2–8°C",
+        "Validated Cold-Chain Risk"
+      ],
+      [
+        "30%–50%",
+        "QA Batch Release Cycle Lag"
+      ],
+      [
+        "4%–8%",
+        "Short-Dated Expiry Exposure"
+      ]
+    ],
+    "capital_photo_badge": "PHARMA & BIOTECH BENCHMARK",
+    "capital_photo_caption": "Kalamazoo, MI (USA) · Puurs (Belgium) · Grange Castle (Ireland)",
+    "capital_photo_pill": "Cold-Chain · GMP · Fill Rate",
+    "capital_cards": [
+      {
+        "num": "$35B / yr",
+        "label": "Global Cold-Chain Excursion Loss",
+        "source": "IQVIA Biopharma",
+        "title": "Temperature Breaches Across Biologics & Vaccine Lanes",
+        "body": "Customs holds, tarmac delays, and passive-shipper drift across 2–8°C Good Distribution Practice (GDP) lanes cause costly batch quarantine and destruction."
+      },
+      {
+        "num": "30%–50%",
+        "label": "Cycle Time in Manual QA Review",
+        "source": "GMP Ops Benchmark",
+        "title": "Electronic Batch Record (eBR) Release Bottlenecks",
+        "body": "Manual reconciliation of batch deviations, lab tests, and supplier certificates of analysis traps finished medicine in quarantine vaults for weeks."
+      },
+      {
+        "num": "4%–8%",
+        "label": "Short-Dated & Expiry Write-Offs",
+        "source": "Pharma Inventory",
+        "title": "Preventable Expiration Across Regional Depots",
+        "body": "Siloed lot-level visibility across central vaults, wholesalers, and hospital tenders leaves short-dated inventory stranded instead of reallocated via FEFO."
+      },
+      {
+        "num": "10%–15%",
+        "label": "Critical Tender & Hospital OTIF Risk",
+        "source": "Healthcare Supply",
+        "title": "API Shortages & Rigid Campaign Schedules",
+        "body": "Single-source Active Pharmaceutical Ingredient (API) disruptions and rigid sterile-suite changeovers drive hospital backorders and government tender penalties."
+      }
+    ],
+    "barriers_kicker": "PHARMA DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "A drug shortage or cold-chain loss is",
+    "barriers_headline_accent": "never a single failure.",
+    "barriers_subtitle_bad": "Aligned gaps across tender demand, API sourcing, GMP batch release & 2–8°C lanes — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents fortify quality, compliance, and cold-chain continuity with full audit trails — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · DEMAND & TENDER",
+        "layer": "01 · EPIDEMIOLOGY & TENDER PLAN",
+        "bad_num": "20%–35%",
+        "bad_label": "Seasonal & Tender Demand Swings",
+        "bad_body": "Disconnected regional prescription trends and hospital tender awards leave sterile/oral solid dosage (OSD) campaigns misaligned with patient demand.",
+        "good_num": "Live Sensing",
+        "good_label": "Market & Tender Allocation Sync",
+        "good_body": "Demand & Allocation agents track regional prescription shifts and tender calendars early to protect critical hospital fill rates."
+      },
+      {
+        "plate_tag": "02 · API & EXCIPIENT",
+        "layer": "02 · API & STERILE PACKAGING",
+        "bad_num": "Single-Source",
+        "bad_label": "API, Vial & Excipient Bottlenecks",
+        "bad_body": "Late detection of upstream Drug Master File (DMF) supplier audits or sterile vial shortages stalls formulation plants for months.",
+        "good_num": "Tier-N Watch",
+        "good_label": "Validated Alternate Sourcing",
+        "good_body": "Supplier Risk agents monitor sub-tier API compliance and stage orders across pre-qualified alternate sites before safety buffers erode."
+      },
+      {
+        "plate_tag": "03 · GMP & BATCH",
+        "layer": "03 · STERILE CAMPAIGNS & QA",
+        "bad_num": "30%–50% Lag",
+        "bad_label": "Manual eBR & Deviation Review",
+        "bad_body": "Paper/PDF batch dossier checks and complex cleaning-validation changeovers lock up finished goods and plant capacity.",
+        "good_num": "Audit-Ready",
+        "good_label": "Copilot eBR & Campaign Scheduling",
+        "good_body": "Batch Record & Campaign agents pre-audit Electronic Batch Records (eBRs) and sequence cleanroom runs to cut release lag safely."
+      },
+      {
+        "plate_tag": "04 · COLD CHAIN",
+        "layer": "04 · 2–8°C LANES & FEFO VAULTS",
+        "bad_num": "4%–8% Expiry",
+        "bad_label": "Excursions & Short-Dated Write-Offs",
+        "bad_body": "Delayed customs intervention and static depot allocations expose temperature-sensitive lots to excursion and expiration losses.",
+        "good_num": "Zero-Excursion",
+        "good_label": "Live Cold-Chain & FEFO Rerouting",
+        "good_body": "Cold-Chain Sentinel predicts thermal-pack depletion in transit and triggers proactive customs/lane intervention plus FEFO lot reallocation."
+      }
+    ],
+    "squeeze_kicker": "THE LIFE SCIENCES EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Biologics & regulatory complexity",
+    "squeeze_headline_tail": "outpaces manual QA and planning teams.",
+    "squeeze_subtitle": "Specialized cold-chain therapies, regional serialization mandates, and multi-tier API risks overwhelm spreadsheet coordination.",
+    "squeeze_chart_label": "Biologics / Compliance / Lane Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual QA, Lot & Allocation Toil",
+        "body": "Supply and quality teams spend half their week reconciling batch spreadsheets, distributor shelf-life reports, and lane telemetry across siloed systems."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Disruption & Shortage Response (WEF)",
+        "body": "Automated lot traceability and multi-site allocation cut shortage and excursion response cycles from days to hours with full audit lineage."
+      },
+      {
+        "num": "100% Auditable",
+        "label": "GxP Human-in-the-Loop Governance",
+        "body": "Every recommendation carries immutable Cloud Audit Logs, source citations, and mandatory Qualified Person (QP) sign-off before execution."
+      }
+    ],
+    "plug_headline_tail": "fortify Pfizer Inc.'s GMP & cold-chain flow — without ripping out SAP S, 4HANA & SAP Ariba.",
+    "plug_criteria": [
+      {
+        "short_sub": "Cold-chain, eBR & FEFO seams",
+        "body": "Focuses on regulated pharma bottlenecks: 2–8°C excursion prevention, pre-release batch dossier checks, API risk monitoring, and short-dated lot FEFO."
+      },
+      {
+        "short_sub": "24/7 IoT thermal & lot triggers",
+        "body": "Watches live cold-chain logger streams, customs milestones, and vault expiry dates continuously to prevent losses before thresholds breach."
+      },
+      {
+        "short_sub": "Validated ERP + QMS + LIMS",
+        "body": "Bridges ERP, Quality Management Systems (QMS), and cold-chain telemetry read-only while preserving validated system-of-record boundaries."
+      },
+      {
+        "short_sub": "Mandatory QP / QA Sign-Off",
+        "body": "Enforces strict human-in-the-loop authority — no batch disposition, recall, or lot release executes without named regulatory sign-off."
+      },
+      {
+        "short_sub": "Deterministic Campaign & FEFO",
+        "body": "Mathematical campaign optimization and shelf-life network solvers guarantee compliant, reproducible supply decisions."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & SAP Ariba",
+    "plug_systems_sub": "Pfizer Inc. Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Protected Patient Supply",
+    "plug_outcome_sub": "Fewer Excursions · Faster Compliant Release",
+    "plug_layer3_leads": "Supply Chain · Quality (QP/QA) · Cold-Chain Leads",
+    "plug_layer1_systems": "SAP S/4HANA · SAP Ariba · E2open · Kinaxis RapidResponse"
+  }
 }

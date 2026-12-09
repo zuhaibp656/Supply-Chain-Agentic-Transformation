@@ -2288,5 +2288,169 @@
   "research_refreshed_at": "2026-12-09T07:07:18.247843+00:00",
   "created_at": "2026-12-09T07:08:34.199543+00:00",
   "updated_at": "2026-12-09T07:08:34.199543+00:00",
-  "generation_model": "gemini-3.1-pro-preview (gemini_api_key) + Parallel Pillar Specialists (Google Search Grounded · 6-Mo JDs)"
+  "generation_model": "gemini-3.1-pro-preview (gemini_api_key) + Parallel Pillar Specialists (Google Search Grounded · 6-Mo JDs)",
+  "executive_briefing": {
+    "industry_category": "Quick Commerce & Hyperlocal Delivery",
+    "overview_kicker": "SWIGGY · QUICK COMMERCE & HYPERLOCAL DELIVERY BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Quick Commerce Supply Chain",
+    "overview_subtitle": "Keep Proprietary OMS, WMS & Fretron CommerceOS as your operational core. Plug in Gemini Agents to protect 10-minute dark-store On-Shelf Availability (OSA), slash perishable shrinkage, and automate pod replenishment.",
+    "overview_hero_chain": "Demand & Supply Planni → Vendor & Brand Integra → Dark Store & Fulfillme → Hyperlocal Logistics & → Inventory & Quality As",
+    "overview_hero_badge": "5 Pillars · 48 Tailored Agents",
+    "pillar_prompts": {
+      "demand_supply_planning": "Which Swiggy dark stores face evening On-Shelf Availability (OSA) stockout risk in the next 6 hours, and which mother hubs can rebalance stock before peak?",
+      "vendor_procurement": "Flag Swiggy Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "dark_store_operations": "Which Swiggy dark stores face evening On-Shelf Availability (OSA) stockout risk in the next 6 hours, and which mother hubs can rebalance stock before peak?",
+      "hyperlocal_logistics": "Which Swiggy dark stores face evening On-Shelf Availability (OSA) stockout risk in the next 6 hours, and which mother hubs can rebalance stock before peak?",
+      "inventory_quality_control": "Identify imbalanced or near-expiry inventory across Swiggy's hubs and stage 1-click First-Expired-First-Out (FEFO) stock transfers to high-turn locations."
+    },
+    "capital_kicker": "QUICK COMMERCE & HYPERLOCAL REALITY",
+    "capital_headline_accent": "Quick Commerce networks",
+    "capital_headline_tail": "win or lose on dark-store OSA and fresh shrink.",
+    "capital_subtitle": "Ultra-fast delivery promises leave zero buffer — a single missed replenishment wave or vendor short-fill turns straight into abandoned carts and expired fresh produce.",
+    "capital_chips": [
+      [
+        "8%–12%",
+        "Dark-Store OSA Risk"
+      ],
+      [
+        "6%–12%",
+        "Perishable Shrinkage"
+      ],
+      [
+        "10–15 Min",
+        "Promise SLA Window"
+      ]
+    ],
+    "capital_photo_badge": "QUICK COMMERCE INDUSTRY BENCHMARK",
+    "capital_photo_caption": "Central Warehouses (Hubs) · Cold-Chain Perishables Depots",
+    "capital_photo_pill": "Dark-Store OSA · Shrink · SLA",
+    "capital_cards": [
+      {
+        "num": "8%–12%",
+        "label": "Dark-Store On-Shelf Availability (OSA)",
+        "source": "Q-Comm Benchmark",
+        "title": "Peak-Hour Stockouts on Top-Velocity SKUs",
+        "body": "When evening or rain-surge demand spikes hit micro-fulfillment pods, lagged mother-warehouse replenishment leaves hero SKUs unavailable and drives immediate cart abandonment."
+      },
+      {
+        "num": "6%–12%",
+        "label": "Fresh & Perishable Shrinkage",
+        "source": "Cold-Chain Audit",
+        "title": "Fruits, Vegetables & Dairy Expiry Write-Offs",
+        "body": "Over-ordering short-shelf-life staples and produce into low-turn pods creates 6%–12% spoilage and markdown erosion without hyperlocal First-Expired-First-Out (FEFO) intelligence."
+      },
+      {
+        "num": "25%–35%",
+        "label": "Last-Mile Rider & Batching Drag",
+        "source": "Fleet Efficiency",
+        "title": "Sub-Optimal Dispatch, Idle Wait & SLA Breaches",
+        "body": "Picker-to-rider handoff delays, suboptimal multi-order batching, and unpredicted traffic bottlenecks inflate per-order delivery cost and miss 10-minute promises."
+      },
+      {
+        "num": "40%–60%",
+        "label": "City Planner Time in Spreadsheets",
+        "source": "APQC · Ops Audit",
+        "title": "Manual Pod Allocation & Vendor Chase Toil",
+        "body": "Category and city ops teams spend half their week reconciling mother-warehouse inventory, vendor fill-rate misses, and manual inter-pod stock transfers."
+      }
+    ],
+    "barriers_kicker": "QUICK COMMERCE DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "A dark-store stockout or late order is",
+    "barriers_headline_accent": "never a single miss.",
+    "barriers_subtitle_bad": "Aligned gaps across hyperlocal forecasting, vendor fill-rates, pod slotting & rider dispatch — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents seal every quick-commerce handoff from mother warehouse to doorstep — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · HYPERLOCAL",
+        "layer": "01 · POD DEMAND & ASSORTMENT",
+        "bad_num": "8%–12% OSA",
+        "bad_label": "Evening & Weather Peak Stockouts",
+        "bad_body": "Static daily forecasts miss hyperlocal weather, match-day, and festival surges across hundreds of dark stores, leaving fast-moving items stocked out during peak hours.",
+        "good_num": "98%+ OSA",
+        "good_label": "Live Pod-Level Demand Sensing",
+        "good_body": "Hyperlocal Demand Sensing fuses 15-minute cart velocity, weather radar, and local events to trigger proactive mother-hub replenishment waves."
+      },
+      {
+        "plate_tag": "02 · VENDOR FILL",
+        "layer": "02 · VENDOR & FRESH SOURCING",
+        "bad_num": "15%–25%",
+        "bad_label": "Vendor Fill-Rate & Fresh Shortfalls",
+        "bad_body": "Late FMCG brand deliveries and variable mandi fresh-produce arrivals leave mother hubs short before morning dark-store milk-runs depart.",
+        "good_num": "+12% Fill",
+        "good_label": "Automated Split-PO & Vendor Triage",
+        "good_body": "Vendor Fill-Rate Sentinel predicts short-deliveries early and automatically stages backup distributor Purchase Orders within approved rate cards."
+      },
+      {
+        "plate_tag": "03 · DARK STORE",
+        "layer": "03 · POD SLOTTING & FRESHNESS",
+        "bad_num": "6%–12% Shrink",
+        "bad_label": "Perishable Expiry & Picker Congestion",
+        "bad_body": "Poor bin slotting slows 90-second pick times while unmonitored short-dated lots expire silently inside cramped micro-fulfillment racks.",
+        "good_num": "-30% Shrink",
+        "good_label": "FEFO Slotting & Dynamic Markdowns",
+        "good_body": "Slotting & Dynamic Markdown agents position top-velocity SKUs near packing benches and auto-trigger targeted flash promos before expiry."
+      },
+      {
+        "plate_tag": "04 · 10-MIN FLEET",
+        "layer": "04 · MILK-RUN & LAST-MILE DISPATCH",
+        "bad_num": "25%–35% Drag",
+        "bad_label": "Sub-Optimal Waves & Return-to-Origin (RTO)",
+        "bad_body": "Uncoordinated mother-to-pod van routing, rider idle wait times, and wrong-address cancellations erode unit contribution margin.",
+        "good_num": "-15% Cost",
+        "good_label": "OR-Tools Milk-Run & Live Dispatch",
+        "good_body": "OR-Tools Routing & Address Intelligence agents optimize multi-pod replenishment vans and tighten picker-to-rider handoff precision."
+      }
+    ],
+    "squeeze_kicker": "THE HYPERLOCAL EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Pod & SKU velocity",
+    "squeeze_headline_tail": "compounds faster than ops teams can rebalance.",
+    "squeeze_subtitle": "Expanding dark-store footprints, 10,000+ SKU catalogs, and 10-minute delivery SLAs outpace manual spreadsheets and static reorder points.",
+    "squeeze_chart_label": "Pod / SKU / Weather Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual Pod & Vendor Rebalance Toil",
+        "body": "City ops and inventory teams spend hours every day chasing vendor appointment delays, inter-pod stockouts, and manual expiry audits across hundreds of dark stores."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Stockout & Surge Recovery (WEF)",
+        "body": "Event-driven AI agents detect velocity anomalies and stage mother-warehouse wave transfers in minutes rather than waiting for next-day batch runs."
+      },
+      {
+        "num": "-25% to -35%",
+        "label": "Perishable Shrink & Spill Reduction",
+        "body": "Combining pod-level TimesFM forecasting with automated First-Expired-First-Out (FEFO) transfers and markdowns protects fresh category gross margin."
+      }
+    ],
+    "plug_headline_tail": "seal Swiggy's dark-store & fulfillment gaps — without ripping out Proprietary OMS, WMS & Fretron CommerceOS.",
+    "plug_criteria": [
+      {
+        "short_sub": "Dark-store OSA & shrink seams",
+        "body": "Targets the highest-impact quick-commerce margin levers: peak-hour SKU availability, perishable FEFO rotation, vendor fill-rate recovery, and milk-run van fill."
+      },
+      {
+        "short_sub": "Real-time pod event triggers",
+        "body": "Reacts within minutes to rain surges, sudden SKU stockouts, or vendor dock delays instead of waiting for overnight batch replenishment jobs."
+      },
+      {
+        "short_sub": "Unified OMS + WMS + Maps",
+        "body": "Connects order telemetry, dark-store bin balances, mother-hub stock, and live traffic/weather feeds into one shared operational brain."
+      },
+      {
+        "short_sub": "1-click City Ops Sign-Off",
+        "body": "Stages replenishment waves, dynamic markdowns, and backup vendor Purchase Orders with clear ROI math for instant manager approval."
+      },
+      {
+        "short_sub": "TimesFM & OR-Tools solvers",
+        "body": "Deterministic time-series forecasting and multi-drop vehicle routing compute exact pod allocations and van sequences reliably at scale."
+      }
+    ],
+    "plug_systems_title": "Proprietary OMS, WMS & Fretron CommerceOS",
+    "plug_systems_sub": "Swiggy Ledgers, Orders & Truth",
+    "plug_outcome_headline": "98%+ Dark-Store OSA",
+    "plug_outcome_sub": "-30% Fresh Shrink · Faster 10-Min SLA",
+    "plug_layer3_leads": "Category · Dark-Store · City Dispatch Leads",
+    "plug_layer1_systems": "Proprietary OMS/WMS · Fretron CommerceOS · PointNXT · Apache Kafka"
+  }
 }

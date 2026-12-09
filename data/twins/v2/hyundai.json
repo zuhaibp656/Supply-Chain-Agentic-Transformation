@@ -1955,5 +1955,171 @@
   ],
   "created_at": "2026-11-03T09:41:55.826343+00:00",
   "updated_at": "2026-11-03T09:41:55.826343+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Automotive & Mobility Manufacturing",
+    "overview_kicker": "HYUNDAI MOTOR INDIA LIMITED · AUTOMOTIVE & MOBILITY MANUFACTURING BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Automotive Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & SAP APO as your system of record. Plug in Gemini Agents to prevent Tier-N line stoppages, lift plant Overall Equipment Effectiveness (OEE), and eliminate expedite freight.",
+    "overview_hero_chain": "Vehicle Demand & Portf → Component Sourcing & V → Plant Assembly & Quali → Spare Parts & CKD Ware → Dealership Replenishme",
+    "overview_hero_badge": "7 Pillars · 56 Tailored Agents",
+    "pillar_prompts": {
+      "vehicle_demand_portfolio": "Which Hyundai Motor India Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "component_sourcing_vendor_dev": "Flag Hyundai Motor India Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "plant_assembly_quality": "Re-sequence Hyundai Motor India Limited's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "spare_parts_warehousing": "Identify imbalanced or near-expiry inventory across Hyundai Motor India Limited's hubs and stage 1-click First-Expired-First-Out (FEFO) stock transfers to high-turn locations.",
+      "dealership_replenishment_yard": "Which Hyundai Motor India Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "finished_vehicle_transport_exports": "Optimize today's Hyundai Motor India Limited multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance.",
+      "aftersales_service_circularity": "Audit Hyundai Motor India Limited's pending freight, damage, and return claims to recover billing leakage and accelerate returnable asset turnaround before monthly close."
+    },
+    "capital_kicker": "AUTOMOTIVE & MOBILITY REALITY",
+    "capital_headline_accent": "Automotive Supply Chains",
+    "capital_headline_tail": "cannot afford a single Tier-N part stoppage.",
+    "capital_subtitle": "Just-in-Time (JIT) mixed-model assembly, thousands of Tier-1/2/3 components, and dealer variant shifts leave zero tolerance for supplier or shop-floor blind spots.",
+    "capital_chips": [
+      [
+        "55%–65%",
+        "Avg. Plant OEE Baseline"
+      ],
+      [
+        "Tier-1 Only",
+        "Legacy Supplier Visibility"
+      ],
+      [
+        "15%–25%",
+        "Expedite & VOR Freight Drag"
+      ]
+    ],
+    "capital_photo_badge": "AUTOMOTIVE OEM BENCHMARK",
+    "capital_photo_caption": "Sriperumbudur Manufacturing Plant (Chennai) · Talegaon Plant (Pune)",
+    "capital_photo_pill": "Zero Line-Stop · OEE · JIT",
+    "capital_cards": [
+      {
+        "num": "Zero Stop",
+        "label": "Line-Stoppage Margin Exposure",
+        "source": "Siemens · OEM Audit",
+        "title": "Single Missing Part Halts Mixed-Model Assembly",
+        "body": "A single delayed Tier-2 semiconductor, wiring harness, or casting halts high-speed assembly lines within hours — erasing daily vehicle output and dealer allocation commitments."
+      },
+      {
+        "num": "55%–65%",
+        "label": "Overall Equipment Effectiveness (OEE)",
+        "source": "Manufacturing Audit",
+        "title": "Trapped Press, Weld & Paint-Shop Capacity",
+        "body": "Unplanned robotic maintenance, paint-color changeover losses, and manual takt re-sequencing leave 20+ percentage points of plant capacity unrealized vs. best-in-class."
+      },
+      {
+        "num": "Tier-N Risk",
+        "label": "Sub-Tier Component Blind Spots",
+        "source": "Supply Network Audit",
+        "title": "Hidden Tier-2/3 Forge, Chip & Port Bottlenecks",
+        "body": "Traditional ERP release schedules only see Tier-1 vendor parks — leaving upstream alloy, electronic control unit (ECU), and port disruptions hidden until buffers run dry."
+      },
+      {
+        "num": "15%–25%",
+        "label": "Expedite & Vehicle-Off-Road (VOR) Cost",
+        "source": "Inbound & Spares",
+        "title": "Emergency Air Freight & Imbalanced Spares",
+        "body": "Premium expedite charters for inbound shortages and poorly positioned aftermarket genuine-parts depots inflate logistics cost and slow dealer repair turnaround."
+      }
+    ],
+    "barriers_kicker": "AUTOMOTIVE DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "An assembly line stop or dealer delay is",
+    "barriers_headline_accent": "never a single miss.",
+    "barriers_subtitle_bad": "Aligned gaps across dealer trim mix, Tier-N parts, plant OEE & inbound/spares logistics — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents protect Just-in-Time (JIT) continuity from Tier-N suppliers to dealer showrooms — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · DEALER MIX",
+        "layer": "01 · BOOKING & VARIANT S&OP",
+        "bad_num": "20%–35%",
+        "bad_label": "Trim, Powertrain & Variant Drift",
+        "bad_body": "Slow dealer-booking consolidation creates overproduction of slow trims while high-demand EV/SUV variants face long customer waiting lists.",
+        "good_num": "-30% Drift",
+        "good_label": "Live Booking & Trim-Mix Sensing",
+        "good_body": "Variant Demand & S&OP agents sync live dealership bookings with plant build slots and long-lead powertrain/battery supply."
+      },
+      {
+        "plate_tag": "02 · TIER-N PARTS",
+        "layer": "02 · TIER-N SUPPLIER NETWORK",
+        "bad_num": "Tier-1 Only",
+        "bad_label": "Hidden Chip, Alloy & Tooling Risks",
+        "bad_body": "EDI schedules miss Tier-2/3 capacity constraints, port delays, and engineering change order (ECO) cutover mismatches across vendor parks.",
+        "good_num": "Tier-N Graph",
+        "good_label": "Early Sub-Tier Risk & Dual-Sourcing",
+        "good_body": "Tier-N Risk Sentinel maps sub-tier BOM dependencies early and stages approved alternate vendor allocations before line buffers drop."
+      },
+      {
+        "plate_tag": "03 · PLANT OEE",
+        "layer": "03 · ASSEMBLY, PAINT & QUALITY",
+        "bad_num": "55%–65% OEE",
+        "bad_label": "Downtime & Paint Changeover Loss",
+        "bad_body": "Unplanned weld/press stoppages, sub-optimal paint batching, and late quality defect detection drive costly rework and lost takt throughput.",
+        "good_num": "+10–15% OEE",
+        "good_label": "Mixed-Model Takt & Vision QA",
+        "good_body": "Finite Sequencer & Predictive OEE agents optimize paint/assembly runs mathematically and detect weld/torque anomalies before end-of-line."
+      },
+      {
+        "plate_tag": "04 · MILK-RUN & VOR",
+        "layer": "04 · INBOUND, OUTBOUND & SPARES",
+        "bad_num": "15%–25% Drag",
+        "bad_label": "Expedite Freight & Spares Imbalance",
+        "bad_body": "Under-filled vendor milk-runs, unreturned steel racks/dunnage, and Vehicle-Off-Road (VOR) dealer stockouts erode logistics and aftermarket margins.",
+        "good_num": "-15% Freight",
+        "good_label": "Milk-Run Math & VOR Placement",
+        "good_body": "OR-Tools Milk-Run, Auto-Carrier, and Spares MEIO agents maximize truck cube fill, reconcile returnable racks, and boost dealer parts fill rate."
+      }
+    ],
+    "squeeze_kicker": "THE AUTOMOTIVE EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Variant & Tier-N complexity",
+    "squeeze_headline_tail": "compounds faster than material planners can expedite.",
+    "squeeze_subtitle": "Electrification transitions, software-defined vehicle BOMs, and global Tier-N volatility overwhelm static MRP runs and manual expediting spreadsheets.",
+    "squeeze_chart_label": "Variant / Tier-N / BOM Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Material Control Expediting Toil",
+        "body": "Material planners and vendor schedulers spend half their week chasing ASN discrepancies, tracking emergency shipments, and manually re-sequencing build schedules."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Supplier Shock Recovery (WEF)",
+        "body": "Multi-agent BOM impact analysis and automated alternate-part allocation cut supplier disruption response from multi-day war rooms down to hours."
+      },
+      {
+        "num": "+10–15% OEE",
+        "label": "Shop-Floor & Logistics Efficiency",
+        "body": "Synchronizing mixed-model line scheduling, vendor milk-runs, and returnable dunnage tracking lifts throughput while slashing premium expedite freight."
+      }
+    ],
+    "plug_headline_tail": "protect Hyundai Motor India Limited's assembly & Tier-N flow — without ripping out SAP S, 4HANA & SAP APO.",
+    "plug_criteria": [
+      {
+        "short_sub": "Zero line-stop & OEE seams",
+        "body": "Targets high-value automotive pain points: Tier-N BOM risk, mixed-model paint/assembly sequencing, vendor milk-run fill, and aftermarket VOR spares."
+      },
+      {
+        "short_sub": "24/7 ASN & shop-floor triggers",
+        "body": "Continuously monitors EDI 856/ASN delays, vendor park readiness, and robotic PLC health to intervene hours before assembly starvation."
+      },
+      {
+        "short_sub": "Unified ERP + MES + BOM Graph",
+        "body": "Links SAP/MRP ledgers, Manufacturing Execution Systems (MES), and multi-tier supplier graphs into one governed decision layer."
+      },
+      {
+        "short_sub": "1-click Plant & Material Sign-Off",
+        "body": "Stages schedule revisions, alternate vendor releases, and expedite trade-offs with full impact citations for named plant leaders to approve."
+      },
+      {
+        "short_sub": "OR-Tools & Predictive ML math",
+        "body": "Deterministic mixed-model scheduling, milk-run VRP, and predictive maintenance compute exact plans with full engineering traceability."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & SAP APO",
+    "plug_systems_sub": "Hyundai Motor India Limited Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Zero Unplanned Stops",
+    "plug_outcome_sub": "+10–15% OEE · Lower Expedite Freight",
+    "plug_layer3_leads": "Material Control · Plant Ops · Logistics Leads",
+    "plug_layer1_systems": "SAP S/4HANA · SAP APO · Hyundai AutoEver WMS · JDA TMS"
+  }
 }

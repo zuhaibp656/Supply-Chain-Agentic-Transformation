@@ -1905,5 +1905,170 @@
   ],
   "created_at": "2026-11-03T07:19:55.514145+00:00",
   "updated_at": "2026-11-03T07:19:55.514145+00:00",
-  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)"
+  "generation_model": "Gemini 3.1 Pro / 4 Argon + Gemini 3.8 Flash (Google Search Grounded)",
+  "executive_briefing": {
+    "industry_category": "Enterprise Technology & Operations Supply Chain",
+    "overview_kicker": "WIPRO LIMITED · ENTERPRISE TECHNOLOGY & OPERATIONS SUPPLY CHAIN BRIEFING // GEMINI ENTERPRISE",
+    "overview_headline_accent": "Enterprise Operations Supply Chain",
+    "overview_subtitle": "Keep SAP S, 4HANA & SAP Ariba as your system of record. Plug in Gemini Agents to eliminate indirect spend leakage, cut hardware rollout lead times, and automate vendor governance.",
+    "overview_hero_chain": "IT Demand & Capacity P → OEM Sourcing & Vendor  → Infrastructure Integra → Global Asset & Campus  → Client Deployment & Fr",
+    "overview_hero_badge": "6 Pillars · 59 Tailored Agents",
+    "pillar_prompts": {
+      "it_demand_capacity": "Which Wipro Limited regional hubs and hero SKUs face stockout or On-Time In-Full (OTIF) risk over the next 14 days after accounting for promos, weather, and live order velocity?",
+      "oem_sourcing_vendor": "Flag Wipro Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "infrastructure_integration": "Re-sequence Wipro Limited's next 72-hour production schedule to recover Overall Equipment Effectiveness (OEE) changeover losses while protecting priority customer fill rates.",
+      "global_asset_campus": "Flag Wipro Limited Tier-1 and Tier-2 suppliers with >5-day lead-time or fill-rate exposure and stage alternate Purchase Order splits inside approved contract slabs.",
+      "client_deployment_freight": "Optimize today's Wipro Limited multi-stop dispatch corridors using fewer trucks, enforcing cab-to-door Last-In First-Out (LIFO) loading and full SLA compliance.",
+      "itad_asset_circularity": "Audit Wipro Limited's pending freight, damage, and return claims to recover billing leakage and accelerate returnable asset turnaround before monthly close."
+    },
+    "capital_kicker": "ENTERPRISE TECH & INFRASTRUCTURE OPS REALITY",
+    "capital_headline_accent": "Enterprise Operations teams",
+    "capital_headline_tail": "lose velocity to maverick spend & hardware lag.",
+    "capital_subtitle": "Complex global vendor ecosystems, long server/endpoint lead times, and strict 4-hour SLA field spares turn manual procurement into silent OPEX drain.",
+    "capital_chips": [
+      [
+        "5%–12%",
+        "Indirect Spend Leakage"
+      ],
+      [
+        "8–24 Wks",
+        "Hardware Lead-Time Risk"
+      ],
+      [
+        "20%–30%",
+        "Stranded Spares Inventory"
+      ]
+    ],
+    "capital_photo_badge": "ENTERPRISE OPS BENCHMARK",
+    "capital_photo_caption": "Sarjapur Campus (Bengaluru) · Electronic City GDC · Wipro Pune Hinjewadi",
+    "capital_photo_pill": "Spend Guard · SLA · Asset Loop",
+    "capital_cards": [
+      {
+        "num": "5%–12%",
+        "label": "Indirect & Vendor Spend Leakage",
+        "source": "Procurement Audit",
+        "title": "Off-Contract Buying & Missed Volume Rebates",
+        "body": "Fragmented IT, facility, and infrastructure purchasing across regions causes duplicate contracts, missed rate-card discounts, and unverified vendor invoices."
+      },
+      {
+        "num": "8–24 Wks",
+        "label": "Hardware & Infra Lead-Time Exposure",
+        "source": "Tech Supply Audit",
+        "title": "Server, Network & Branch Hardware Delays",
+        "body": "Unmonitored Original Design Manufacturer (ODM) and semiconductor lead-time shifts delay client deployments, data-center racks, and branch rollouts."
+      },
+      {
+        "num": "20%–30%",
+        "label": "Over-Buffered Field Spares (FSL)",
+        "source": "Field Service Ops",
+        "title": "Capital Trapped in Regional Forward Stocking",
+        "body": "Static buffers across Forward Stocking Locations (FSLs) lock up capital in idle hardware while critical replacements still miss 4-hour service SLAs."
+      },
+      {
+        "num": "40%–60%",
+        "label": "Ops Time in Manual PO & Audit Toil",
+        "source": "APQC Benchmark",
+        "title": "3-Way Match, Renewals & Compliance Chasing",
+        "body": "Procurement and operations specialists spend half their week reconciling Purchase Orders, vendor security reviews, and manual Return Merchandise Authorizations (RMAs)."
+      }
+    ],
+    "barriers_kicker": "ENTERPRISE OPS DEFENSE-IN-DEPTH BARRIER MODEL",
+    "barriers_headline_lead": "A rollout delay or spend overrun is",
+    "barriers_headline_accent": "never a single failure.",
+    "barriers_subtitle_bad": "Aligned gaps across rollout planning, vendor governance, field spares & RMA lifecycle — click any slice to expand.",
+    "barriers_subtitle_good": "Gemini Enterprise agents automate procurement compliance, hardware sensing, and spares placement — click any slice to expand.",
+    "barriers_slices": [
+      {
+        "plate_tag": "01 · ROLLOUT PLAN",
+        "layer": "01 · DEPLOYMENT & CAPACITY PLAN",
+        "bad_num": "8–24 Wk Lag",
+        "bad_label": "Project & Hardware Demand Surprises",
+        "bad_body": "Disconnected project pipelines and branch/client refresh calendars leave procurement scrambling for long-lead hardware at spot prices.",
+        "good_num": "Ahead of Need",
+        "good_label": "Predictive Rollout & Spares Sensing",
+        "good_body": "Demand Sensing agents unify project pipelines and lifecycle refresh schedules to lock in hardware supply early at contracted rates."
+      },
+      {
+        "plate_tag": "02 · VENDOR & S2P",
+        "layer": "02 · SOURCING & CONTRACT GUARDRAILS",
+        "bad_num": "5%–12% Leak",
+        "bad_label": "Maverick Spend & SLA Slippage",
+        "bad_body": "Manual Purchase Order reviews miss rate-card variances, auto-renewing legacy contracts, and Tier-2 hardware component risks.",
+        "good_num": "100% Checked",
+        "good_label": "Autonomous 3-Way Match & Risk Watch",
+        "good_body": "Contract & PO Compliance agents audit invoices against rate cards automatically and surface renewal savings ahead of notice windows."
+      },
+      {
+        "plate_tag": "03 · FSL SPARES",
+        "layer": "03 · FIELD SPARES & ASSET VISIBILITY",
+        "bad_num": "20%–30% Drag",
+        "bad_label": "Idle Hardware & 4-Hr SLA Misses",
+        "bad_body": "Siloed inventory spreadsheets leave duplicate hardware sitting idle in one hub while engineers expedite replacements to another.",
+        "good_num": "99% SLA Fit",
+        "good_label": "Multi-Echelon Spares Placement",
+        "good_body": "MEIO Spares agents optimize Forward Stocking Location (FSL) inventories mathematically to hit 4-hour SLAs with leaner capital."
+      },
+      {
+        "plate_tag": "04 · RMA & ITAD",
+        "layer": "04 · RETURNS, WARRANTY & ITAD LOOP",
+        "bad_num": "Slow Triage",
+        "bad_label": "Lost Warranty Credits & ITAD Lag",
+        "bad_body": "Unclaimed vendor warranty replacements, stalled Return Merchandise Authorizations (RMAs), and uncertified asset disposition leak cash and risk compliance.",
+        "good_num": "Closed Loop",
+        "good_label": "Automated RMA & Asset Recovery",
+        "good_body": "Reverse RMA & Asset Circularity agents automate warranty recovery, refurbishment routing, and audit-ready IT Asset Disposition (ITAD)."
+      }
+    ],
+    "squeeze_kicker": "THE ENTERPRISE OPS EXECUTION SQUEEZE",
+    "squeeze_headline_accent": "Vendor & infrastructure scale",
+    "squeeze_headline_tail": "outpaces manual procurement and ops teams.",
+    "squeeze_subtitle": "Thousands of global suppliers, hybrid cloud/branch footprints, and strict compliance audits overwhelm manual ticketing and spreadsheets.",
+    "squeeze_chart_label": "Vendor / Asset / SLA Velocity",
+    "squeeze_cards": [
+      {
+        "num": "40%–60% / wk",
+        "label": "Manual Procurement & Ops Toil (APQC)",
+        "body": "Buyers and operations leads spend half their week chasing Purchase Order approvals, invoice variances, and vendor compliance status across emails."
+      },
+      {
+        "num": "62% Faster",
+        "label": "Supply & Rollout Exception Recovery",
+        "body": "Autonomous sensing and pre-staged vendor/inventory swaps cut hardware bottleneck resolution from weeks down to hours."
+      },
+      {
+        "num": "5%–10% Savings",
+        "label": "Contract Compliance & Spares Efficiency",
+        "body": "Automated pre-payment contract audits, renewal alerts, and lean Forward Stocking Location (FSL) math recover measurable OPEX immediately."
+      }
+    ],
+    "plug_headline_tail": "automate Wipro Limited's sourcing & infra ops — without ripping out SAP S, 4HANA & SAP Ariba.",
+    "plug_criteria": [
+      {
+        "short_sub": "Spend, SLA & asset seams",
+        "body": "Targets concrete enterprise operations leakage: 3-way PO/invoice compliance, long-lead hardware sensing, 4-hour SLA spares math, and warranty RMA recovery."
+      },
+      {
+        "short_sub": "24/7 contract & SLA triggers",
+        "body": "Monitors renewal windows, vendor SLA breaches, and regional spare balances continuously without waiting for quarterly reviews."
+      },
+      {
+        "short_sub": "Unified ERP + ITSM + Contracts",
+        "body": "Connects ERP/procurement tools, IT Service Management (ITSM) tickets, and vendor contracts into one governed reasoning layer."
+      },
+      {
+        "short_sub": "1-click Finance & Ops Sign-Off",
+        "body": "Stages Purchase Order exceptions, alternate vendor splits, and spares transfers with full audit citations for human approval."
+      },
+      {
+        "short_sub": "Deterministic SLA & Spend Math",
+        "body": "Probabilistic spares optimization and rule-verified contract math ensure zero hallucinated pricing or compliance drift."
+      }
+    ],
+    "plug_systems_title": "SAP S, 4HANA & SAP Ariba",
+    "plug_systems_sub": "Wipro Limited Ledgers, Orders & Truth",
+    "plug_outcome_headline": "Leaner OPEX & 99% SLA",
+    "plug_outcome_sub": "Zero Maverick Leakage · Faster Hardware Rollouts",
+    "plug_layer3_leads": "Procurement · Infra Ops · Field Service Leads",
+    "plug_layer1_systems": "SAP S/4HANA · SAP Ariba · ServiceNow · Oracle HCM"
+  }
 }

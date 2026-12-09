@@ -247,6 +247,75 @@ class ProcessJourneyOverrideSpec(BaseModel):
     custom_subtitle: str = ""
 
 
+class BriefingFlipCardSpec(BaseModel):
+    num: str = Field(description="Concise headline metric e.g. '8%–10%' or '1%–3%'")
+    label: str = Field(description="Short card label e.g. 'On-Shelf Availability (OSA) Loss'")
+    source: str = Field(default="Industry Benchmark", description="Short attribution cue e.g. 'NielsenIQ' or 'Gartner'")
+    title: str = Field(default="", description="Expanded card title shown on flip back")
+    body: str = Field(description="Crisp 2-sentence explanation of this industry/company pain point")
+
+
+class BriefingBarrierSliceSpec(BaseModel):
+    plate_tag: str = Field(description="Short plate badge e.g. '01 · DEMAND & PROMO'")
+    layer: str = Field(description="Slice header e.g. '01 · DEMAND & TRADE PROMO'")
+    bad_num: str = Field(description="Short baseline pain headline e.g. '8%–10% OSA'")
+    bad_label: str = Field(description="Short baseline pain subtitle e.g. 'Stockouts & Promo Blindspots'")
+    bad_body: str = Field(description="Crisp 2-sentence baseline pain point explanation")
+    good_num: str = Field(description="Short agent-sealed outcome e.g. '-20% to -50%'")
+    good_label: str = Field(description="Short agent fix label e.g. 'Forecast Error & OSA Lift'")
+    good_body: str = Field(description="Crisp 2-sentence explanation of how Gemini Enterprise agents seal this gap")
+
+
+class BriefingSqueezeCardSpec(BaseModel):
+    num: str = Field(description="Short big stat e.g. '40%–60% / wk'")
+    label: str = Field(description="Short stat label e.g. 'Planner Time in Spreadsheets (APQC)'")
+    body: str = Field(description="Crisp 2-sentence explanation")
+
+
+class BriefingPlugCriterionSpec(BaseModel):
+    short_sub: str = Field(description="Crisp 3-5 word front subtitle e.g. 'OSA & OTIF value seams'")
+    body: str = Field(description="Crisp 2-sentence flip-back explanation grounded in this company's workflow")
+
+
+class ExecutiveBriefingSpec(BaseModel):
+    industry_category: str = Field(default="Enterprise Supply Chain", description="Industry classification for the executive briefing")
+    overview_kicker: str = ""
+    overview_headline_accent: str = ""
+    overview_subtitle: str = ""
+    overview_hero_chain: str = ""
+    overview_hero_badge: str = ""
+    pillar_prompts: Dict[str, str] = Field(default_factory=dict)
+    capital_kicker: str = ""
+    capital_headline_accent: str = ""
+    capital_headline_tail: str = ""
+    capital_subtitle: str = ""
+    capital_chips: List[List[str]] = Field(default_factory=list)
+    capital_photo_badge: str = ""
+    capital_photo_caption: str = ""
+    capital_photo_pill: str = ""
+    capital_cards: List[BriefingFlipCardSpec] = Field(default_factory=list)
+    barriers_kicker: str = ""
+    barriers_headline_lead: str = ""
+    barriers_headline_accent: str = ""
+    barriers_subtitle_bad: str = ""
+    barriers_subtitle_good: str = ""
+    barriers_slices: List[BriefingBarrierSliceSpec] = Field(default_factory=list)
+    squeeze_kicker: str = ""
+    squeeze_headline_accent: str = ""
+    squeeze_headline_tail: str = ""
+    squeeze_subtitle: str = ""
+    squeeze_chart_label: str = ""
+    squeeze_cards: List[BriefingSqueezeCardSpec] = Field(default_factory=list)
+    plug_headline_tail: str = ""
+    plug_criteria: List[BriefingPlugCriterionSpec] = Field(default_factory=list)
+    plug_systems_title: str = ""
+    plug_systems_sub: str = ""
+    plug_outcome_headline: str = ""
+    plug_outcome_sub: str = ""
+    plug_layer3_leads: str = ""
+    plug_layer1_systems: str = ""
+
+
 class TwinOverlaySpec(BaseModel):
     schema_version: str = "2.0"
     twin_slug: str
@@ -261,6 +330,7 @@ class TwinOverlaySpec(BaseModel):
     persona_overrides: Dict[str, PersonaOverrideSpec] = Field(default_factory=dict)
     agent_relevance: Dict[str, AgentRelevanceSpec] = Field(default_factory=dict)
     process_overrides: Dict[str, ProcessJourneyOverrideSpec] = Field(default_factory=dict)
+    executive_briefing: Optional[ExecutiveBriefingSpec] = Field(default=None, description="Industry- and organization-correlated starting Executive Briefing slides (00–04)")
     hidden_agent_ids: List[str] = Field(default_factory=list)
     hidden_persona_ids: List[str] = Field(default_factory=list)
     omitted_sub_pillar_ids: List[str] = Field(default_factory=list, description="Canonical sub-pillars intentionally removed because this enterprise does not operate those functions")
@@ -762,6 +832,16 @@ def validate_and_normalize_overlay(spec: TwinOverlaySpec) -> TwinOverlaySpec:
         f"job descriptions, verified company websites, and documented supply chain articles — dynamically adding company-specific "
         f"pillars and omitting inapplicable functions ({len(spec.omitted_sub_pillar_ids)} omitted sub-pillars)."
     )
+    # Build / normalize industry- and company-correlated starting Executive Briefing slides (Slides 00–04)
+    from enterprise_twin.tools.briefing_builder import build_industry_executive_briefing
+
+    ai_brief_raw = (
+        spec.executive_briefing.model_dump()
+        if isinstance(spec.executive_briefing, ExecutiveBriefingSpec)
+        else (spec.executive_briefing if isinstance(spec.executive_briefing, dict) else None)
+    )
+    spec.executive_briefing = build_industry_executive_briefing(spec, ai_briefing_raw=ai_brief_raw)
+
     _ = html.escape(spec.display_label)
 
     return spec
