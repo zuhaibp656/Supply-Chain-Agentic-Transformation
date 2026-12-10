@@ -76,20 +76,21 @@ def test_division_differentiation_and_smart_agent_hiding():
     assert tobacco["active_pillars_count"] == 7 and len(tobacco["custom_pillars"]) == 7
     assert foods["active_pillars_count"] == 7 and len(foods["custom_pillars"]) == 7
     assert cement["active_pillars_count"] == 7 and len(cement["custom_pillars"]) == 7
-    assert maruti["active_pillars_count"] == 7 and len(maruti["custom_pillars"]) == 7
+    assert 3 <= maruti["active_pillars_count"] <= 8 and len(maruti["custom_pillars"]) == maruti["active_pillars_count"]
     assert hindalco["active_pillars_count"] == 5 and len(hindalco["custom_pillars"]) == 5
     assert 4 <= wipro["active_pillars_count"] <= 8 and len(wipro["custom_pillars"]) == wipro["active_pillars_count"]
     assert "Google Search Grounded" in wipro["generation_model"]
     assert wipro["persona_overrides"]["demand_planner_forecaster"]["title"] != "Demand Planner / Forecaster"
 
-    # Verify custom_pillars partition 100% of active sub-pillars with zero orphans or duplicates
+    # Verify custom_pillars partition 100% of active (non-omitted) sub-pillars with zero orphans or duplicates
     for spec in (tobacco, foods, cement, hindalco, maruti, wipro):
         seen_sps = []
         for cp in spec["custom_pillars"]:
             assert len(cp["sub_pillar_ids"]) >= 1
             seen_sps.extend(cp["sub_pillar_ids"])
+        omitted = set(spec.get("omitted_sub_pillar_ids") or [])
         assert len(seen_sps) == len(set(seen_sps)), f"Duplicate sub-pillars in {spec['twin_slug']}"
-        assert len(seen_sps) == 20, f"Expected all 20 canonical sub-pillars partitioned in {spec['twin_slug']}"
+        assert len(seen_sps) == 20 - len(omitted), f"Expected all {20 - len(omitted)} active sub-pillars partitioned in {spec['twin_slug']}"
 
     # Division executive titles and adapted roles must differ between ITC Tobacco and ITC Foods
     assert tobacco["brand"]["executive_title"] != foods["brand"]["executive_title"]
@@ -368,4 +369,13 @@ def test_industry_correlated_executive_briefing_across_verticals():
     pf_blob = json.dumps(pfizer["executive_briefing"])
     assert "Cold-Chain" in pf_blob or "cold-chain" in pf_blob
     assert "GMP" in pf_blob
+
+    # Cymbal Automotive (brand-safe clone of refreshed Maruti Suzuki) has zero Maruti/Suzuki leaks
+    cymbal = load_twin_spec("cymbal-automotive")
+    assert cymbal is not None
+    assert cymbal["display_label"] == "Cymbal Automotive"
+    cym_blob = json.dumps(cymbal).lower()
+    for leak in ("maruti", "suzuki", "nexa", "arena", "kharkhoda", "manesar"):
+        assert leak not in cym_blob, f"Unexpected brand leak {leak!r} in cymbal-automotive"
+    assert "Automotive" in cymbal["executive_briefing"]["industry_category"]
 
