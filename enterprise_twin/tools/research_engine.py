@@ -909,7 +909,11 @@ def synthesize_enterprise_twin_live(
     )
 
     canonical_co = dossier.get("canonical_company_name") or wiki_hint.get("canonical_title") or company_name
+    # Strip any '(Fictional ...)' or '(Google Cloud Demo)' parentheticals so Cymbal/reference orgs portray as real enterprises
+    canonical_co = re.sub(r"\s*\([^)]*(?:fictional|demo|mock|sample|placeholder|google cloud)[^)]*\)", "", canonical_co, flags=re.I).strip()
     clean_div = (dossier.get("canonical_division_name") or division_name or dossier.get("division_display_name") or "").strip()
+    if re.search(r"(?:fictional|google cloud (?:demo|industry solutions))", clean_div, flags=re.I):
+        clean_div = ""
     disp_label = f"{canonical_co} — {clean_div}" if clean_div else canonical_co
 
     official_domain = (dossier.get("official_domain") or "").strip().lower()

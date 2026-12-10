@@ -452,6 +452,40 @@ def _search_wikimedia_logo(company_name: str) -> Optional[Tuple[bytes, str, str,
     return None
 
 
+def _build_cymbal_brand_svg(company_name: str, accent_hex: str = "#0B57D0") -> str:
+    """Build crisp official Cymbal Group geometric mark + wordmark SVG for any Cymbal brand."""
+    cleaned = re.sub(r"\([^)]*\)", "", company_name or "").strip()
+    # Extract sub-brand suffix after 'Cymbal' (e.g. 'Automotive', 'Retail', 'Organization Retail')
+    m = re.match(r"(?i)^cymbal\s+(.+)$", cleaned)
+    sub = m.group(1).strip().upper() if m else ""
+    if len(sub) > 22:
+        sub = sub[:22].strip()
+    sub_el = (
+        f'  <text x="87" y="38.5" font-family="Inter, \'Google Sans\', Arial, sans-serif" '
+        f'font-size="10.2" font-weight="800" letter-spacing="2.1" fill="{accent_hex}">{sub}</text>\n'
+        if sub
+        else ""
+    )
+    width = max(196, 87 + int(len(sub) * 8.4) + 12) if sub else 188
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="44" viewBox="0 0 {width} 44" fill="none">\n'
+        f'  <g transform="translate(2, 4)">\n'
+        f'    <path d="M18 0A18 18 0 0 0 18 36Z" fill="{accent_hex}"/>\n'
+        f'    <path d="M35 0A18 18 0 0 0 35 36Z" fill="#1E3A8A"/>\n'
+        f'    <path fill-rule="evenodd" clip-rule="evenodd" d="M53 0C43.059 0 35 8.059 35 18C35 27.941 43.059 36 53 36C60.7 36 67.27 31.16 69.84 24.36H59.42C57.85 26.28 55.56 27.5 53 27.5C47.753 27.5 43.5 23.247 43.5 18C43.5 12.753 47.753 8.5 53 8.5C55.56 8.5 57.85 9.72 59.42 11.64H69.84C67.27 4.84 60.7 0 53 0Z" fill="#0F172A"/>\n'
+        f'  </g>\n'
+        f'  <g transform="translate(36, 4.5) scale(1.12)">\n'
+        f'    <path d="M53.8504 17.8855C49.1614 17.8855 45.353 14.2227 45.353 9.47857C45.353 4.73447 49.1174 1.11572 53.8064 1.11572C56.7122 1.11572 59.2879 2.46172 60.8949 4.911C61.4232 5.70536 61.8415 6.61004 61.9736 7.55886H57.6588C57.0204 5.90395 55.5675 4.73447 53.7624 4.73447C51.1427 4.73447 49.4476 6.96309 49.4476 9.4565C49.4476 11.9499 51.1427 14.2668 53.7844 14.2668C55.5895 14.2668 56.9324 13.1414 57.6588 11.5307H61.9736C61.049 15.348 57.7469 17.8855 53.8504 17.8855Z" fill="#0F172A"/>\n'
+        f'    <path d="M91.3181 10.957V17.5767H87.7078V11.1336C87.7078 9.80962 87.5317 8.44155 85.8587 8.44155C84.2516 8.44155 83.8554 9.5669 83.8554 10.957V17.5767H80.2451V10.9791C80.2451 9.74342 79.9589 8.44155 78.44 8.44155C76.7669 8.44155 76.3927 9.69929 76.3927 11.1336V17.5767H72.7824V9.89788L64.7253 21.6147H60.4766L62.8761 18.1504V5.4627H66.4864V12.8105H66.5964L71.5716 5.4627H76.1505V6.7425H76.1945C76.899 5.50683 78.1538 5.04346 79.5186 5.04346C81.0816 5.04346 82.2704 5.83782 82.9969 7.20588C83.8774 5.83782 85.1982 5.04346 86.8273 5.04346C88.016 5.04346 89.1608 5.39651 89.9973 6.25706C91.3842 7.66926 91.3181 9.10352 91.3181 10.957Z" fill="#0F172A"/>\n'
+        f'    <path d="M99.8597 17.9955C98.6269 17.9955 97.0199 17.466 96.4035 16.2965H96.3595V17.5763H92.9033V1.42432H96.4916V6.41113C97.4382 5.41818 98.649 5.04307 99.9918 5.04307C100.872 5.04307 101.731 5.26372 102.545 5.63884C104.879 6.72005 105.936 8.9266 105.936 11.4421C105.936 15.0829 103.624 17.9955 99.8597 17.9955ZM99.3754 8.44116C97.6583 8.44116 96.3815 9.78716 96.3815 11.4862C96.3815 13.2073 97.5483 14.5974 99.3094 14.5974C101.048 14.5974 102.325 13.2294 102.325 11.5083C102.325 9.85336 101.07 8.44116 99.3754 8.44116Z" fill="#0F172A"/>\n'
+        f'    <path d="M116.084 17.5767V16.2748H116.04C115.38 17.5105 113.817 17.9959 112.518 17.9959C108.797 17.9959 106.442 15.1053 106.442 11.5087C106.442 7.97818 108.885 5.04346 112.518 5.04346C113.839 5.04346 115.336 5.55096 116.04 6.7425H116.084V5.4627H119.694V17.5767H116.084ZM113.046 8.44155C111.285 8.44155 110.074 9.83168 110.074 11.5528C110.074 13.2298 111.373 14.5978 113.068 14.5978C114.829 14.5978 116.084 13.2518 116.084 11.5087C116.084 9.74342 114.807 8.44155 113.046 8.44155Z" fill="#0F172A"/>\n'
+        f'    <path d="M121.39 17.5763V1.42432H125V17.5763H121.39Z" fill="#0F172A"/>\n'
+        f'  </g>\n'
+        f'{sub_el}'
+        f'</svg>'
+    )
+
+
 def resolve_company_logo(
     company_name: str,
     official_domain: str = "",
@@ -460,8 +494,21 @@ def resolve_company_logo(
     brand_secondary: str = "#1e3a8a",
 ) -> LogoAssetSpec:
     """Downloads, trims, caches, and frames the authentic brand logo for `company_name`."""
-    monogram = compute_monogram(company_name)
+    monogram = re.sub(r"[^A-Z0-9]", "", compute_monogram(company_name).upper())[:2] or "SC"
     slug = re.sub(r"[^a-z0-9]+", "_", company_name.lower()).strip("_") or "enterprise"
+
+    # 0a. Built-in crisp official Cymbal Group brand SVG (for Cymbal Automotive, Cymbal Retail, etc.)
+    if not custom_logo_input and "cymbal" in (company_name or "").lower():
+        svg_text = _build_cymbal_brand_svg(company_name, accent_hex=brand_accent or "#0B57D0")
+        b64_c = base64.b64encode(svg_text.encode("utf-8")).decode("ascii")
+        return LogoAssetSpec(
+            data_uri=f"data:image/svg+xml;base64,{b64_c}",
+            source_url="assets/cpg_media/brand/cymbal_automotive_logo.svg",
+            source_type="custom",
+            plate_style="light_plate",
+            aspect_ratio=4.45,
+            monogram=monogram,
+        )
 
     # 0. Check custom user-supplied logo URL or data URI first
     if custom_logo_input and custom_logo_input.strip():
