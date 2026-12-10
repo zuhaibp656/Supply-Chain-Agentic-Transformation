@@ -18,6 +18,7 @@ import os
 from pathlib import Path
 import re
 import threading
+import time
 from typing import Any, Dict, List, Optional
 
 from enterprise_twin.schema import TwinOverlaySpec, make_twin_slug, validate_and_normalize_overlay
@@ -37,6 +38,11 @@ TWINS_V2_DIR.mkdir(parents=True, exist_ok=True)
 BIGQUERY_STAGING_FILE = TWINS_ROOT / "bigquery_staging.jsonl"
 
 _MEMORY_CACHE: Dict[str, Dict[str, Any]] = {}
+_SUMMARY_CACHE: Dict[str, Dict[str, Any]] = {}
+_SUMMARY_MTIME: Dict[str, float] = {}
+_GCS_LIST_SYNCED_AT: float = 0.0
+_GCS_LIST_SYNC_RUNNING: bool = False
+_GCS_LIST_TTL_SECONDS: float = 60.0
 _BQ_TABLE_READY = False
 _LOCK = threading.Lock()
 
@@ -157,6 +163,8 @@ def save_twin_spec(spec: TwinOverlaySpec, sync_cloud: bool = True) -> Dict[str, 
         out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         try:
             _MEMORY_MTIME[slug] = out_path.stat().st_mtime
+            _SUMMARY_CACHE[slug] = _summarize_twin_payload(payload)
+            _SUMMARY_MTIME[slug] = _MEMORY_MTIME[slug]
         except Exception:
             pass
 
@@ -229,70 +237,110 @@ def load_twin_spec(slug_or_company: str, division_name: Optional[str] = None) ->
     return None
 
 
+def _summarize_twin_payload(data: Dict[str, Any]) -> Dict[str, Any]:
+    brand = data.get("brand") or {}
+    logo = brand.get("logo") or {}
+    slug = data.get("twin_slug", "")
+    return {
+        "twin_slug": slug,
+        "company_name": data.get("canonical_name") or data.get("company_name", slug),
+        "division_name": data.get("division_name", ""),
+        "display_label": data.get("display_label") or data.get("canonical_name", slug),
+        "industry_sector": brand.get("industry_sector", "Supply Chain"),
+        "geography": brand.get("geography", "Global"),
+        "executive_title": brand.get("executive_title", ""),
+        "executive_thesis": brand.get("executive_thesis", ""),
+        "brand_accent": brand.get("brand_accent", "#38bdf8"),
+        "logo_data_uri": logo.get("data_uri", ""),
+        "logo_plate_style": logo.get("plate_style", "light_plate"),
+        "logo_monogram": logo.get("monogram", "SC"),
+        "active_pillars_count": data.get("active_pillars_count") or len(data.get("custom_pillars") or []) or 6,
+        "active_agents_count": data.get("active_agents_count", 60),
+        "active_personas_count": data.get("active_personas_count", 60),
+        "hidden_agents_count": len(data.get("hidden_agent_ids") or []),
+        "omitted_sub_pillars_count": len(data.get("omitted_sub_pillar_ids") or []),
+        "active_sub_pillars_count": data.get("active_sub_pillars_count", 20),
+        "terminology_highlights": (data.get("terminology_highlights") or [])[:4],
+        "career_title_examples": (data.get("career_title_examples") or [])[:4],
+        "research_window_label": data.get("research_window_label", ""),
+        "research_refreshed_at": data.get("research_refreshed_at") or data.get("updated_at", ""),
+        "generation_model": data.get("generation_model", ""),
+        "updated_at": data.get("updated_at", ""),
+    }
+
+
+def _sync_missing_twins_from_gcs_async() -> None:
+    """Hydrates any GCS-only twins into local disk & summary cache without blocking HTTP requests."""
+    global _GCS_LIST_SYNCED_AT, _GCS_LIST_SYNC_RUNNING
+    with _LOCK:
+        if _GCS_LIST_SYNC_RUNNING:
+            return
+        _GCS_LIST_SYNC_RUNNING = True
+
+    def _worker() -> None:
+        global _GCS_LIST_SYNCED_AT, _GCS_LIST_SYNC_RUNNING
+        try:
+            bucket = _get_gcs_bucket()
+            if bucket is None:
+                return
+            for blob in bucket.list_blobs(prefix="enterprise-twins/"):
+                if not blob.name.endswith(".json"):
+                    continue
+                slug = Path(blob.name).stem
+                local_file = TWINS_V2_DIR / f"{slug}.json"
+                if local_file.exists() and slug in _SUMMARY_CACHE:
+                    continue
+                try:
+                    raw = blob.download_as_text(encoding="utf-8")
+                    d = ensure_executive_briefing_dict(json.loads(raw))
+                    if d.get("schema_version") == "2.0" and d.get("twin_slug"):
+                        local_file.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+                        mtime = local_file.stat().st_mtime
+                        with _LOCK:
+                            _MEMORY_CACHE[slug] = d
+                            _MEMORY_MTIME[slug] = mtime
+                            _SUMMARY_CACHE[slug] = _summarize_twin_payload(d)
+                            _SUMMARY_MTIME[slug] = mtime
+                except Exception:
+                    continue
+        except Exception:
+            pass
+        finally:
+            with _LOCK:
+                _GCS_LIST_SYNCED_AT = time.monotonic()
+                _GCS_LIST_SYNC_RUNNING = False
+
+    threading.Thread(target=_worker, daemon=True).start()
+
+
+def warm_twin_caches() -> None:
+    """Pre-loads local twin summaries into RAM and kicks off non-blocking GCS sync on startup."""
+    list_saved_twins(include_cloud=True)
+
+
 def list_saved_twins(include_cloud: bool = True) -> List[Dict[str, Any]]:
-    """Returns summary cards for all saved v2 Enterprise Portals (local + GCS)."""
+    """Returns summary cards for all saved v2 Enterprise Portals from mtime-checked RAM cache (<5ms)."""
     seen: Dict[str, Dict[str, Any]] = {}
 
-    def _summarize(data: Dict[str, Any]) -> Dict[str, Any]:
-        brand = data.get("brand") or {}
-        logo = brand.get("logo") or {}
-        slug = data.get("twin_slug", "")
-        return {
-            "twin_slug": slug,
-            "company_name": data.get("canonical_name") or data.get("company_name", slug),
-            "division_name": data.get("division_name", ""),
-            "display_label": data.get("display_label") or data.get("canonical_name", slug),
-            "industry_sector": brand.get("industry_sector", "Supply Chain"),
-            "geography": brand.get("geography", "Global"),
-            "executive_title": brand.get("executive_title", ""),
-            "executive_thesis": brand.get("executive_thesis", ""),
-            "brand_accent": brand.get("brand_accent", "#38bdf8"),
-            "logo_data_uri": logo.get("data_uri", ""),
-            "logo_plate_style": logo.get("plate_style", "light_plate"),
-            "logo_monogram": logo.get("monogram", "SC"),
-            "active_pillars_count": data.get("active_pillars_count") or len(data.get("custom_pillars") or []) or 6,
-            "active_agents_count": data.get("active_agents_count", 60),
-            "active_personas_count": data.get("active_personas_count", 60),
-            "hidden_agents_count": len(data.get("hidden_agent_ids") or []),
-            "omitted_sub_pillars_count": len(data.get("omitted_sub_pillar_ids") or []),
-            "active_sub_pillars_count": data.get("active_sub_pillars_count", 20),
-            "terminology_highlights": (data.get("terminology_highlights") or [])[:4],
-            "career_title_examples": (data.get("career_title_examples") or [])[:4],
-            "research_window_label": data.get("research_window_label", ""),
-            "research_refreshed_at": data.get("research_refreshed_at") or data.get("updated_at", ""),
-            "generation_model": data.get("generation_model", ""),
-            "updated_at": data.get("updated_at", ""),
-        }
-
     for p in sorted(TWINS_V2_DIR.glob("*.json")):
+        slug_stem = p.stem
         try:
+            mtime = p.stat().st_mtime
+            cached_sum = _SUMMARY_CACHE.get(slug_stem)
+            if cached_sum is not None and _SUMMARY_MTIME.get(slug_stem) == mtime:
+                seen[cached_sum["twin_slug"]] = cached_sum
+                continue
             d = json.loads(p.read_text(encoding="utf-8"))
             if d.get("schema_version") == "2.0" and d.get("twin_slug"):
-                seen[d["twin_slug"]] = _summarize(d)
+                summary = _summarize_twin_payload(d)
+                _SUMMARY_CACHE[slug_stem] = summary
+                _SUMMARY_MTIME[slug_stem] = mtime
+                seen[summary["twin_slug"]] = summary
         except Exception:
             continue
 
-    if include_cloud:
-        bucket = _get_gcs_bucket()
-        if bucket is not None:
-            try:
-                for blob in bucket.list_blobs(prefix="enterprise-twins/"):
-                    if not blob.name.endswith(".json"):
-                        continue
-                    slug = Path(blob.name).stem
-                    if slug in seen:
-                        continue
-                    raw = blob.download_as_text(encoding="utf-8")
-                    d = json.loads(raw)
-                    if d.get("schema_version") == "2.0" and d.get("twin_slug"):
-                        seen[d["twin_slug"]] = _summarize(d)
-                        # Hydrate local disk cache
-                        try:
-                            (TWINS_V2_DIR / f"{slug}.json").write_text(raw, encoding="utf-8")
-                        except Exception:
-                            pass
-            except Exception:
-                pass
+    if include_cloud and (time.monotonic() - _GCS_LIST_SYNCED_AT) > _GCS_LIST_TTL_SECONDS:
+        _sync_missing_twins_from_gcs_async()
 
     items = list(seen.values())
     items.sort(key=lambda x: x.get("updated_at", ""), reverse=True)

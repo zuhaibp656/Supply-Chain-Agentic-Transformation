@@ -20,4 +20,4 @@ COPY enterprise_twin/ /app/enterprise_twin/
 
 EXPOSE 8080
 
-CMD ["sh", "-c", "uvicorn enterprise_twin.server:app --host 0.0.0.0 --port ${PORT:-8080} --workers 1"]
+CMD ["sh", "-c", "uvicorn enterprise_twin.server:app --host 0.0.0.0 --port ${PORT:-8080} --workers 1 --timeout-keep-alive 75"]

@@ -162,57 +162,79 @@ def list_generated_company_portals() -> Dict[str, Any]:
     return {"count": len(items), "portals": items}
 
 
-# Instantiate Google ADK `root_agent` + `EnterpriseTwinStudioAdkApp` for Vertex AI Agent Engine
-try:
-    from google import genai
-    from google.adk.agents.llm_agent import Agent
-    from google.adk.models.google_llm import Gemini
-    from google.genai import types
-    from vertexai.preview.reasoning_engines import AdkApp
+# Lazy-load Google ADK `root_agent` + `EnterpriseTwinStudioAdkApp` for Vertex AI Agent Engine
+# so FastAPI/Cloud Run web startup avoids 8+ seconds of unused `vertexai` / `google.adk` import latency.
+_ADK_EXPORTS_INITIALIZED = False
+_LAZY_ROOT_AGENT: Any = None
+_LAZY_ADK_APP_CLS: Any = None
 
-    class GlobalGemini(Gemini):
-        @cached_property
-        def api_client(self) -> genai.Client:
-            from enterprise_twin.tools.gcp_auth import get_genai_client, is_cloud_runtime
 
-            if not is_cloud_runtime():
-                return get_genai_client(location="global")
-            return genai.Client(
-                vertexai=True,
-                project=os.environ.get("GOOGLE_CLOUD_PROJECT", "zuhaibp-ai"),
-                location="global",
-                http_options=types.HttpOptions(
-                    headers=self._tracking_headers(),
-                    retry_options=self.retry_options,
-                ),
-            )
+def _ensure_adk_exports() -> None:
+    global _ADK_EXPORTS_INITIALIZED, _LAZY_ROOT_AGENT, _LAZY_ADK_APP_CLS
+    if _ADK_EXPORTS_INITIALIZED:
+        return
+    _ADK_EXPORTS_INITIALIZED = True
+    try:
+        from google import genai
+        from google.adk.agents.llm_agent import Agent
+        from google.adk.models.google_llm import Gemini
+        from google.genai import types
+        from vertexai.preview.reasoning_engines import AdkApp
 
-    root_agent = Agent(
-        name="enterprise_twin_studio_orchestrator",
-        model=GlobalGemini(model="gemini-3.1-pro-preview"),
-        description="Autonomous Google ADK Agent that researches enterprise companies & divisions, grounds real career job titles and process terminology, filters relevant supply chain agents, and persists bespoke portals.",
-        instruction=(
-            "You are the Enterprise Twin Studio Orchestrator.\n"
-            "When given any company name and business division (e.g., ITC Limited — Tobacco & TM&D Division, "
-            "Aditya Birla Group — UltraTech Cement, Unilever — Home & Personal Care), call "
-            "`generate_company_supply_chain_portal` to research their supply chain terminology, career job titles, "
-            "brand identity, and relevant AI agents, persist the twin to BigQuery/GCS, and return a clear plain-English "
-            "executive summary with the tailored portal path (`/t/<twin_slug>`)."
-        ),
-        generate_content_config=types.GenerateContentConfig(
-            max_output_tokens=16384,
-            thinking_config=types.ThinkingConfig(thinking_level="LOW"),
-        ),
-        tools=[generate_company_supply_chain_portal, list_generated_company_portals],
-    )
+        class GlobalGemini(Gemini):
+            @cached_property
+            def api_client(self) -> genai.Client:
+                from enterprise_twin.tools.gcp_auth import get_genai_client, is_cloud_runtime
 
-    class EnterpriseTwinStudioAdkApp(AdkApp):
-        def __init__(self, agent: Agent = root_agent, **kwargs: Any) -> None:
-            super().__init__(agent=agent, **kwargs)
+                if not is_cloud_runtime():
+                    return get_genai_client(location="global")
+                return genai.Client(
+                    vertexai=True,
+                    project=os.environ.get("GOOGLE_CLOUD_PROJECT", "zuhaibp-ai"),
+                    location="global",
+                    http_options=types.HttpOptions(
+                        headers=self._tracking_headers(),
+                        retry_options=self.retry_options,
+                    ),
+                )
 
-except Exception:
-    root_agent = None
-    EnterpriseTwinStudioAdkApp = None
+        _LAZY_ROOT_AGENT = Agent(
+            name="enterprise_twin_studio_orchestrator",
+            model=GlobalGemini(model="gemini-3.1-pro-preview"),
+            description="Autonomous Google ADK Agent that researches enterprise companies & divisions, grounds real career job titles and process terminology, filters relevant supply chain agents, and persists bespoke portals.",
+            instruction=(
+                "You are the Enterprise Twin Studio Orchestrator.\n"
+                "When given any company name and business division (e.g., ITC Limited — Tobacco & TM&D Division, "
+                "Aditya Birla Group — UltraTech Cement, Unilever — Home & Personal Care), call "
+                "`generate_company_supply_chain_portal` to research their supply chain terminology, career job titles, "
+                "brand identity, and relevant AI agents, persist the twin to BigQuery/GCS, and return a clear plain-English "
+                "executive summary with the tailored portal path (`/t/<twin_slug>`)."
+            ),
+            generate_content_config=types.GenerateContentConfig(
+                max_output_tokens=16384,
+                thinking_config=types.ThinkingConfig(thinking_level="LOW"),
+            ),
+            tools=[generate_company_supply_chain_portal, list_generated_company_portals],
+        )
+
+        class EnterpriseTwinStudioAdkApp(AdkApp):
+            def __init__(self, agent: Agent = _LAZY_ROOT_AGENT, **kwargs: Any) -> None:
+                super().__init__(agent=agent, **kwargs)
+
+        _LAZY_ADK_APP_CLS = EnterpriseTwinStudioAdkApp
+    except Exception:
+        _LAZY_ROOT_AGENT = None
+        _LAZY_ADK_APP_CLS = None
+
+
+def __getattr__(name: str) -> Any:
+    if name == "root_agent":
+        _ensure_adk_exports()
+        return _LAZY_ROOT_AGENT
+    if name == "EnterpriseTwinStudioAdkApp":
+        _ensure_adk_exports()
+        return _LAZY_ADK_APP_CLS
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 
 if __name__ == "__main__":

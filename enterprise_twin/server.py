@@ -17,17 +17,23 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+from collections import OrderedDict
+from contextlib import asynccontextmanager
+import gzip
+import hashlib
 import html
 import json
 import os
 from pathlib import Path
+import re
 import sys
 import threading
 from typing import Any, AsyncGenerator, Dict, Optional, Tuple
 
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
+from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -36,10 +42,21 @@ PROJECT_ROOT = CURRENT_DIR.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from enterprise_twin.agent import run_enterprise_twin_agent
 from enterprise_twin.schema import TwinOverlaySpec, validate_and_normalize_overlay
 from enterprise_twin.tools.logo_resolver import resolve_company_logo
-from enterprise_twin.tools.persistence import list_saved_twins, load_twin_spec, save_twin_spec
+from enterprise_twin.tools.persistence import (
+    list_saved_twins,
+    load_twin_spec,
+    save_twin_spec,
+    warm_twin_caches,
+)
+
+
+def _get_run_enterprise_twin_agent():
+    """Lazy import keeps Cloud Run web startup under 1 second."""
+    from enterprise_twin.agent import run_enterprise_twin_agent
+
+    return run_enterprise_twin_agent
 
 WELCOME_HTML_PATH = CURRENT_DIR / "web" / "welcome.html"
 PORTAL_HTML_FILES = {
@@ -51,26 +68,36 @@ PORTAL_HTML_FILES = {
     "supply_chain_101_interactive_academy.html": PROJECT_ROOT / "supply_chain_101_interactive_academy.html",
 }
 
-# Cache canonical HTML strings in memory for sub-millisecond hydration
+# Cache canonical HTML strings & pre-compressed hydrated responses in memory for <5ms serving
 _HTML_TEMPLATE_CACHE: Dict[str, Tuple[float, str]] = {}
+_PRECOMPRESSED_HTML_CACHE: "OrderedDict[Tuple[str, str, bool, float, str], Tuple[str, bytes, bytes]]" = OrderedDict()
+_PRECOMPRESSED_CACHE_MAX = 40
+_PRECOMPRESSED_LOCK = threading.Lock()
+_EMBEDDED_TWINS_RE = re.compile(r"const EMBEDDED_TWINS_V2 = \{[^\n]*\};")
+_STATIC_CACHE_HEADER = "public, max-age=86400, stale-while-revalidate=604800"
+_HTML_CACHE_HEADER = "public, max-age=30, stale-while-revalidate=300"
 
 
-def _read_cached_html(path: Path) -> str:
+def _read_cached_html(path: Path, strip_offline_twins: bool = False) -> Tuple[float, str]:
     if not path.exists():
         raise HTTPException(status_code=404, detail=f"Portal file not found: {path.name}")
     mtime = path.stat().st_mtime
-    key = str(path)
+    key = f"{path}::strip={strip_offline_twins}"
     cached = _HTML_TEMPLATE_CACHE.get(key)
     if cached and cached[0] == mtime:
-        return cached[1]
+        return cached
     text = path.read_text(encoding="utf-8")
+    if strip_offline_twins and path.name == "index.html":
+        # Server hydrates live twins via `window.__INITIAL_TWIN__` and `/api/v1/twins`;
+        # dropping the 2.23 MB offline GitHub Pages fallback blob cuts wire size by ~35% & speeds JS parse!
+        text = _EMBEDDED_TWINS_RE.sub("const EMBEDDED_TWINS_V2 = {};", text, count=1)
     _HTML_TEMPLATE_CACHE[key] = (mtime, text)
-    return text
+    return mtime, text
 
 
 def _safe_json_for_script(obj: Any) -> str:
     """Serializes JSON safely for embedding inside an HTML `<script>` block."""
-    raw = json.dumps(obj, ensure_ascii=False)
+    raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     return raw.replace("</", "<\\/")
 
 
@@ -80,7 +107,7 @@ def _hydrate_portal_html(
     inject_base_href: bool = False,
 ) -> str:
     path = PORTAL_HTML_FILES[html_filename]
-    doc = _read_cached_html(path)
+    _, doc = _read_cached_html(path, strip_offline_twins=(html_filename == "index.html"))
 
     scripts = ["window.__ENTERPRISE_STUDIO_SERVER__ = true;"]
     if twin_spec:
@@ -105,6 +132,72 @@ def _hydrate_portal_html(
     return head_injection + doc
 
 
+def _build_cached_html_response(
+    request: Optional[Request],
+    html_filename: str,
+    twin_spec: Optional[Dict[str, Any]] = None,
+    inject_base_href: bool = False,
+    custom_path: Optional[Path] = None,
+) -> Response:
+    """Serves pre-gzipped hydrated HTML directly from RAM with ETag / 304 support (0ms repeat compression)."""
+    target_path = custom_path or PORTAL_HTML_FILES[html_filename]
+    mtime, _ = _read_cached_html(target_path, strip_offline_twins=(custom_path is None and html_filename == "index.html"))
+    slug_key = (twin_spec or {}).get("twin_slug", "__base__") if custom_path is None else "__welcome__"
+    updated_key = str((twin_spec or {}).get("updated_at", "")) if twin_spec else ""
+    cache_key = (html_filename, slug_key, bool(inject_base_href), mtime, updated_key)
+
+    with _PRECOMPRESSED_LOCK:
+        hit = _PRECOMPRESSED_HTML_CACHE.get(cache_key)
+        if hit is not None:
+            _PRECOMPRESSED_HTML_CACHE.move_to_end(cache_key)
+
+    if hit is None:
+        if custom_path is not None:
+            _, html_str = _read_cached_html(custom_path, strip_offline_twins=False)
+        else:
+            html_str = _hydrate_portal_html(html_filename, twin_spec=twin_spec, inject_base_href=inject_base_href)
+        raw_bytes = html_str.encode("utf-8")
+        gz_bytes = gzip.compress(raw_bytes, compresslevel=5)
+        etag = f'W/"{hashlib.sha1(raw_bytes[:4096] + raw_bytes[-4096:] + str(len(raw_bytes)).encode()).hexdigest()[:16]}"'
+        hit = (etag, raw_bytes, gz_bytes)
+        with _PRECOMPRESSED_LOCK:
+            _PRECOMPRESSED_HTML_CACHE[cache_key] = hit
+            _PRECOMPRESSED_HTML_CACHE.move_to_end(cache_key)
+            while len(_PRECOMPRESSED_HTML_CACHE) > _PRECOMPRESSED_CACHE_MAX:
+                _PRECOMPRESSED_HTML_CACHE.popitem(last=False)
+
+    etag, raw_bytes, gz_bytes = hit
+    if request is not None:
+        inm = request.headers.get("if-none-match", "")
+        if inm and etag in inm:
+            return Response(
+                status_code=304,
+                headers={"ETag": etag, "Cache-Control": _HTML_CACHE_HEADER, "Vary": "Accept-Encoding"},
+            )
+        accept_enc = request.headers.get("accept-encoding", "")
+        if "gzip" in accept_enc.lower():
+            return Response(
+                content=gz_bytes,
+                media_type="text/html; charset=utf-8",
+                headers={
+                    "Content-Encoding": "gzip",
+                    "Vary": "Accept-Encoding",
+                    "ETag": etag,
+                    "Cache-Control": _HTML_CACHE_HEADER,
+                },
+            )
+
+    return Response(
+        content=raw_bytes,
+        media_type="text/html; charset=utf-8",
+        headers={
+            "Vary": "Accept-Encoding",
+            "ETag": etag,
+            "Cache-Control": _HTML_CACHE_HEADER,
+        },
+    )
+
+
 class GenerateTwinRequest(BaseModel):
     company_name: str = Field(..., min_length=1, max_length=140)
     division_name: str = Field(default="", max_length=160)
@@ -125,10 +218,74 @@ class PatchTwinRequest(BaseModel):
     agent_relevance: Optional[Dict[str, Dict[str, Any]]] = None
 
 
+class _SseSafeGZipMiddleware:
+    """Applies GZip compression to JSON/SVG/HTML/JS/CSS while leaving SSE streams unbuffered."""
+
+    def __init__(self, app: Any, minimum_size: int = 1024, compresslevel: int = 5) -> None:
+        self.app = app
+        self.gzip_app = GZipMiddleware(app, minimum_size=minimum_size, compresslevel=compresslevel)
+
+    async def __call__(self, scope: Dict[str, Any], receive: Any, send: Any) -> None:
+        if scope.get("type") == "http":
+            path = scope.get("path", "")
+            if path.endswith("-stream"):
+                await self.app(scope, receive, send)
+                return
+        await self.gzip_app(scope, receive, send)
+
+
+class _StaticCacheHeadersMiddleware:
+    """Injects long-lived Cache-Control headers on static media/assets so browsers never re-download images."""
+
+    def __init__(self, app: Any) -> None:
+        self.app = app
+
+    async def __call__(self, scope: Dict[str, Any], receive: Any, send: Any) -> None:
+        if scope.get("type") != "http":
+            await self.app(scope, receive, send)
+            return
+        path = scope.get("path", "")
+        is_static = path.startswith(("/assets/", "/videos/")) or path.endswith(
+            (".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif", ".ico", ".woff2", ".mp4", ".webm", ".css", ".js")
+        )
+        if not is_static:
+            await self.app(scope, receive, send)
+            return
+
+        async def send_with_cache(message: Dict[str, Any]) -> None:
+            if message.get("type") == "http.response.start" and message.get("status", 200) < 400:
+                headers = list(message.get("headers") or [])
+                has_cc = any(k.lower() == b"cache-control" for k, _ in headers)
+                if not has_cc:
+                    headers.append((b"cache-control", _STATIC_CACHE_HEADER.encode("latin-1")))
+                    message = {**message, "headers": headers}
+            await send(message)
+
+        await self.app(scope, receive, send_with_cache)
+
+
+@asynccontextmanager
+async def _lifespan(_app: FastAPI):
+    # Pre-warm RAM caches in background so startup probe finishes immediately & first visits are instant
+    def _prewarm() -> None:
+        try:
+            warm_twin_caches()
+            if WELCOME_HTML_PATH.exists():
+                _build_cached_html_response(None, "welcome.html", custom_path=WELCOME_HTML_PATH)
+            if PORTAL_HTML_FILES["index.html"].exists():
+                _build_cached_html_response(None, "index.html", twin_spec=None, inject_base_href=False)
+        except Exception:
+            pass
+
+    threading.Thread(target=_prewarm, daemon=True).start()
+    yield
+
+
 app = FastAPI(
     title="Supply Chain Enterprise Twin Studio",
     version="2.0.0",
     description="Google ADK + Gemini 3.1 Pro / Gemini 3.8 Flash Enterprise Portal Generator & Persistent Twin Server",
+    lifespan=_lifespan,
 )
 
 app.add_middleware(
@@ -138,6 +295,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.add_middleware(_StaticCacheHeadersMiddleware)
+app.add_middleware(_SseSafeGZipMiddleware, minimum_size=1024, compresslevel=5)
 
 if (PROJECT_ROOT / "videos").exists():
     app.mount("/videos", StaticFiles(directory=str(PROJECT_ROOT / "videos")), name="videos")
@@ -152,24 +311,25 @@ if (PROJECT_ROOT / "data" / "twins" / "logos").exists():
 
 @app.api_route("/", methods=["GET", "HEAD"], response_class=HTMLResponse)
 @app.api_route("/welcome", methods=["GET", "HEAD"], response_class=HTMLResponse)
-async def serve_welcome_studio() -> HTMLResponse:
-    return HTMLResponse(content=_read_cached_html(WELCOME_HTML_PATH))
+async def serve_welcome_studio(request: Request) -> Response:
+    return _build_cached_html_response(request, "welcome.html", custom_path=WELCOME_HTML_PATH)
 
 
 @app.api_route("/base", methods=["GET", "HEAD"], response_class=HTMLResponse)
 @app.api_route("/index.html", methods=["GET", "HEAD"], response_class=HTMLResponse)
-async def serve_base_or_query_portal(twin: Optional[str] = Query(default=None)) -> HTMLResponse:
+async def serve_base_or_query_portal(request: Request, twin: Optional[str] = Query(default=None)) -> Response:
     spec = None
     if twin and twin not in ("base", "reset"):
         spec = load_twin_spec(twin)
-    return HTMLResponse(content=_hydrate_portal_html("index.html", twin_spec=spec, inject_base_href=False))
+    return _build_cached_html_response(request, "index.html", twin_spec=spec, inject_base_href=False)
 
 
 @app.api_route("/t/{twin_slug}", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def serve_tailored_company_portal(
+    request: Request,
     twin_slug: str,
     refresh: Optional[int] = Query(default=0),
-) -> HTMLResponse:
+) -> Response:
     spec = load_twin_spec(twin_slug)
     if refresh == 1:
         # Re-research & rebuild existing view in-place with active / last-6-months JDs & verified articles!
@@ -178,7 +338,7 @@ async def serve_tailored_company_portal(
         div_name = (spec or {}).get("division_name") or (parts[1].replace("-", " ").title() if len(parts) > 1 else "")
         geo = ((spec or {}).get("brand") or {}).get("geography") or "Global"
         res = await asyncio.to_thread(
-            run_enterprise_twin_agent,
+            _get_run_enterprise_twin_agent(),
             company_name=co_name,
             division_name=div_name,
             geography=geo,
@@ -192,25 +352,25 @@ async def serve_tailored_company_portal(
         co_guess = parts[0].replace("-", " ").title()
         div_guess = parts[1].replace("-", " ").title() if len(parts) > 1 else ""
         res = await asyncio.to_thread(
-            run_enterprise_twin_agent,
+            _get_run_enterprise_twin_agent(),
             company_name=co_guess,
             division_name=div_guess,
             target_slug=twin_slug,
         )
         spec = res["overlay"]
-    return HTMLResponse(content=_hydrate_portal_html("index.html", twin_spec=spec, inject_base_href=True))
+    return _build_cached_html_response(request, "index.html", twin_spec=spec, inject_base_href=True)
 
 
 @app.api_route("/periodic_table.html", methods=["GET", "HEAD"], response_class=HTMLResponse)
-async def serve_periodic_table(twin: Optional[str] = Query(default=None)) -> HTMLResponse:
+async def serve_periodic_table(request: Request, twin: Optional[str] = Query(default=None)) -> Response:
     spec = load_twin_spec(twin) if twin and twin not in ("base", "reset") else None
-    return HTMLResponse(content=_hydrate_portal_html("periodic_table.html", twin_spec=spec))
+    return _build_cached_html_response(request, "periodic_table.html", twin_spec=spec)
 
 
 @app.api_route("/mind_map.html", methods=["GET", "HEAD"], response_class=HTMLResponse)
-async def serve_mind_map(twin: Optional[str] = Query(default=None)) -> HTMLResponse:
+async def serve_mind_map(request: Request, twin: Optional[str] = Query(default=None)) -> Response:
     spec = load_twin_spec(twin) if twin and twin not in ("base", "reset") else None
-    return HTMLResponse(content=_hydrate_portal_html("mind_map.html", twin_spec=spec))
+    return _build_cached_html_response(request, "mind_map.html", twin_spec=spec)
 
 
 @app.api_route("/cost_analysis_presentation.html", methods=["GET", "HEAD"])
@@ -244,9 +404,12 @@ async def api_health() -> Dict[str, Any]:
 
 
 @app.get("/api/v1/twins")
-async def api_list_twins() -> Dict[str, Any]:
+async def api_list_twins() -> JSONResponse:
     twins = await asyncio.to_thread(list_saved_twins, True)
-    return {"status": "success", "count": len(twins), "twins": twins}
+    return JSONResponse(
+        content={"status": "success", "count": len(twins), "twins": twins},
+        headers={"Cache-Control": "public, max-age=15, stale-while-revalidate=60"},
+    )
 
 
 @app.get("/api/v1/twins/{twin_slug}")
@@ -308,7 +471,7 @@ async def api_patch_twin(twin_slug: str, req: PatchTwinRequest) -> Dict[str, Any
 async def api_generate_twin(req: GenerateTwinRequest) -> Dict[str, Any]:
     division = req.division_name.strip() or (req.industry or "").strip()
     result = await asyncio.to_thread(
-        run_enterprise_twin_agent,
+        _get_run_enterprise_twin_agent(),
         company_name=req.company_name.strip(),
         division_name=division,
         geography=req.geography.strip() or "Global",
@@ -342,7 +505,7 @@ async def api_refresh_twin(twin_slug: str) -> Dict[str, Any]:
     div_name = (existing or {}).get("division_name") or (parts[1].replace("-", " ").title() if len(parts) > 1 else "")
     geo = ((existing or {}).get("brand") or {}).get("geography") or "Global"
     result = await asyncio.to_thread(
-        run_enterprise_twin_agent,
+        _get_run_enterprise_twin_agent(),
         company_name=co_name,
         division_name=div_name,
         geography=geo,
@@ -394,7 +557,7 @@ async def api_generate_twin_stream(req: GenerateTwinRequest) -> StreamingRespons
     def worker() -> None:
         try:
             division = req.division_name.strip() or (req.industry or "").strip()
-            res = run_enterprise_twin_agent(
+            res = _get_run_enterprise_twin_agent()(
                 company_name=req.company_name.strip(),
                 division_name=division,
                 geography=req.geography.strip() or "Global",
@@ -463,7 +626,10 @@ async def serve_safe_static_asset(asset_path: str) -> FileResponse:
     candidate = (PROJECT_ROOT / cleaned).resolve()
     if not str(candidate).startswith(str(PROJECT_ROOT.resolve())) or not candidate.is_file():
         raise HTTPException(status_code=404, detail="Asset not found")
-    return FileResponse(str(candidate))
+    return FileResponse(
+        str(candidate),
+        headers={"Cache-Control": _STATIC_CACHE_HEADER},
+    )
 
 
 def run_server(port: int = 8080, host: str = "0.0.0.0") -> None:
