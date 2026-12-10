@@ -689,7 +689,7 @@ def ensure_media_bucket_and_runtime_iam(project: str, media_bucket: str) -> str:
 
 REQUIREMENTS = [
     "google-cloud-aiplatform[agent_engines,adk]>=1.160.0",
-    "google-adk>=2.6.0,<3.0.0",
+    "google-adk==2.9.2",
     "google-genai>=1.20.0",
     "google-cloud-storage>=2.18.0,<4.0.0",
     "google-cloud-bigquery>=3.25.0",
