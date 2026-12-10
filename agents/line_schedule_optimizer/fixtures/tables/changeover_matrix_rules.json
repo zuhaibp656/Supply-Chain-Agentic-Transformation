@@ -7,7 +7,8 @@
     "setup_duration_hours": 4.0,
     "changeover_cost_usd": 1800.0,
     "waste_rinse_water_liters": 2500,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH",
@@ -17,7 +18,8 @@
     "setup_duration_hours": 2.5,
     "changeover_cost_usd": 950.0,
     "waste_rinse_water_liters": 1200,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE",
@@ -27,7 +29,8 @@
     "setup_duration_hours": 0.5,
     "changeover_cost_usd": 200.0,
     "waste_rinse_water_liters": 250,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R0359B",
@@ -37,7 +40,8 @@
     "setup_duration_hours": 4.28,
     "changeover_cost_usd": 2034.0,
     "waste_rinse_water_liters": 2075,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R04D33",
@@ -47,7 +51,8 @@
     "setup_duration_hours": 2.68,
     "changeover_cost_usd": 874.0,
     "waste_rinse_water_liters": 1428,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-R0528B",
@@ -57,7 +62,8 @@
     "setup_duration_hours": 0.39,
     "changeover_cost_usd": 166.0,
     "waste_rinse_water_liters": 282,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R06E2A",
@@ -67,7 +73,8 @@
     "setup_duration_hours": 3.68,
     "changeover_cost_usd": 1656.0,
     "waste_rinse_water_liters": 2150,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R0780B",
@@ -77,7 +84,8 @@
     "setup_duration_hours": 2.07,
     "changeover_cost_usd": 1130.5,
     "waste_rinse_water_liters": 1428,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-18",
@@ -87,7 +95,8 @@
     "setup_duration_hours": 2.64,
     "changeover_cost_usd": 1470.97,
     "waste_rinse_water_liters": 1745,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-19",
@@ -97,7 +106,8 @@
     "setup_duration_hours": 2.04,
     "changeover_cost_usd": 914.52,
     "waste_rinse_water_liters": 977,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-20",
@@ -107,7 +117,8 @@
     "setup_duration_hours": 0.36,
     "changeover_cost_usd": 138.23,
     "waste_rinse_water_liters": 208,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R0359B-21",
@@ -117,7 +128,8 @@
     "setup_duration_hours": 2.7,
     "changeover_cost_usd": 1595.57,
     "waste_rinse_water_liters": 1338,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R04D127",
@@ -127,7 +139,8 @@
     "setup_duration_hours": 2.22,
     "changeover_cost_usd": 804.07,
     "waste_rinse_water_liters": 1413,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-R0528B-23",
@@ -137,7 +150,8 @@
     "setup_duration_hours": 0.31,
     "changeover_cost_usd": 125.49,
     "waste_rinse_water_liters": 173,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R06E2A-24",
@@ -147,7 +161,8 @@
     "setup_duration_hours": 3.7,
     "changeover_cost_usd": 1269.97,
     "waste_rinse_water_liters": 2075,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R0780B-25",
@@ -157,7 +172,8 @@
     "setup_duration_hours": 2.8,
     "changeover_cost_usd": 1409.11,
     "waste_rinse_water_liters": 2045,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-26",
@@ -167,7 +183,8 @@
     "setup_duration_hours": 4.53,
     "changeover_cost_usd": 1878.1,
     "waste_rinse_water_liters": 2798,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-27",
@@ -177,7 +194,8 @@
     "setup_duration_hours": 3.64,
     "changeover_cost_usd": 1002.55,
     "waste_rinse_water_liters": 1355,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-28",
@@ -187,7 +205,8 @@
     "setup_duration_hours": 0.24,
     "changeover_cost_usd": 101.98,
     "waste_rinse_water_liters": 112,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R0359B-29",
@@ -197,7 +216,8 @@
     "setup_duration_hours": 1.77,
     "changeover_cost_usd": 851.75,
     "waste_rinse_water_liters": 809,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R04D183",
@@ -207,7 +227,8 @@
     "setup_duration_hours": 3.25,
     "changeover_cost_usd": 1042.08,
     "waste_rinse_water_liters": 2049,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-R0528B-31",
@@ -217,7 +238,8 @@
     "setup_duration_hours": 0.25,
     "changeover_cost_usd": 108.32,
     "waste_rinse_water_liters": 159,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R06E2A-32",
@@ -227,7 +249,8 @@
     "setup_duration_hours": 1.79,
     "changeover_cost_usd": 789.32,
     "waste_rinse_water_liters": 1470,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R0780B-33",
@@ -237,7 +260,8 @@
     "setup_duration_hours": 1.88,
     "changeover_cost_usd": 1225.09,
     "waste_rinse_water_liters": 1110,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-34",
@@ -247,7 +271,8 @@
     "setup_duration_hours": 6.37,
     "changeover_cost_usd": 2955.07,
     "waste_rinse_water_liters": 4169,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-35",
@@ -257,7 +282,8 @@
     "setup_duration_hours": 2.02,
     "changeover_cost_usd": 622.97,
     "waste_rinse_water_liters": 1018,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-36",
@@ -267,7 +293,8 @@
     "setup_duration_hours": 0.3,
     "changeover_cost_usd": 129.12,
     "waste_rinse_water_liters": 185,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R0359B-37",
@@ -277,7 +304,8 @@
     "setup_duration_hours": 1.73,
     "changeover_cost_usd": 1042.3,
     "waste_rinse_water_liters": 998,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R04D239",
@@ -287,7 +315,8 @@
     "setup_duration_hours": 3.12,
     "changeover_cost_usd": 1008.23,
     "waste_rinse_water_liters": 1531,
-    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER"
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-LIKE-TO-LIKE-R0528B-39",
@@ -297,7 +326,8 @@
     "setup_duration_hours": 0.16,
     "changeover_cost_usd": 75.13,
     "waste_rinse_water_liters": 135,
-    "regulatory_standard": "STANDARD_GMP"
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-ALLERGEN-CLEANOUT-R06E2A-40",
@@ -307,7 +337,8 @@
     "setup_duration_hours": 2.09,
     "changeover_cost_usd": 1087.44,
     "waste_rinse_water_liters": 1201,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rule_id": "CO-RULE-COLOR-WASH-R0780B-41",
@@ -317,6 +348,583 @@
     "setup_duration_hours": 2.21,
     "changeover_cost_usd": 1007.3,
     "waste_rinse_water_liters": 1545,
-    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL"
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "rule_id": "CO-AUTO-101",
+    "from_product_family": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "to_product_family": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 4.57,
+    "changeover_cost_usd": 2057.9,
+    "waste_rinse_water_liters": 2964,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-102",
+    "from_product_family": "ADAS Radar & Electronic Control Unit (ECU)",
+    "to_product_family": "ADAS Radar & Electronic Control Unit (ECU)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.89,
+    "changeover_cost_usd": 1108.35,
+    "waste_rinse_water_liters": 1236,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-103",
+    "from_product_family": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "to_product_family": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.56,
+    "changeover_cost_usd": 179.41,
+    "waste_rinse_water_liters": 278,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-104",
+    "from_product_family": "Hybrid Dual-Clutch Transmission Assembly",
+    "to_product_family": "Hybrid Dual-Clutch Transmission Assembly",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 4.53,
+    "changeover_cost_usd": 2258.8,
+    "waste_rinse_water_liters": 1746,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-105",
+    "from_product_family": "High-Tensile Stamped Door-In-White Frame",
+    "to_product_family": "High-Tensile Stamped Door-In-White Frame",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.61,
+    "changeover_cost_usd": 877.46,
+    "waste_rinse_water_liters": 1486,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-106",
+    "from_product_family": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "to_product_family": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.41,
+    "changeover_cost_usd": 195.34,
+    "waste_rinse_water_liters": 255,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-107",
+    "from_product_family": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "to_product_family": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 3.37,
+    "changeover_cost_usd": 1765.69,
+    "waste_rinse_water_liters": 2523,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-108",
+    "from_product_family": "ADAS Radar & Electronic Control Unit (ECU)",
+    "to_product_family": "ADAS Radar & Electronic Control Unit (ECU)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 1.97,
+    "changeover_cost_usd": 1108.93,
+    "waste_rinse_water_liters": 1186,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-109",
+    "from_product_family": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "to_product_family": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.67,
+    "changeover_cost_usd": 1583.76,
+    "waste_rinse_water_liters": 2068,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-110",
+    "from_product_family": "Hybrid Dual-Clutch Transmission Assembly",
+    "to_product_family": "Hybrid Dual-Clutch Transmission Assembly",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.04,
+    "changeover_cost_usd": 907.61,
+    "waste_rinse_water_liters": 1079,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-111",
+    "from_product_family": "High-Tensile Stamped Door-In-White Frame",
+    "to_product_family": "High-Tensile Stamped Door-In-White Frame",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 0.31,
+    "changeover_cost_usd": 143.01,
+    "waste_rinse_water_liters": 247,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-AUTO-112",
+    "from_product_family": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "to_product_family": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 3.06,
+    "changeover_cost_usd": 1696.09,
+    "waste_rinse_water_liters": 1156,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rule_id": "CO-MFG-101",
+    "from_product_family": "High-Strength Structural Grade Cement Bulk (MT)",
+    "to_product_family": "High-Strength Structural Grade Cement Bulk (MT)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.06,
+    "changeover_cost_usd": 710.86,
+    "waste_rinse_water_liters": 1295,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-102",
+    "from_product_family": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "to_product_family": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.34,
+    "changeover_cost_usd": 138.86,
+    "waste_rinse_water_liters": 193,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-103",
+    "from_product_family": "Galvanized High-Tensile Structural Steel Sheet",
+    "to_product_family": "Galvanized High-Tensile Structural Steel Sheet",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 3.89,
+    "changeover_cost_usd": 1470.22,
+    "waste_rinse_water_liters": 1975,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-104",
+    "from_product_family": "CNC Precision Hydraulic Valve Manifold",
+    "to_product_family": "CNC Precision Hydraulic Valve Manifold",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.32,
+    "changeover_cost_usd": 1488.25,
+    "waste_rinse_water_liters": 2463,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-105",
+    "from_product_family": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "to_product_family": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 4.76,
+    "changeover_cost_usd": 1565.73,
+    "waste_rinse_water_liters": 2244,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-106",
+    "from_product_family": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "to_product_family": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 4.26,
+    "changeover_cost_usd": 1065.71,
+    "waste_rinse_water_liters": 1493,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-107",
+    "from_product_family": "High-Strength Structural Grade Cement Bulk (MT)",
+    "to_product_family": "High-Strength Structural Grade Cement Bulk (MT)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 0.2,
+    "changeover_cost_usd": 89.09,
+    "waste_rinse_water_liters": 126,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-108",
+    "from_product_family": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "to_product_family": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 1.96,
+    "changeover_cost_usd": 958.46,
+    "waste_rinse_water_liters": 650,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-109",
+    "from_product_family": "Galvanized High-Tensile Structural Steel Sheet",
+    "to_product_family": "Galvanized High-Tensile Structural Steel Sheet",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 3.36,
+    "changeover_cost_usd": 1178.26,
+    "waste_rinse_water_liters": 2071,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-110",
+    "from_product_family": "CNC Precision Hydraulic Valve Manifold",
+    "to_product_family": "CNC Precision Hydraulic Valve Manifold",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 0.28,
+    "changeover_cost_usd": 120.88,
+    "waste_rinse_water_liters": 140,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-111",
+    "from_product_family": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "to_product_family": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 1.81,
+    "changeover_cost_usd": 919.75,
+    "waste_rinse_water_liters": 1742,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-MFG-112",
+    "from_product_family": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "to_product_family": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 1.94,
+    "changeover_cost_usd": 1242.73,
+    "waste_rinse_water_liters": 1000,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rule_id": "CO-PHARMA-101",
+    "from_product_family": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "to_product_family": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 5.28,
+    "changeover_cost_usd": 3011.45,
+    "waste_rinse_water_liters": 4481,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-102",
+    "from_product_family": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "to_product_family": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.17,
+    "changeover_cost_usd": 520.93,
+    "waste_rinse_water_liters": 1129,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-103",
+    "from_product_family": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "to_product_family": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 0.35,
+    "changeover_cost_usd": 148.04,
+    "waste_rinse_water_liters": 199,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-104",
+    "from_product_family": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "to_product_family": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 1.49,
+    "changeover_cost_usd": 1133.11,
+    "waste_rinse_water_liters": 1121,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-105",
+    "from_product_family": "Cardiovascular Extended-Release Blister Pack",
+    "to_product_family": "Cardiovascular Extended-Release Blister Pack",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 3.23,
+    "changeover_cost_usd": 1098.24,
+    "waste_rinse_water_liters": 1593,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-106",
+    "from_product_family": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "to_product_family": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 0.18,
+    "changeover_cost_usd": 63.07,
+    "waste_rinse_water_liters": 118,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-107",
+    "from_product_family": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "to_product_family": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 2.14,
+    "changeover_cost_usd": 1270.26,
+    "waste_rinse_water_liters": 1255,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-108",
+    "from_product_family": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "to_product_family": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.17,
+    "changeover_cost_usd": 1178.82,
+    "waste_rinse_water_liters": 1214,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-109",
+    "from_product_family": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "to_product_family": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 3.98,
+    "changeover_cost_usd": 1593.94,
+    "waste_rinse_water_liters": 2656,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-110",
+    "from_product_family": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "to_product_family": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.18,
+    "changeover_cost_usd": 938.03,
+    "waste_rinse_water_liters": 1145,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-111",
+    "from_product_family": "Cardiovascular Extended-Release Blister Pack",
+    "to_product_family": "Cardiovascular Extended-Release Blister Pack",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.53,
+    "changeover_cost_usd": 180.27,
+    "waste_rinse_water_liters": 231,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-PHARMA-112",
+    "from_product_family": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "to_product_family": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 3.73,
+    "changeover_cost_usd": 2033.27,
+    "waste_rinse_water_liters": 2278,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rule_id": "CO-TECH-101",
+    "from_product_family": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "to_product_family": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 2.65,
+    "changeover_cost_usd": 759.16,
+    "waste_rinse_water_liters": 1664,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-102",
+    "from_product_family": "400G Optical Transceiver & Fiber Switch Module",
+    "to_product_family": "400G Optical Transceiver & Fiber Switch Module",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.43,
+    "changeover_cost_usd": 188.29,
+    "waste_rinse_water_liters": 312,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-103",
+    "from_product_family": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "to_product_family": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "changeover_type": "DEEP_ALLERGEN_CIP_WASH_ATP_SWAB",
+    "setup_duration_hours": 4.34,
+    "changeover_cost_usd": 1420.52,
+    "waste_rinse_water_liters": 2299,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-104",
+    "from_product_family": "Redundant 3000W Data Center Power Supply Unit",
+    "to_product_family": "Redundant 3000W Data Center Power Supply Unit",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 1.95,
+    "changeover_cost_usd": 1124.4,
+    "waste_rinse_water_liters": 1652,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-105",
+    "from_product_family": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "to_product_family": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.96,
+    "changeover_cost_usd": 1585.35,
+    "waste_rinse_water_liters": 1860,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-106",
+    "from_product_family": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "to_product_family": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.17,
+    "changeover_cost_usd": 782.17,
+    "waste_rinse_water_liters": 795,
+    "regulatory_standard": "ORGANIC_COLOR_CARRYOVER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-107",
+    "from_product_family": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "to_product_family": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 0.38,
+    "changeover_cost_usd": 135.09,
+    "waste_rinse_water_liters": 211,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-108",
+    "from_product_family": "400G Optical Transceiver & Fiber Switch Module",
+    "to_product_family": "400G Optical Transceiver & Fiber Switch Module",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 2.63,
+    "changeover_cost_usd": 1601.89,
+    "waste_rinse_water_liters": 1191,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-109",
+    "from_product_family": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "to_product_family": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 1.89,
+    "changeover_cost_usd": 663.68,
+    "waste_rinse_water_liters": 1306,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-110",
+    "from_product_family": "Redundant 3000W Data Center Power Supply Unit",
+    "to_product_family": "Redundant 3000W Data Center Power Supply Unit",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 0.34,
+    "changeover_cost_usd": 126.17,
+    "waste_rinse_water_liters": 174,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-111",
+    "from_product_family": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "to_product_family": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "changeover_type": "LIGHT_SANITATION_LINE_FLUSH",
+    "setup_duration_hours": 3.32,
+    "changeover_cost_usd": 1088.01,
+    "waste_rinse_water_liters": 1881,
+    "regulatory_standard": "STANDARD_GMP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rule_id": "CO-TECH-112",
+    "from_product_family": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "to_product_family": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "changeover_type": "HOT_WATER_RINSE_ORGANIC_PURGE",
+    "setup_duration_hours": 3.0,
+    "changeover_cost_usd": 1474.55,
+    "waste_rinse_water_liters": 1603,
+    "regulatory_standard": "FDA_FALCPA_TREE_NUT_PROTOCOL",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

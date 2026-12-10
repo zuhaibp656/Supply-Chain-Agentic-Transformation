@@ -3,192 +3,608 @@
     "channel_code": "LATERAL_DC_TRANSFER",
     "recovery_pct_of_book": 94.0,
     "min_shelf_life_days": 45,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "ECOMM_BOGO_PROMO_BUNDLE",
     "recovery_pct_of_book": 78.5,
     "min_shelf_life_days": 30,
-    "brand_dilution_risk": "LOW"
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "SECONDARY_OFFPRICE_OUTLET",
     "recovery_pct_of_book": 54.0,
     "min_shelf_life_days": 18,
-    "brand_dilution_risk": "CONTROLLED"
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "IRC_170E3_CHARITY_TAX_SHIELD",
     "recovery_pct_of_book": 38.0,
     "min_shelf_life_days": 7,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "OEM_AFTERMARKET_SPARES",
     "recovery_pct_of_book": 86.0,
     "min_shelf_life_days": 180,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "B2B_DISTRIBUTOR_FLASH_PACK",
     "recovery_pct_of_book": 71.0,
     "min_shelf_life_days": 40,
-    "brand_dilution_risk": "LOW"
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "COMPONENT_HARVEST_REWORK",
     "recovery_pct_of_book": 68.0,
     "min_shelf_life_days": 90,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LANDFILL_DESTRUCTION_BASELINE",
     "recovery_pct_of_book": -4.5,
     "min_shelf_life_days": 0,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LATERAL_DC_TRANSFER-18",
     "recovery_pct_of_book": 88.94,
     "min_shelf_life_days": 62,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "ECOMM_BOGO_PROMO_BUNDLE-19",
     "recovery_pct_of_book": 74.15,
     "min_shelf_life_days": 19,
-    "brand_dilution_risk": "CONTROLLED"
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "SECONDARY_OFFPRICE_OUTLET-20",
     "recovery_pct_of_book": 45.79,
     "min_shelf_life_days": 26,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "IRC_170E3_CHARITY_TAX_SHIELD-21",
     "recovery_pct_of_book": 34.12,
     "min_shelf_life_days": 4,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "OEM_AFTERMARKET_SPARES-22",
     "recovery_pct_of_book": 77.68,
     "min_shelf_life_days": 219,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "B2B_DISTRIBUTOR_FLASH_PACK-23",
     "recovery_pct_of_book": 82.11,
     "min_shelf_life_days": 39,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "COMPONENT_HARVEST_REWORK-24",
     "recovery_pct_of_book": 61.35,
     "min_shelf_life_days": 78,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LANDFILL_DESTRUCTION_BASELINE-25",
     "recovery_pct_of_book": 0.5,
     "min_shelf_life_days": 1,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LATERAL_DC_TRANSFER-26",
     "recovery_pct_of_book": 79.57,
     "min_shelf_life_days": 39,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "ECOMM_BOGO_PROMO_BUNDLE-27",
     "recovery_pct_of_book": 76.65,
     "min_shelf_life_days": 13,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "SECONDARY_OFFPRICE_OUTLET-28",
     "recovery_pct_of_book": 63.66,
     "min_shelf_life_days": 13,
-    "brand_dilution_risk": "CONTROLLED"
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "IRC_170E3_CHARITY_TAX_SHIELD-29",
     "recovery_pct_of_book": 42.95,
     "min_shelf_life_days": 9,
-    "brand_dilution_risk": "LOW"
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "OEM_AFTERMARKET_SPARES-30",
     "recovery_pct_of_book": 95.99,
     "min_shelf_life_days": 81,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "B2B_DISTRIBUTOR_FLASH_PACK-31",
     "recovery_pct_of_book": 72.94,
     "min_shelf_life_days": 32,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "COMPONENT_HARVEST_REWORK-32",
     "recovery_pct_of_book": 79.09,
     "min_shelf_life_days": 42,
-    "brand_dilution_risk": "LOW"
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LANDFILL_DESTRUCTION_BASELINE-33",
     "recovery_pct_of_book": 0.5,
     "min_shelf_life_days": 1,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LATERAL_DC_TRANSFER-34",
     "recovery_pct_of_book": 84.08,
     "min_shelf_life_days": 24,
-    "brand_dilution_risk": "ZERO_ESG_POSITIVE"
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "ECOMM_BOGO_PROMO_BUNDLE-35",
     "recovery_pct_of_book": 67.44,
     "min_shelf_life_days": 25,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "SECONDARY_OFFPRICE_OUTLET-36",
     "recovery_pct_of_book": 59.56,
     "min_shelf_life_days": 16,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "IRC_170E3_CHARITY_TAX_SHIELD-37",
     "recovery_pct_of_book": 38.97,
     "min_shelf_life_days": 7,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "OEM_AFTERMARKET_SPARES-38",
     "recovery_pct_of_book": 80.31,
     "min_shelf_life_days": 97,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "B2B_DISTRIBUTOR_FLASH_PACK-39",
     "recovery_pct_of_book": 76.0,
     "min_shelf_life_days": 49,
-    "brand_dilution_risk": "NEGATIVE_ESG"
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "COMPONENT_HARVEST_REWORK-40",
     "recovery_pct_of_book": 80.15,
     "min_shelf_life_days": 56,
-    "brand_dilution_risk": "LOW"
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "channel_code": "LANDFILL_DESTRUCTION_BASELINE-41",
     "recovery_pct_of_book": 0.5,
     "min_shelf_life_days": 1,
-    "brand_dilution_risk": "ZERO"
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "channel_code": "Cymbal Flagship Metro Dealership Group",
+    "recovery_pct_of_book": 95.18,
+    "min_shelf_life_days": 41,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Core Regional Auto Dealers (North)",
+    "recovery_pct_of_book": 83.93,
+    "min_shelf_life_days": 34,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Commercial Fleet Leasing Network",
+    "recovery_pct_of_book": 46.55,
+    "min_shelf_life_days": 21,
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Certified Genuine Spares Distributors",
+    "recovery_pct_of_book": 33.54,
+    "min_shelf_life_days": 7,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Flagship Metro Dealership Group",
+    "recovery_pct_of_book": 74.67,
+    "min_shelf_life_days": 209,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Core Regional Auto Dealers (North)",
+    "recovery_pct_of_book": 70.16,
+    "min_shelf_life_days": 42,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Commercial Fleet Leasing Network",
+    "recovery_pct_of_book": 79.41,
+    "min_shelf_life_days": 108,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Certified Genuine Spares Distributors",
+    "recovery_pct_of_book": -5.05,
+    "min_shelf_life_days": 0,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Flagship Metro Dealership Group",
+    "recovery_pct_of_book": 83.82,
+    "min_shelf_life_days": 58,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Core Regional Auto Dealers (North)",
+    "recovery_pct_of_book": 67.66,
+    "min_shelf_life_days": 22,
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Commercial Fleet Leasing Network",
+    "recovery_pct_of_book": 44.57,
+    "min_shelf_life_days": 29,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "Cymbal Certified Genuine Spares Distributors",
+    "recovery_pct_of_book": 36.74,
+    "min_shelf_life_days": 3,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "channel_code": "National Highway & Metro Infra Contractors",
+    "recovery_pct_of_book": 89.15,
+    "min_shelf_life_days": 214,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Regional Industrial Dealer & Stockist Network",
+    "recovery_pct_of_book": 94.64,
+    "min_shelf_life_days": 35,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Global Heavy Equipment OEMs",
+    "recovery_pct_of_book": 66.87,
+    "min_shelf_life_days": 77,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "recovery_pct_of_book": 0.55,
+    "min_shelf_life_days": 1,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "National Highway & Metro Infra Contractors",
+    "recovery_pct_of_book": 86.5,
+    "min_shelf_life_days": 41,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Regional Industrial Dealer & Stockist Network",
+    "recovery_pct_of_book": 81.67,
+    "min_shelf_life_days": 16,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Global Heavy Equipment OEMs",
+    "recovery_pct_of_book": 61.62,
+    "min_shelf_life_days": 10,
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "recovery_pct_of_book": 42.7,
+    "min_shelf_life_days": 9,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "National Highway & Metro Infra Contractors",
+    "recovery_pct_of_book": 82.55,
+    "min_shelf_life_days": 89,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Regional Industrial Dealer & Stockist Network",
+    "recovery_pct_of_book": 64.35,
+    "min_shelf_life_days": 33,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Global Heavy Equipment OEMs",
+    "recovery_pct_of_book": 75.47,
+    "min_shelf_life_days": 45,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "recovery_pct_of_book": 0.5,
+    "min_shelf_life_days": 1,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "channel_code": "National Tertiary Hospital Consortium",
+    "recovery_pct_of_book": 85.32,
+    "min_shelf_life_days": 23,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Regional Specialty Pharmacy & Infusion Chains",
+    "recovery_pct_of_book": 75.65,
+    "min_shelf_life_days": 28,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Government Public Health Immunization Tenders",
+    "recovery_pct_of_book": 53.04,
+    "min_shelf_life_days": 18,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Global Clinical Trial Investigator Sites",
+    "recovery_pct_of_book": 40.72,
+    "min_shelf_life_days": 8,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "National Tertiary Hospital Consortium",
+    "recovery_pct_of_book": 72.56,
+    "min_shelf_life_days": 108,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Regional Specialty Pharmacy & Infusion Chains",
+    "recovery_pct_of_book": 72.25,
+    "min_shelf_life_days": 47,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Government Public Health Immunization Tenders",
+    "recovery_pct_of_book": 70.54,
+    "min_shelf_life_days": 47,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Global Clinical Trial Investigator Sites",
+    "recovery_pct_of_book": 0.53,
+    "min_shelf_life_days": 1,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "National Tertiary Hospital Consortium",
+    "recovery_pct_of_book": 86.59,
+    "min_shelf_life_days": 42,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Regional Specialty Pharmacy & Infusion Chains",
+    "recovery_pct_of_book": 78.7,
+    "min_shelf_life_days": 35,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Government Public Health Immunization Tenders",
+    "recovery_pct_of_book": 56.43,
+    "min_shelf_life_days": 22,
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Global Clinical Trial Investigator Sites",
+    "recovery_pct_of_book": 41.11,
+    "min_shelf_life_days": 7,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "channel_code": "Hyperscale Regional Data Center Campuses",
+    "recovery_pct_of_book": 91.85,
+    "min_shelf_life_days": 142,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Global Enterprise IT Infrastructure Accounts",
+    "recovery_pct_of_book": 58.3,
+    "min_shelf_life_days": 35,
+    "brand_dilution_risk": "LOW",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Same-Day Omnichannel Marketplace Shoppers",
+    "recovery_pct_of_book": 62.08,
+    "min_shelf_life_days": 93,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "recovery_pct_of_book": -4.28,
+    "min_shelf_life_days": 0,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Hyperscale Regional Data Center Campuses",
+    "recovery_pct_of_book": 81.19,
+    "min_shelf_life_days": 56,
+    "brand_dilution_risk": "ZERO",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Global Enterprise IT Infrastructure Accounts",
+    "recovery_pct_of_book": 82.69,
+    "min_shelf_life_days": 23,
+    "brand_dilution_risk": "CONTROLLED",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Same-Day Omnichannel Marketplace Shoppers",
+    "recovery_pct_of_book": 46.45,
+    "min_shelf_life_days": 23,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "recovery_pct_of_book": 28.31,
+    "min_shelf_life_days": 3,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Hyperscale Regional Data Center Campuses",
+    "recovery_pct_of_book": 68.51,
+    "min_shelf_life_days": 252,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Global Enterprise IT Infrastructure Accounts",
+    "recovery_pct_of_book": 73.27,
+    "min_shelf_life_days": 31,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "Same-Day Omnichannel Marketplace Shoppers",
+    "recovery_pct_of_book": 66.25,
+    "min_shelf_life_days": 78,
+    "brand_dilution_risk": "ZERO_ESG_POSITIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "channel_code": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "recovery_pct_of_book": 0.59,
+    "min_shelf_life_days": 1,
+    "brand_dilution_risk": "NEGATIVE_ESG",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

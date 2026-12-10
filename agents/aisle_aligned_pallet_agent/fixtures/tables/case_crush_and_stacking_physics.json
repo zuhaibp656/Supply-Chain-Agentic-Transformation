@@ -4,223 +4,687 @@
     "ect_box_rating_lb_in": 44,
     "max_top_load_kg": 240.0,
     "crush_fragility_index": 0.28,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-ISOTONIC-32OZ",
     "ect_box_rating_lb_in": 44,
     "max_top_load_kg": 225.0,
     "crush_fragility_index": 0.32,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-OATMILK-1L",
     "ect_box_rating_lb_in": 40,
     "max_top_load_kg": 195.0,
     "crush_fragility_index": 0.42,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-SNACK-PROTEIN-BAR",
     "ect_box_rating_lb_in": 32,
     "max_top_load_kg": 55.0,
     "crush_fragility_index": 0.81,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-DAIRY-PROBIOTIC-6PK",
     "ect_box_rating_lb_in": 29,
     "max_top_load_kg": 38.0,
     "crush_fragility_index": 0.88,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-625",
     "ect_box_rating_lb_in": 48,
     "max_top_load_kg": 310.0,
     "crush_fragility_index": 0.19,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-412",
     "ect_box_rating_lb_in": 36,
     "max_top_load_kg": 85.0,
     "crush_fragility_index": 0.64,
-    "allowed_pallet_tier": "MID_OR_TOP"
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-101",
     "ect_box_rating_lb_in": 61,
     "max_top_load_kg": 480.0,
     "crush_fragility_index": 0.15,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-270",
     "ect_box_rating_lb_in": 22,
     "max_top_load_kg": 103.25,
     "crush_fragility_index": 0.13,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-ISOTONIC-32OZ-19",
     "ect_box_rating_lb_in": 36,
     "max_top_load_kg": 154.26,
     "crush_fragility_index": 0.27,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-OATMILK-1L-20",
     "ect_box_rating_lb_in": 33,
     "max_top_load_kg": 136.06,
     "crush_fragility_index": 0.36,
-    "allowed_pallet_tier": "MID_OR_TOP"
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-SNACK-PROTEIN-BAR-21",
     "ect_box_rating_lb_in": 24,
     "max_top_load_kg": 41.69,
     "crush_fragility_index": 0.64,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-DAIRY-PROBIOTIC-6PK-22",
     "ect_box_rating_lb_in": 28,
     "max_top_load_kg": 26.75,
     "crush_fragility_index": 0.66,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-726",
     "ect_box_rating_lb_in": 64,
     "max_top_load_kg": 353.06,
     "crush_fragility_index": 0.21,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-520",
     "ect_box_rating_lb_in": 42,
     "max_top_load_kg": 82.72,
     "crush_fragility_index": 0.68,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-216",
     "ect_box_rating_lb_in": 38,
     "max_top_load_kg": 295.49,
     "crush_fragility_index": 0.1,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-326",
     "ect_box_rating_lb_in": 52,
     "max_top_load_kg": 307.88,
     "crush_fragility_index": 0.32,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-ISOTONIC-32OZ-27",
     "ect_box_rating_lb_in": 43,
     "max_top_load_kg": 235.09,
     "crush_fragility_index": 0.36,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-OATMILK-1L-28",
     "ect_box_rating_lb_in": 28,
     "max_top_load_kg": 142.75,
     "crush_fragility_index": 0.3,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-SNACK-PROTEIN-BAR-29",
     "ect_box_rating_lb_in": 30,
     "max_top_load_kg": 38.83,
     "crush_fragility_index": 0.69,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-DAIRY-PROBIOTIC-6PK-30",
     "ect_box_rating_lb_in": 11,
     "max_top_load_kg": 18.21,
     "crush_fragility_index": 0.36,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-782",
     "ect_box_rating_lb_in": 19,
     "max_top_load_kg": 153.33,
     "crush_fragility_index": 0.1,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-576",
     "ect_box_rating_lb_in": 18,
     "max_top_load_kg": 33.31,
     "crush_fragility_index": 0.31,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-272",
     "ect_box_rating_lb_in": 57,
     "max_top_load_kg": 401.47,
     "crush_fragility_index": 0.12,
-    "allowed_pallet_tier": "BASE_OR_MID"
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-382",
     "ect_box_rating_lb_in": 30,
     "max_top_load_kg": 190.23,
     "crush_fragility_index": 0.22,
-    "allowed_pallet_tier": "MID_OR_TOP"
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-ISOTONIC-32OZ-35",
     "ect_box_rating_lb_in": 40,
     "max_top_load_kg": 158.65,
     "crush_fragility_index": 0.23,
-    "allowed_pallet_tier": "MID_OR_TOP"
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-BEV-OATMILK-1L-36",
     "ect_box_rating_lb_in": 60,
     "max_top_load_kg": 276.8,
     "crush_fragility_index": 0.67,
-    "allowed_pallet_tier": "DEDICATED_SKID"
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-SNACK-PROTEIN-BAR-37",
     "ect_box_rating_lb_in": 49,
     "max_top_load_kg": 91.03,
     "crush_fragility_index": 1.31,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-DAIRY-PROBIOTIC-6PK-38",
     "ect_box_rating_lb_in": 42,
     "max_top_load_kg": 56.32,
     "crush_fragility_index": 1.35,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-838",
     "ect_box_rating_lb_in": 54,
     "max_top_load_kg": 338.74,
     "crush_fragility_index": 0.21,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-632",
     "ect_box_rating_lb_in": 41,
     "max_top_load_kg": 93.05,
     "crush_fragility_index": 0.71,
-    "allowed_pallet_tier": "BASE_ANCHOR"
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sku_id": "SKU-XYZ-328",
     "ect_box_rating_lb_in": 57,
     "max_top_load_kg": 498.34,
     "crush_fragility_index": 0.18,
-    "allowed_pallet_tier": "TOP_CAP_ONLY"
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "sku_id": "SKU-AUTO-EVB400-01",
+    "ect_box_rating_lb_in": 36,
+    "max_top_load_kg": 213.04,
+    "crush_fragility_index": 0.24,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-ECU910-02",
+    "ect_box_rating_lb_in": 51,
+    "max_top_load_kg": 235.94,
+    "crush_fragility_index": 0.28,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-WHR205-03",
+    "ect_box_rating_lb_in": 33,
+    "max_top_load_kg": 182.01,
+    "crush_fragility_index": 0.4,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-PWT330-04",
+    "ect_box_rating_lb_in": 26,
+    "max_top_load_kg": 54.66,
+    "crush_fragility_index": 0.69,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-STP118-05",
+    "ect_box_rating_lb_in": 23,
+    "max_top_load_kg": 43.34,
+    "crush_fragility_index": 0.8,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-BRK412-06",
+    "ect_box_rating_lb_in": 50,
+    "max_top_load_kg": 281.88,
+    "crush_fragility_index": 0.18,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-EVB400-07",
+    "ect_box_rating_lb_in": 36,
+    "max_top_load_kg": 89.83,
+    "crush_fragility_index": 0.62,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-ECU910-08",
+    "ect_box_rating_lb_in": 61,
+    "max_top_load_kg": 444.23,
+    "crush_fragility_index": 0.15,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-WHR205-09",
+    "ect_box_rating_lb_in": 18,
+    "max_top_load_kg": 96.89,
+    "crush_fragility_index": 0.11,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-PWT330-10",
+    "ect_box_rating_lb_in": 37,
+    "max_top_load_kg": 171.81,
+    "crush_fragility_index": 0.28,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-STP118-11",
+    "ect_box_rating_lb_in": 28,
+    "max_top_load_kg": 126.9,
+    "crush_fragility_index": 0.3,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-AUTO-BRK412-12",
+    "ect_box_rating_lb_in": 21,
+    "max_top_load_kg": 39.71,
+    "crush_fragility_index": 0.56,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sku_id": "SKU-MFG-OPC53-01",
+    "ect_box_rating_lb_in": 26,
+    "max_top_load_kg": 24.0,
+    "crush_fragility_index": 0.74,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-ALC6061-02",
+    "ect_box_rating_lb_in": 69,
+    "max_top_load_kg": 314.8,
+    "crush_fragility_index": 0.24,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-STL420-03",
+    "ect_box_rating_lb_in": 36,
+    "max_top_load_kg": 82.87,
+    "crush_fragility_index": 0.71,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-TRB880-04",
+    "ect_box_rating_lb_in": 41,
+    "max_top_load_kg": 264.75,
+    "crush_fragility_index": 0.09,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-PET105-05",
+    "ect_box_rating_lb_in": 41,
+    "max_top_load_kg": 286.05,
+    "crush_fragility_index": 0.35,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-COP999-06",
+    "ect_box_rating_lb_in": 44,
+    "max_top_load_kg": 264.2,
+    "crush_fragility_index": 0.37,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-OPC53-07",
+    "ect_box_rating_lb_in": 32,
+    "max_top_load_kg": 145.06,
+    "crush_fragility_index": 0.34,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-ALC6061-08",
+    "ect_box_rating_lb_in": 36,
+    "max_top_load_kg": 42.6,
+    "crush_fragility_index": 0.66,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-STL420-09",
+    "ect_box_rating_lb_in": 9,
+    "max_top_load_kg": 16.73,
+    "crush_fragility_index": 0.3,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-TRB880-10",
+    "ect_box_rating_lb_in": 21,
+    "max_top_load_kg": 170.17,
+    "crush_fragility_index": 0.11,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-PET105-11",
+    "ect_box_rating_lb_in": 21,
+    "max_top_load_kg": 33.9,
+    "crush_fragility_index": 0.32,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-MFG-COP999-12",
+    "ect_box_rating_lb_in": 54,
+    "max_top_load_kg": 392.94,
+    "crush_fragility_index": 0.12,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sku_id": "SKU-BIO-MAB200-01",
+    "ect_box_rating_lb_in": 30,
+    "max_top_load_kg": 207.69,
+    "crush_fragility_index": 0.2,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-VAC450-02",
+    "ect_box_rating_lb_in": 35,
+    "max_top_load_kg": 149.85,
+    "crush_fragility_index": 0.27,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-API710-03",
+    "ect_box_rating_lb_in": 51,
+    "max_top_load_kg": 247.3,
+    "crush_fragility_index": 0.71,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-INS320-04",
+    "ect_box_rating_lb_in": 57,
+    "max_top_load_kg": 81.56,
+    "crush_fragility_index": 1.19,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-OSD515-05",
+    "ect_box_rating_lb_in": 38,
+    "max_top_load_kg": 65.73,
+    "crush_fragility_index": 1.26,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-DIAG88-06",
+    "ect_box_rating_lb_in": 43,
+    "max_top_load_kg": 360.57,
+    "crush_fragility_index": 0.21,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-MAB200-07",
+    "ect_box_rating_lb_in": 37,
+    "max_top_load_kg": 95.76,
+    "crush_fragility_index": 0.59,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-VAC450-08",
+    "ect_box_rating_lb_in": 55,
+    "max_top_load_kg": 410.97,
+    "crush_fragility_index": 0.17,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-API710-09",
+    "ect_box_rating_lb_in": 49,
+    "max_top_load_kg": 224.02,
+    "crush_fragility_index": 0.28,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-INS320-10",
+    "ect_box_rating_lb_in": 44,
+    "max_top_load_kg": 255.29,
+    "crush_fragility_index": 0.29,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-OSD515-11",
+    "ect_box_rating_lb_in": 39,
+    "max_top_load_kg": 195.28,
+    "crush_fragility_index": 0.48,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-BIO-DIAG88-12",
+    "ect_box_rating_lb_in": 28,
+    "max_top_load_kg": 54.21,
+    "crush_fragility_index": 0.88,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sku_id": "SKU-TECH-GPU800-01",
+    "ect_box_rating_lb_in": 23,
+    "max_top_load_kg": 38.05,
+    "crush_fragility_index": 0.84,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-OPT400-02",
+    "ect_box_rating_lb_in": 57,
+    "max_top_load_kg": 317.59,
+    "crush_fragility_index": 0.21,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-SSD15T-03",
+    "ect_box_rating_lb_in": 42,
+    "max_top_load_kg": 78.05,
+    "crush_fragility_index": 0.73,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-PSU3K-04",
+    "ect_box_rating_lb_in": 54,
+    "max_top_load_kg": 538.06,
+    "crush_fragility_index": 0.14,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-ECOM-FAST1-05",
+    "ect_box_rating_lb_in": 23,
+    "max_top_load_kg": 106.67,
+    "crush_fragility_index": 0.11,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-QCOM-FRESH-06",
+    "ect_box_rating_lb_in": 37,
+    "max_top_load_kg": 153.76,
+    "crush_fragility_index": 0.3,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-GPU800-07",
+    "ect_box_rating_lb_in": 35,
+    "max_top_load_kg": 144.73,
+    "crush_fragility_index": 0.34,
+    "allowed_pallet_tier": "MID_OR_TOP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-OPT400-08",
+    "ect_box_rating_lb_in": 28,
+    "max_top_load_kg": 46.13,
+    "crush_fragility_index": 0.54,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-SSD15T-09",
+    "ect_box_rating_lb_in": 30,
+    "max_top_load_kg": 25.41,
+    "crush_fragility_index": 0.75,
+    "allowed_pallet_tier": "DEDICATED_SKID",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-TECH-PSU3K-10",
+    "ect_box_rating_lb_in": 67,
+    "max_top_load_kg": 357.0,
+    "crush_fragility_index": 0.2,
+    "allowed_pallet_tier": "BASE_OR_MID",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-ECOM-FAST1-11",
+    "ect_box_rating_lb_in": 38,
+    "max_top_load_kg": 94.93,
+    "crush_fragility_index": 0.59,
+    "allowed_pallet_tier": "BASE_ANCHOR",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sku_id": "SKU-QCOM-FRESH-12",
+    "ect_box_rating_lb_in": 37,
+    "max_top_load_kg": 242.73,
+    "crush_fragility_index": 0.09,
+    "allowed_pallet_tier": "TOP_CAP_ONLY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

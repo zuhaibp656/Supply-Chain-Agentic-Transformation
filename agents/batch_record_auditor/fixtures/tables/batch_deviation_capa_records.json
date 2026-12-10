@@ -5,7 +5,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 89280.0
+    "lot_value_at_risk_usd": 89280.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-402",
@@ -13,7 +14,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": false,
-    "lot_value_at_risk_usd": 320000.0
+    "lot_value_at_risk_usd": 320000.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-01",
@@ -21,7 +23,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-02",
@@ -29,7 +32,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-03",
@@ -37,7 +41,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-04",
@@ -45,7 +50,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-05",
@@ -53,7 +59,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-06",
@@ -61,7 +68,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.0
+    "lot_value_at_risk_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-467",
@@ -69,7 +77,8 @@
     "severity": "NONE",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": true,
-    "lot_value_at_risk_usd": 73086.52
+    "lot_value_at_risk_usd": 73086.52,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-475",
@@ -77,7 +86,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 328559.57
+    "lot_value_at_risk_usd": 328559.57,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-81",
@@ -85,7 +95,8 @@
     "severity": "NONE",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-89",
@@ -93,7 +104,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-97",
@@ -101,7 +113,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-105",
@@ -109,7 +122,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-113",
@@ -117,7 +131,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-121",
@@ -125,7 +140,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-523",
@@ -133,7 +149,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 65548.87
+    "lot_value_at_risk_usd": 65548.87,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-531",
@@ -141,7 +158,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 242178.9
+    "lot_value_at_risk_usd": 242178.9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-137",
@@ -149,7 +167,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-145",
@@ -157,7 +176,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-153",
@@ -165,7 +185,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-161",
@@ -173,7 +194,8 @@
     "severity": "NONE",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-169",
@@ -181,7 +203,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-177",
@@ -189,7 +212,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-579",
@@ -197,7 +221,8 @@
     "severity": "MINOR_ADMIN",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": false,
-    "lot_value_at_risk_usd": 109399.47
+    "lot_value_at_risk_usd": 109399.47,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-QMS-587",
@@ -205,7 +230,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 203501.3
+    "lot_value_at_risk_usd": 203501.3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-193",
@@ -213,7 +239,8 @@
     "severity": "NONE",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-201",
@@ -221,7 +248,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Steam control valve PCV-14 pressure dip (-3.6C under CCP) + pH 4.68 OOS",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-209",
@@ -229,7 +257,8 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-217",
@@ -237,7 +266,8 @@
     "severity": "NONE",
     "root_cause": "Line supervisor 21 CFR Part 11 secondary e-signature pending on filter integrity step",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-225",
@@ -245,7 +275,8 @@
     "severity": "NONE",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": false,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "deviation_id": "DEV-NONE-233",
@@ -253,6 +284,487 @@
     "severity": "CRITICAL_CLASS_I",
     "root_cause": "Zero CCP or LIMS exceptions",
     "capa_required": true,
-    "lot_value_at_risk_usd": 0.1
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "deviation_id": "DEV-AUTO-101",
+    "batch_id": "BATCH-AUTO-101",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 96286.69,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-102",
+    "batch_id": "BATCH-AUTO-102",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 264243.2,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-103",
+    "batch_id": "BATCH-AUTO-103",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-104",
+    "batch_id": "BATCH-AUTO-104",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-105",
+    "batch_id": "BATCH-AUTO-105",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-106",
+    "batch_id": "BATCH-AUTO-106",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-107",
+    "batch_id": "BATCH-AUTO-107",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-108",
+    "batch_id": "BATCH-AUTO-108",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-109",
+    "batch_id": "BATCH-AUTO-109",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 72139.32,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-110",
+    "batch_id": "BATCH-AUTO-110",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 327968.16,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-111",
+    "batch_id": "BATCH-AUTO-111",
+    "severity": "NONE",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-AUTO-112",
+    "batch_id": "BATCH-AUTO-112",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "deviation_id": "DEV-MFG-101",
+    "batch_id": "BATCH-MFG-101",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-102",
+    "batch_id": "BATCH-MFG-102",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-103",
+    "batch_id": "BATCH-MFG-103",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-104",
+    "batch_id": "BATCH-MFG-104",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-105",
+    "batch_id": "BATCH-MFG-105",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 56157.03,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-106",
+    "batch_id": "BATCH-MFG-106",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 284812.07,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-107",
+    "batch_id": "BATCH-MFG-107",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-108",
+    "batch_id": "BATCH-MFG-108",
+    "severity": "NONE",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-109",
+    "batch_id": "BATCH-MFG-109",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-110",
+    "batch_id": "BATCH-MFG-110",
+    "severity": "NONE",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-111",
+    "batch_id": "BATCH-MFG-111",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-MFG-112",
+    "batch_id": "BATCH-MFG-112",
+    "severity": "NONE",
+    "root_cause": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-101",
+    "batch_id": "BATCH-PHARMA-101",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 112589.56,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-102",
+    "batch_id": "BATCH-PHARMA-102",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 196907.86,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-103",
+    "batch_id": "BATCH-PHARMA-103",
+    "severity": "NONE",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-104",
+    "batch_id": "BATCH-PHARMA-104",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-105",
+    "batch_id": "BATCH-PHARMA-105",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-106",
+    "batch_id": "BATCH-PHARMA-106",
+    "severity": "NONE",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.09,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-107",
+    "batch_id": "BATCH-PHARMA-107",
+    "severity": "NONE",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-108",
+    "batch_id": "BATCH-PHARMA-108",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.08,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-109",
+    "batch_id": "BATCH-PHARMA-109",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 84169.61,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-110",
+    "batch_id": "BATCH-PHARMA-110",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 271846.4,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-111",
+    "batch_id": "BATCH-PHARMA-111",
+    "severity": "NONE",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-PHARMA-112",
+    "batch_id": "BATCH-PHARMA-112",
+    "severity": "NONE",
+    "root_cause": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "deviation_id": "DEV-TECH-101",
+    "batch_id": "BATCH-TECH-101",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-102",
+    "batch_id": "BATCH-TECH-102",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-103",
+    "batch_id": "BATCH-TECH-103",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-104",
+    "batch_id": "BATCH-TECH-104",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-105",
+    "batch_id": "BATCH-TECH-105",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 85321.2,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-106",
+    "batch_id": "BATCH-TECH-106",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 331871.45,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-107",
+    "batch_id": "BATCH-TECH-107",
+    "severity": "NONE",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-108",
+    "batch_id": "BATCH-TECH-108",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "capa_required": false,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-109",
+    "batch_id": "BATCH-TECH-109",
+    "severity": "CRITICAL_CLASS_I",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-110",
+    "batch_id": "BATCH-TECH-110",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-111",
+    "batch_id": "BATCH-TECH-111",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.11,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "deviation_id": "DEV-TECH-112",
+    "batch_id": "BATCH-TECH-112",
+    "severity": "MINOR_ADMIN",
+    "root_cause": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "capa_required": true,
+    "lot_value_at_risk_usd": 0.1,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

@@ -8,7 +8,8 @@
     "hold_time_sec": 31.5,
     "min_hold_sec": 30.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-8955",
@@ -19,7 +20,8 @@
     "hold_time_sec": 4.4,
     "min_hold_sec": 4.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-8962",
@@ -30,7 +32,8 @@
     "hold_time_sec": 14.2,
     "min_hold_sec": 15.0,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-942",
@@ -41,7 +44,8 @@
     "hold_time_sec": 120.0,
     "min_hold_sec": 120.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-949",
@@ -52,7 +56,8 @@
     "hold_time_sec": 121.0,
     "min_hold_sec": 120.0,
     "esignature_complete": false,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-DAL-410",
@@ -63,7 +68,8 @@
     "hold_time_sec": 30.8,
     "min_hold_sec": 30.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-PUNE-312",
@@ -74,7 +80,8 @@
     "hold_time_sec": 45.0,
     "min_hold_sec": 40.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-8970",
@@ -85,7 +92,8 @@
     "hold_time_sec": 31.0,
     "min_hold_sec": 30.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-8907",
@@ -96,7 +104,8 @@
     "hold_time_sec": 25.89,
     "min_hold_sec": 31.67,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9028",
@@ -107,7 +116,8 @@
     "hold_time_sec": 4.86,
     "min_hold_sec": 4.56,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9042",
@@ -118,7 +128,8 @@
     "hold_time_sec": 12.77,
     "min_hold_sec": 13.96,
     "esignature_complete": false,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1029",
@@ -129,7 +140,8 @@
     "hold_time_sec": 81.41,
     "min_hold_sec": 89.02,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1043",
@@ -140,7 +152,8 @@
     "hold_time_sec": 45.01,
     "min_hold_sec": 56.76,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-DAL-511",
@@ -151,7 +164,8 @@
     "hold_time_sec": 39.18,
     "min_hold_sec": 32.43,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-PUNE-420",
@@ -162,7 +176,8 @@
     "hold_time_sec": 17.43,
     "min_hold_sec": 17.57,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9085",
@@ -173,7 +188,8 @@
     "hold_time_sec": 24.75,
     "min_hold_sec": 25.0,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-8963",
@@ -184,7 +200,8 @@
     "hold_time_sec": 47.81,
     "min_hold_sec": 45.13,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9084",
@@ -195,7 +212,8 @@
     "hold_time_sec": 4.16,
     "min_hold_sec": 3.73,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9098",
@@ -206,7 +224,8 @@
     "hold_time_sec": 12.79,
     "min_hold_sec": 10.94,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1085",
@@ -217,7 +236,8 @@
     "hold_time_sec": 102.53,
     "min_hold_sec": 95.15,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1099",
@@ -228,7 +248,8 @@
     "hold_time_sec": 72.34,
     "min_hold_sec": 71.79,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-DAL-567",
@@ -239,7 +260,8 @@
     "hold_time_sec": 47.8,
     "min_hold_sec": 41.54,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-PUNE-476",
@@ -250,7 +272,8 @@
     "hold_time_sec": 19.88,
     "min_hold_sec": 20.26,
     "esignature_complete": false,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9141",
@@ -261,7 +284,8 @@
     "hold_time_sec": 15.03,
     "min_hold_sec": 12.98,
     "esignature_complete": true,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9019",
@@ -272,7 +296,8 @@
     "hold_time_sec": 39.23,
     "min_hold_sec": 36.53,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9140",
@@ -283,7 +308,8 @@
     "hold_time_sec": 2.92,
     "min_hold_sec": 2.82,
     "esignature_complete": false,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9154",
@@ -294,7 +320,8 @@
     "hold_time_sec": 9.3,
     "min_hold_sec": 9.86,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1141",
@@ -305,7 +332,8 @@
     "hold_time_sec": 53.35,
     "min_hold_sec": 50.37,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-STUT-1155",
@@ -316,7 +344,8 @@
     "hold_time_sec": 71.23,
     "min_hold_sec": 61.0,
     "esignature_complete": true,
-    "ccp_status": "PASS"
+    "ccp_status": "PASS",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-DAL-623",
@@ -327,7 +356,8 @@
     "hold_time_sec": 46.14,
     "min_hold_sec": 40.69,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-PUNE-532",
@@ -338,7 +368,8 @@
     "hold_time_sec": 21.9,
     "min_hold_sec": 15.95,
     "esignature_complete": false,
-    "ccp_status": "MISSING_21CFR11_ESIGN"
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "batch_id": "BATCH-XYZ-AUST-9197",
@@ -349,6 +380,631 @@
     "hold_time_sec": 34.68,
     "min_hold_sec": 31.44,
     "esignature_complete": true,
-    "ccp_status": "CRITICAL_CCP_EXCURSION"
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "batch_id": "BATCH-AUTO-101",
+    "sku_id": "SKU-AUTO-EVB400-01",
+    "plant_id": "AUTO-NODE-01",
+    "ccp_pasteur_temp_c": 83.08,
+    "min_spec_temp_c": 104.32,
+    "hold_time_sec": 27.7,
+    "min_hold_sec": 34.14,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-102",
+    "sku_id": "SKU-AUTO-ECU910-02",
+    "plant_id": "AUTO-NODE-02",
+    "ccp_pasteur_temp_c": 143.54,
+    "min_spec_temp_c": 139.96,
+    "hold_time_sec": 4.08,
+    "min_hold_sec": 3.53,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-103",
+    "sku_id": "SKU-AUTO-WHR205-03",
+    "plant_id": "AUTO-NODE-03",
+    "ccp_pasteur_temp_c": 89.66,
+    "min_spec_temp_c": 90.91,
+    "hold_time_sec": 14.82,
+    "min_hold_sec": 12.58,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-104",
+    "sku_id": "SKU-AUTO-PWT330-04",
+    "plant_id": "AUTO-NODE-04",
+    "ccp_pasteur_temp_c": 4.39,
+    "min_spec_temp_c": 2.35,
+    "hold_time_sec": 140.95,
+    "min_hold_sec": 107.08,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-105",
+    "sku_id": "SKU-AUTO-STP118-05",
+    "plant_id": "AUTO-NODE-05",
+    "ccp_pasteur_temp_c": 4.02,
+    "min_spec_temp_c": 1.7,
+    "hold_time_sec": 116.77,
+    "min_hold_sec": 106.56,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-106",
+    "sku_id": "SKU-AUTO-BRK412-06",
+    "plant_id": "AUTO-NODE-06",
+    "ccp_pasteur_temp_c": 89.14,
+    "min_spec_temp_c": 89.52,
+    "hold_time_sec": 33.89,
+    "min_hold_sec": 28.01,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-107",
+    "sku_id": "SKU-AUTO-EVB400-07",
+    "plant_id": "AUTO-NODE-07",
+    "ccp_pasteur_temp_c": 83.02,
+    "min_spec_temp_c": 86.04,
+    "hold_time_sec": 45.4,
+    "min_hold_sec": 41.43,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-108",
+    "sku_id": "SKU-AUTO-ECU910-08",
+    "plant_id": "AUTO-NODE-08",
+    "ccp_pasteur_temp_c": 107.18,
+    "min_spec_temp_c": 93.36,
+    "hold_time_sec": 28.33,
+    "min_hold_sec": 32.51,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-109",
+    "sku_id": "SKU-AUTO-WHR205-09",
+    "plant_id": "AUTO-NODE-09",
+    "ccp_pasteur_temp_c": 84.45,
+    "min_spec_temp_c": 90.84,
+    "hold_time_sec": 21.62,
+    "min_hold_sec": 28.04,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-110",
+    "sku_id": "SKU-AUTO-PWT330-10",
+    "plant_id": "AUTO-NODE-10",
+    "ccp_pasteur_temp_c": 141.8,
+    "min_spec_temp_c": 172.78,
+    "hold_time_sec": 4.13,
+    "min_hold_sec": 5.14,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-111",
+    "sku_id": "SKU-AUTO-STP118-11",
+    "plant_id": "AUTO-NODE-11",
+    "ccp_pasteur_temp_c": 80.98,
+    "min_spec_temp_c": 62.26,
+    "hold_time_sec": 12.13,
+    "min_hold_sec": 14.03,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-AUTO-112",
+    "sku_id": "SKU-AUTO-BRK412-12",
+    "plant_id": "AUTO-NODE-12",
+    "ccp_pasteur_temp_c": 3.57,
+    "min_spec_temp_c": 1.3,
+    "hold_time_sec": 72.44,
+    "min_hold_sec": 75.46,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "batch_id": "BATCH-MFG-101",
+    "sku_id": "SKU-MFG-OPC53-01",
+    "plant_id": "MFG-NODE-01",
+    "ccp_pasteur_temp_c": 1.62,
+    "min_spec_temp_c": 0.94,
+    "hold_time_sec": 45.51,
+    "min_hold_sec": 52.9,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-102",
+    "sku_id": "SKU-MFG-ALC6061-02",
+    "plant_id": "MFG-NODE-02",
+    "ccp_pasteur_temp_c": 107.5,
+    "min_spec_temp_c": 116.3,
+    "hold_time_sec": 37.02,
+    "min_hold_sec": 29.55,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-103",
+    "sku_id": "SKU-MFG-STL420-03",
+    "plant_id": "MFG-NODE-03",
+    "ccp_pasteur_temp_c": 37.85,
+    "min_spec_temp_c": 31.22,
+    "hold_time_sec": 18.28,
+    "min_hold_sec": 14.77,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-104",
+    "sku_id": "SKU-MFG-TRB880-04",
+    "plant_id": "MFG-NODE-04",
+    "ccp_pasteur_temp_c": 86.39,
+    "min_spec_temp_c": 76.59,
+    "hold_time_sec": 26.01,
+    "min_hold_sec": 22.23,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-105",
+    "sku_id": "SKU-MFG-PET105-05",
+    "plant_id": "MFG-NODE-05",
+    "ccp_pasteur_temp_c": 146.19,
+    "min_spec_temp_c": 110.68,
+    "hold_time_sec": 53.01,
+    "min_hold_sec": 52.47,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-106",
+    "sku_id": "SKU-MFG-COP999-06",
+    "plant_id": "MFG-NODE-06",
+    "ccp_pasteur_temp_c": 105.99,
+    "min_spec_temp_c": 96.08,
+    "hold_time_sec": 4.69,
+    "min_hold_sec": 4.24,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-107",
+    "sku_id": "SKU-MFG-OPC53-07",
+    "plant_id": "MFG-NODE-07",
+    "ccp_pasteur_temp_c": 73.91,
+    "min_spec_temp_c": 89.65,
+    "hold_time_sec": 14.62,
+    "min_hold_sec": 9.38,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-108",
+    "sku_id": "SKU-MFG-ALC6061-08",
+    "plant_id": "MFG-NODE-08",
+    "ccp_pasteur_temp_c": 4.45,
+    "min_spec_temp_c": 1.78,
+    "hold_time_sec": 115.82,
+    "min_hold_sec": 104.71,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-109",
+    "sku_id": "SKU-MFG-STL420-09",
+    "plant_id": "MFG-NODE-09",
+    "ccp_pasteur_temp_c": 2.36,
+    "min_spec_temp_c": 1.07,
+    "hold_time_sec": 83.56,
+    "min_hold_sec": 73.86,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-110",
+    "sku_id": "SKU-MFG-TRB880-10",
+    "plant_id": "MFG-NODE-10",
+    "ccp_pasteur_temp_c": 141.06,
+    "min_spec_temp_c": 129.6,
+    "hold_time_sec": 52.46,
+    "min_hold_sec": 37.53,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-111",
+    "sku_id": "SKU-MFG-PET105-11",
+    "plant_id": "MFG-NODE-11",
+    "ccp_pasteur_temp_c": 28.25,
+    "min_spec_temp_c": 30.47,
+    "hold_time_sec": 22.49,
+    "min_hold_sec": 21.95,
+    "esignature_complete": false,
+    "ccp_status": "PASS",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-MFG-112",
+    "sku_id": "SKU-MFG-COP999-12",
+    "plant_id": "MFG-NODE-12",
+    "ccp_pasteur_temp_c": 57.27,
+    "min_spec_temp_c": 48.66,
+    "hold_time_sec": 13.2,
+    "min_hold_sec": 10.73,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-101",
+    "sku_id": "SKU-BIO-MAB200-01",
+    "plant_id": "PHARMA-NODE-01",
+    "ccp_pasteur_temp_c": 152.36,
+    "min_spec_temp_c": 119.17,
+    "hold_time_sec": 34.67,
+    "min_hold_sec": 36.52,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-102",
+    "sku_id": "SKU-BIO-VAC450-02",
+    "plant_id": "PHARMA-NODE-02",
+    "ccp_pasteur_temp_c": 107.09,
+    "min_spec_temp_c": 89.95,
+    "hold_time_sec": 3.24,
+    "min_hold_sec": 3.09,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-103",
+    "sku_id": "SKU-BIO-API710-03",
+    "plant_id": "PHARMA-NODE-03",
+    "ccp_pasteur_temp_c": 47.25,
+    "min_spec_temp_c": 39.36,
+    "hold_time_sec": 9.67,
+    "min_hold_sec": 10.01,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-104",
+    "sku_id": "SKU-BIO-INS320-04",
+    "plant_id": "PHARMA-NODE-04",
+    "ccp_pasteur_temp_c": 2.09,
+    "min_spec_temp_c": 1.02,
+    "hold_time_sec": 51.87,
+    "min_hold_sec": 54.79,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-105",
+    "sku_id": "SKU-BIO-OSD515-05",
+    "plant_id": "PHARMA-NODE-05",
+    "ccp_pasteur_temp_c": 2.39,
+    "min_spec_temp_c": 1.27,
+    "hold_time_sec": 75.26,
+    "min_hold_sec": 67.59,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-106",
+    "sku_id": "SKU-BIO-DIAG88-06",
+    "plant_id": "PHARMA-NODE-06",
+    "ccp_pasteur_temp_c": 136.83,
+    "min_spec_temp_c": 123.21,
+    "hold_time_sec": 53.75,
+    "min_hold_sec": 46.11,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-107",
+    "sku_id": "SKU-BIO-MAB200-07",
+    "plant_id": "PHARMA-NODE-07",
+    "ccp_pasteur_temp_c": 29.76,
+    "min_spec_temp_c": 30.75,
+    "hold_time_sec": 23.37,
+    "min_hold_sec": 17.36,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-108",
+    "sku_id": "SKU-BIO-VAC450-08",
+    "plant_id": "PHARMA-NODE-08",
+    "ccp_pasteur_temp_c": 102.35,
+    "min_spec_temp_c": 114.6,
+    "hold_time_sec": 36.23,
+    "min_hold_sec": 29.31,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-109",
+    "sku_id": "SKU-BIO-API710-09",
+    "plant_id": "PHARMA-NODE-09",
+    "ccp_pasteur_temp_c": 89.76,
+    "min_spec_temp_c": 96.14,
+    "hold_time_sec": 36.93,
+    "min_hold_sec": 27.39,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-110",
+    "sku_id": "SKU-BIO-INS320-10",
+    "plant_id": "PHARMA-NODE-10",
+    "ccp_pasteur_temp_c": 121.29,
+    "min_spec_temp_c": 160.82,
+    "hold_time_sec": 4.56,
+    "min_hold_sec": 3.68,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-111",
+    "sku_id": "SKU-BIO-OSD515-11",
+    "plant_id": "PHARMA-NODE-11",
+    "ccp_pasteur_temp_c": 77.5,
+    "min_spec_temp_c": 75.51,
+    "hold_time_sec": 13.99,
+    "min_hold_sec": 12.58,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-PHARMA-112",
+    "sku_id": "SKU-BIO-DIAG88-12",
+    "plant_id": "PHARMA-NODE-12",
+    "ccp_pasteur_temp_c": 4.46,
+    "min_spec_temp_c": 1.97,
+    "hold_time_sec": 116.16,
+    "min_hold_sec": 120.91,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "batch_id": "BATCH-TECH-101",
+    "sku_id": "SKU-TECH-GPU800-01",
+    "plant_id": "TECH-NODE-01",
+    "ccp_pasteur_temp_c": 4.61,
+    "min_spec_temp_c": 2.21,
+    "hold_time_sec": 137.86,
+    "min_hold_sec": 113.52,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-102",
+    "sku_id": "SKU-TECH-OPT400-02",
+    "plant_id": "TECH-NODE-02",
+    "ccp_pasteur_temp_c": 98.29,
+    "min_spec_temp_c": 96.74,
+    "hold_time_sec": 32.05,
+    "min_hold_sec": 30.27,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-103",
+    "sku_id": "SKU-TECH-SSD15T-03",
+    "plant_id": "TECH-NODE-03",
+    "ccp_pasteur_temp_c": 80.53,
+    "min_spec_temp_c": 65.39,
+    "hold_time_sec": 48.08,
+    "min_hold_sec": 35.25,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-104",
+    "sku_id": "SKU-TECH-PSU3K-04",
+    "plant_id": "TECH-NODE-04",
+    "ccp_pasteur_temp_c": 104.13,
+    "min_spec_temp_c": 82.36,
+    "hold_time_sec": 30.05,
+    "min_hold_sec": 29.29,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-105",
+    "sku_id": "SKU-ECOM-FAST1-05",
+    "plant_id": "TECH-NODE-05",
+    "ccp_pasteur_temp_c": 87.78,
+    "min_spec_temp_c": 99.07,
+    "hold_time_sec": 24.59,
+    "min_hold_sec": 27.0,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-106",
+    "sku_id": "SKU-QCOM-FRESH-06",
+    "plant_id": "TECH-NODE-06",
+    "ccp_pasteur_temp_c": 136.79,
+    "min_spec_temp_c": 171.68,
+    "hold_time_sec": 5.11,
+    "min_hold_sec": 3.93,
+    "esignature_complete": true,
+    "ccp_status": "PASS",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-107",
+    "sku_id": "SKU-TECH-GPU800-07",
+    "plant_id": "TECH-NODE-07",
+    "ccp_pasteur_temp_c": 62.37,
+    "min_spec_temp_c": 69.25,
+    "hold_time_sec": 11.3,
+    "min_hold_sec": 11.71,
+    "esignature_complete": false,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-108",
+    "sku_id": "SKU-TECH-OPT400-08",
+    "plant_id": "TECH-NODE-08",
+    "ccp_pasteur_temp_c": 3.59,
+    "min_spec_temp_c": 1.25,
+    "hold_time_sec": 68.98,
+    "min_hold_sec": 81.97,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-109",
+    "sku_id": "SKU-TECH-SSD15T-09",
+    "plant_id": "TECH-NODE-09",
+    "ccp_pasteur_temp_c": 2.07,
+    "min_spec_temp_c": 0.84,
+    "hold_time_sec": 43.23,
+    "min_hold_sec": 51.63,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-110",
+    "sku_id": "SKU-TECH-PSU3K-10",
+    "plant_id": "TECH-NODE-10",
+    "ccp_pasteur_temp_c": 140.91,
+    "min_spec_temp_c": 128.85,
+    "hold_time_sec": 40.15,
+    "min_hold_sec": 28.97,
+    "esignature_complete": true,
+    "ccp_status": "MISSING_21CFR11_ESIGN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-111",
+    "sku_id": "SKU-ECOM-FAST1-11",
+    "plant_id": "TECH-NODE-11",
+    "ccp_pasteur_temp_c": 34.1,
+    "min_spec_temp_c": 34.11,
+    "hold_time_sec": 18.26,
+    "min_hold_sec": 18.46,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "batch_id": "BATCH-TECH-112",
+    "sku_id": "SKU-QCOM-FRESH-12",
+    "plant_id": "TECH-NODE-12",
+    "ccp_pasteur_temp_c": 66.67,
+    "min_spec_temp_c": 86.45,
+    "hold_time_sec": 26.64,
+    "min_hold_sec": 28.59,
+    "esignature_complete": true,
+    "ccp_status": "CRITICAL_CCP_EXCURSION",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

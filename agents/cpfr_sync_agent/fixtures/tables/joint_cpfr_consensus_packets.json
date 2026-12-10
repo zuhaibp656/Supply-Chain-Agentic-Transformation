@@ -10,7 +10,8 @@
     "recommended_consensus_units": 580000,
     "recommended_replenishment_order_units": 95000,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT",
@@ -23,7 +24,8 @@
     "recommended_consensus_units": 275000,
     "recommended_replenishment_order_units": 45000,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R029EB",
@@ -36,7 +38,8 @@
     "recommended_consensus_units": 725000,
     "recommended_replenishment_order_units": 118750,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R0312E",
@@ -49,7 +52,8 @@
     "recommended_consensus_units": 310750,
     "recommended_replenishment_order_units": 35100,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R04A0E",
@@ -62,7 +66,8 @@
     "recommended_consensus_units": 725000,
     "recommended_replenishment_order_units": 113050,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R056C5",
@@ -75,7 +80,8 @@
     "recommended_consensus_units": 214500,
     "recommended_replenishment_order_units": 38700,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R06F4D",
@@ -88,7 +94,8 @@
     "recommended_consensus_units": 655400,
     "recommended_replenishment_order_units": 87400,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R078B2",
@@ -101,7 +108,8 @@
     "recommended_consensus_units": 228250,
     "recommended_replenishment_order_units": 38700,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-18",
@@ -114,7 +122,8 @@
     "recommended_consensus_units": 409009,
     "recommended_replenishment_order_units": 79874,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-19",
@@ -127,7 +136,8 @@
     "recommended_consensus_units": 465590,
     "recommended_replenishment_order_units": 54505,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R029EB-20",
@@ -140,7 +150,8 @@
     "recommended_consensus_units": 885799,
     "recommended_replenishment_order_units": 136558,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R0312E-21",
@@ -153,7 +164,8 @@
     "recommended_consensus_units": 252012,
     "recommended_replenishment_order_units": 27937,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R04A0E-22",
@@ -166,7 +178,8 @@
     "recommended_consensus_units": 434976,
     "recommended_replenishment_order_units": 73685,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R056C106",
@@ -179,7 +192,8 @@
     "recommended_consensus_units": 168962,
     "recommended_replenishment_order_units": 23495,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R06F4D-24",
@@ -192,7 +206,8 @@
     "recommended_consensus_units": 556532,
     "recommended_replenishment_order_units": 61049,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R078B117",
@@ -205,7 +220,8 @@
     "recommended_consensus_units": 150816,
     "recommended_replenishment_order_units": 19113,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-26",
@@ -218,7 +234,8 @@
     "recommended_consensus_units": 370780,
     "recommended_replenishment_order_units": 63335,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-27",
@@ -231,7 +248,8 @@
     "recommended_consensus_units": 211786,
     "recommended_replenishment_order_units": 35609,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R029EB-28",
@@ -244,7 +262,8 @@
     "recommended_consensus_units": 632076,
     "recommended_replenishment_order_units": 126004,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R0312E-29",
@@ -257,7 +276,8 @@
     "recommended_consensus_units": 520103,
     "recommended_replenishment_order_units": 52161,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R04A0E-30",
@@ -270,7 +290,8 @@
     "recommended_consensus_units": 695837,
     "recommended_replenishment_order_units": 82740,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R056C162",
@@ -283,7 +304,8 @@
     "recommended_consensus_units": 324147,
     "recommended_replenishment_order_units": 49170,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R06F4D-32",
@@ -296,7 +318,8 @@
     "recommended_consensus_units": 537662,
     "recommended_replenishment_order_units": 68714,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R078B173",
@@ -309,7 +332,8 @@
     "recommended_consensus_units": 177932,
     "recommended_replenishment_order_units": 31016,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-34",
@@ -322,7 +346,8 @@
     "recommended_consensus_units": 471589,
     "recommended_replenishment_order_units": 72103,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-35",
@@ -335,7 +360,8 @@
     "recommended_consensus_units": 251381,
     "recommended_replenishment_order_units": 36873,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R029EB-36",
@@ -348,7 +374,8 @@
     "recommended_consensus_units": 804218,
     "recommended_replenishment_order_units": 124259,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R0312E-37",
@@ -361,7 +388,8 @@
     "recommended_consensus_units": 287767,
     "recommended_replenishment_order_units": 36658,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "High consensus alignment with confirmed flyer circular."
+    "rationale": "High consensus alignment with confirmed flyer circular.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R04A0E-38",
@@ -374,7 +402,8 @@
     "recommended_consensus_units": 316969,
     "recommended_replenishment_order_units": 42616,
     "target_dc": "DC-CHICAGO-MIDWEST",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R056C218",
@@ -387,7 +416,8 @@
     "recommended_consensus_units": 100622,
     "recommended_replenishment_order_units": 14559,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-CYM-R06F4D-40",
@@ -400,7 +430,8 @@
     "recommended_consensus_units": 521851,
     "recommended_replenishment_order_units": 71873,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "packet_id": "CPFR-PKT-202611-SMT-R078B229",
@@ -413,6 +444,727 @@
     "recommended_consensus_units": 180810,
     "recommended_replenishment_order_units": 30825,
     "target_dc": "DC-DALLAS-CENTRAL",
-    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity."
+    "rationale": "Retailer forecast reflects unadjusted bullwhip order swing; harmonized consensus aligns with actual POS scan velocity.",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "packet_id": "CPFR-AUTO-101",
+    "retailer": "Cymbal Flagship Metro Dealership Group",
+    "sku_id": "SKU-AUTO-EVB400-01",
+    "retailer_forecast_units": 580717,
+    "manufacturer_unconstrained_units": 573977,
+    "variance_gap_units": 93904,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 627212,
+    "recommended_replenishment_order_units": 104530,
+    "target_dc": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-102",
+    "retailer": "Cymbal Core Regional Auto Dealers (North)",
+    "sku_id": "SKU-AUTO-ECU910-02",
+    "retailer_forecast_units": 281971,
+    "manufacturer_unconstrained_units": 218084,
+    "variance_gap_units": 8016,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 271975,
+    "recommended_replenishment_order_units": 39694,
+    "target_dc": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-103",
+    "retailer": "Cymbal Commercial Fleet Leasing Network",
+    "sku_id": "SKU-AUTO-WHR205-03",
+    "retailer_forecast_units": 920266,
+    "manufacturer_unconstrained_units": 501180,
+    "variance_gap_units": 96410,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 639827,
+    "recommended_replenishment_order_units": 138030,
+    "target_dc": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-104",
+    "retailer": "Cymbal Certified Genuine Spares Distributors",
+    "sku_id": "SKU-AUTO-PWT330-04",
+    "retailer_forecast_units": 264798,
+    "manufacturer_unconstrained_units": 259663,
+    "variance_gap_units": 12214,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 277935,
+    "recommended_replenishment_order_units": 32861,
+    "target_dc": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-105",
+    "retailer": "Cymbal Flagship Metro Dealership Group",
+    "sku_id": "SKU-AUTO-STP118-05",
+    "retailer_forecast_units": 800883,
+    "manufacturer_unconstrained_units": 454930,
+    "variance_gap_units": 96373,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 576027,
+    "recommended_replenishment_order_units": 108921,
+    "target_dc": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-106",
+    "retailer": "Cymbal Core Regional Auto Dealers (North)",
+    "sku_id": "SKU-AUTO-BRK412-06",
+    "retailer_forecast_units": 240406,
+    "manufacturer_unconstrained_units": 187518,
+    "variance_gap_units": 11235,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 245929,
+    "recommended_replenishment_order_units": 45494,
+    "target_dc": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-107",
+    "retailer": "Cymbal Commercial Fleet Leasing Network",
+    "sku_id": "SKU-AUTO-EVB400-07",
+    "retailer_forecast_units": 841154,
+    "manufacturer_unconstrained_units": 634014,
+    "variance_gap_units": 85566,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 788630,
+    "recommended_replenishment_order_units": 72248,
+    "target_dc": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-108",
+    "retailer": "Cymbal Certified Genuine Spares Distributors",
+    "sku_id": "SKU-AUTO-ECU910-08",
+    "retailer_forecast_units": 334666,
+    "manufacturer_unconstrained_units": 333136,
+    "variance_gap_units": 9819,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 221722,
+    "recommended_replenishment_order_units": 43144,
+    "target_dc": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-109",
+    "retailer": "Cymbal Flagship Metro Dealership Group",
+    "sku_id": "SKU-AUTO-WHR205-09",
+    "retailer_forecast_units": 430963,
+    "manufacturer_unconstrained_units": 351245,
+    "variance_gap_units": 65683,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 427545,
+    "recommended_replenishment_order_units": 86587,
+    "target_dc": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-110",
+    "retailer": "Cymbal Core Regional Auto Dealers (North)",
+    "sku_id": "SKU-AUTO-PWT330-10",
+    "retailer_forecast_units": 507764,
+    "manufacturer_unconstrained_units": 435545,
+    "variance_gap_units": 14057,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 496934,
+    "recommended_replenishment_order_units": 43953,
+    "target_dc": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-111",
+    "retailer": "Cymbal Commercial Fleet Leasing Network",
+    "sku_id": "SKU-AUTO-STP118-11",
+    "retailer_forecast_units": 1008997,
+    "manufacturer_unconstrained_units": 637995,
+    "variance_gap_units": 97898,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 694821,
+    "recommended_replenishment_order_units": 127545,
+    "target_dc": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-AUTO-112",
+    "retailer": "Cymbal Certified Genuine Spares Distributors",
+    "sku_id": "SKU-AUTO-BRK412-12",
+    "retailer_forecast_units": 232676,
+    "manufacturer_unconstrained_units": 238950,
+    "variance_gap_units": 7264,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 198344,
+    "recommended_replenishment_order_units": 33112,
+    "target_dc": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "rationale": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "packet_id": "CPFR-MFG-101",
+    "retailer": "National Highway & Metro Infra Contractors",
+    "sku_id": "SKU-MFG-OPC53-01",
+    "retailer_forecast_units": 310348,
+    "manufacturer_unconstrained_units": 209675,
+    "variance_gap_units": 57413,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 444354,
+    "recommended_replenishment_order_units": 68206,
+    "target_dc": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-102",
+    "retailer": "Regional Industrial Dealer & Stockist Network",
+    "sku_id": "SKU-MFG-ALC6061-02",
+    "retailer_forecast_units": 138414,
+    "manufacturer_unconstrained_units": 208092,
+    "variance_gap_units": 7876,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 149484,
+    "recommended_replenishment_order_units": 23640,
+    "target_dc": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-103",
+    "retailer": "Global Heavy Equipment OEMs",
+    "sku_id": "SKU-MFG-STL420-03",
+    "retailer_forecast_units": 456586,
+    "manufacturer_unconstrained_units": 540951,
+    "variance_gap_units": 71355,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 628280,
+    "recommended_replenishment_order_units": 62446,
+    "target_dc": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-104",
+    "retailer": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "sku_id": "SKU-MFG-TRB880-04",
+    "retailer_forecast_units": 222065,
+    "manufacturer_unconstrained_units": 129357,
+    "variance_gap_units": 6226,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 158447,
+    "recommended_replenishment_order_units": 17919,
+    "target_dc": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-105",
+    "retailer": "National Highway & Metro Infra Contractors",
+    "sku_id": "SKU-MFG-PET105-05",
+    "retailer_forecast_units": 350615,
+    "manufacturer_unconstrained_units": 368252,
+    "variance_gap_units": 48499,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 314169,
+    "recommended_replenishment_order_units": 74649,
+    "target_dc": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-106",
+    "retailer": "Regional Industrial Dealer & Stockist Network",
+    "sku_id": "SKU-MFG-COP999-06",
+    "retailer_forecast_units": 197967,
+    "manufacturer_unconstrained_units": 271350,
+    "variance_gap_units": 9631,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 211041,
+    "recommended_replenishment_order_units": 35311,
+    "target_dc": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-107",
+    "retailer": "Global Heavy Equipment OEMs",
+    "sku_id": "SKU-MFG-OPC53-07",
+    "retailer_forecast_units": 666739,
+    "manufacturer_unconstrained_units": 393007,
+    "variance_gap_units": 90956,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 726356,
+    "recommended_replenishment_order_units": 136150,
+    "target_dc": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-108",
+    "retailer": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "sku_id": "SKU-MFG-ALC6061-08",
+    "retailer_forecast_units": 363348,
+    "manufacturer_unconstrained_units": 498806,
+    "variance_gap_units": 15604,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 542988,
+    "recommended_replenishment_order_units": 55902,
+    "target_dc": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-109",
+    "retailer": "National Highway & Metro Infra Contractors",
+    "sku_id": "SKU-MFG-STL420-09",
+    "retailer_forecast_units": 698446,
+    "manufacturer_unconstrained_units": 310553,
+    "variance_gap_units": 74225,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 778809,
+    "recommended_replenishment_order_units": 64974,
+    "target_dc": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-110",
+    "retailer": "Regional Industrial Dealer & Stockist Network",
+    "sku_id": "SKU-MFG-TRB880-10",
+    "retailer_forecast_units": 429624,
+    "manufacturer_unconstrained_units": 306506,
+    "variance_gap_units": 17753,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 278507,
+    "recommended_replenishment_order_units": 38742,
+    "target_dc": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-111",
+    "retailer": "Global Heavy Equipment OEMs",
+    "sku_id": "SKU-MFG-PET105-11",
+    "retailer_forecast_units": 497523,
+    "manufacturer_unconstrained_units": 610429,
+    "variance_gap_units": 75312,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 580245,
+    "recommended_replenishment_order_units": 60581,
+    "target_dc": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-MFG-112",
+    "retailer": "Ready-Mix Concrete (RMC) Commercial Plants",
+    "sku_id": "SKU-MFG-COP999-12",
+    "retailer_forecast_units": 333823,
+    "manufacturer_unconstrained_units": 265676,
+    "variance_gap_units": 7669,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 165797,
+    "recommended_replenishment_order_units": 26785,
+    "target_dc": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "rationale": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-101",
+    "retailer": "National Tertiary Hospital Consortium",
+    "sku_id": "SKU-BIO-MAB200-01",
+    "retailer_forecast_units": 662120,
+    "manufacturer_unconstrained_units": 478489,
+    "variance_gap_units": 53155,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 509146,
+    "recommended_replenishment_order_units": 79146,
+    "target_dc": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-102",
+    "retailer": "Regional Specialty Pharmacy & Infusion Chains",
+    "sku_id": "SKU-BIO-VAC450-02",
+    "retailer_forecast_units": 291847,
+    "manufacturer_unconstrained_units": 249605,
+    "variance_gap_units": 8319,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 273171,
+    "recommended_replenishment_order_units": 33174,
+    "target_dc": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-103",
+    "retailer": "Government Public Health Immunization Tenders",
+    "sku_id": "SKU-BIO-API710-03",
+    "retailer_forecast_units": 1112774,
+    "manufacturer_unconstrained_units": 409273,
+    "variance_gap_units": 105822,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 769540,
+    "recommended_replenishment_order_units": 117206,
+    "target_dc": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-104",
+    "retailer": "Global Clinical Trial Investigator Sites",
+    "sku_id": "SKU-BIO-INS320-04",
+    "retailer_forecast_units": 282829,
+    "manufacturer_unconstrained_units": 232515,
+    "variance_gap_units": 8127,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 233195,
+    "recommended_replenishment_order_units": 35561,
+    "target_dc": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-105",
+    "retailer": "National Tertiary Hospital Consortium",
+    "sku_id": "SKU-BIO-OSD515-05",
+    "retailer_forecast_units": 325650,
+    "manufacturer_unconstrained_units": 158540,
+    "variance_gap_units": 45864,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 261740,
+    "recommended_replenishment_order_units": 44772,
+    "target_dc": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-106",
+    "retailer": "Regional Specialty Pharmacy & Infusion Chains",
+    "sku_id": "SKU-BIO-DIAG88-06",
+    "retailer_forecast_units": 118967,
+    "manufacturer_unconstrained_units": 114841,
+    "variance_gap_units": 5266,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 106378,
+    "recommended_replenishment_order_units": 17083,
+    "target_dc": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-107",
+    "retailer": "Government Public Health Immunization Tenders",
+    "sku_id": "SKU-BIO-MAB200-07",
+    "retailer_forecast_units": 641675,
+    "manufacturer_unconstrained_units": 537700,
+    "variance_gap_units": 62458,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 514733,
+    "recommended_replenishment_order_units": 63999,
+    "target_dc": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-108",
+    "retailer": "Global Clinical Trial Investigator Sites",
+    "sku_id": "SKU-BIO-VAC450-08",
+    "retailer_forecast_units": 211218,
+    "manufacturer_unconstrained_units": 146340,
+    "variance_gap_units": 7917,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 150817,
+    "recommended_replenishment_order_units": 24532,
+    "target_dc": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-109",
+    "retailer": "National Tertiary Hospital Consortium",
+    "sku_id": "SKU-BIO-API710-09",
+    "retailer_forecast_units": 489056,
+    "manufacturer_unconstrained_units": 634565,
+    "variance_gap_units": 72538,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 584594,
+    "recommended_replenishment_order_units": 89273,
+    "target_dc": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-110",
+    "retailer": "Regional Specialty Pharmacy & Infusion Chains",
+    "sku_id": "SKU-BIO-INS320-10",
+    "retailer_forecast_units": 330019,
+    "manufacturer_unconstrained_units": 279266,
+    "variance_gap_units": 8922,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 247533,
+    "recommended_replenishment_order_units": 44644,
+    "target_dc": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-111",
+    "retailer": "Government Public Health Immunization Tenders",
+    "sku_id": "SKU-BIO-OSD515-11",
+    "retailer_forecast_units": 653945,
+    "manufacturer_unconstrained_units": 542252,
+    "variance_gap_units": 94677,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 774445,
+    "recommended_replenishment_order_units": 107882,
+    "target_dc": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-PHARMA-112",
+    "retailer": "Global Clinical Trial Investigator Sites",
+    "sku_id": "SKU-BIO-DIAG88-12",
+    "retailer_forecast_units": 362480,
+    "manufacturer_unconstrained_units": 257121,
+    "variance_gap_units": 11532,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 289557,
+    "recommended_replenishment_order_units": 31239,
+    "target_dc": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "rationale": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "packet_id": "CPFR-TECH-101",
+    "retailer": "Hyperscale Regional Data Center Campuses",
+    "sku_id": "SKU-TECH-GPU800-01",
+    "retailer_forecast_units": 546933,
+    "manufacturer_unconstrained_units": 508304,
+    "variance_gap_units": 85691,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 704903,
+    "recommended_replenishment_order_units": 104793,
+    "target_dc": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-102",
+    "retailer": "Global Enterprise IT Infrastructure Accounts",
+    "sku_id": "SKU-TECH-OPT400-02",
+    "retailer_forecast_units": 184286,
+    "manufacturer_unconstrained_units": 206055,
+    "variance_gap_units": 11414,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 178164,
+    "recommended_replenishment_order_units": 34937,
+    "target_dc": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-103",
+    "retailer": "Same-Day Omnichannel Marketplace Shoppers",
+    "sku_id": "SKU-TECH-SSD15T-03",
+    "retailer_forecast_units": 620186,
+    "manufacturer_unconstrained_units": 768555,
+    "variance_gap_units": 100227,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 522747,
+    "recommended_replenishment_order_units": 87054,
+    "target_dc": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-104",
+    "retailer": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "sku_id": "SKU-TECH-PSU3K-04",
+    "retailer_forecast_units": 347421,
+    "manufacturer_unconstrained_units": 277460,
+    "variance_gap_units": 8787,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 201335,
+    "recommended_replenishment_order_units": 32672,
+    "target_dc": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-105",
+    "retailer": "Hyperscale Regional Data Center Campuses",
+    "sku_id": "SKU-ECOM-FAST1-05",
+    "retailer_forecast_units": 455679,
+    "manufacturer_unconstrained_units": 405764,
+    "variance_gap_units": 70856,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 323166,
+    "recommended_replenishment_order_units": 68733,
+    "target_dc": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-106",
+    "retailer": "Global Enterprise IT Infrastructure Accounts",
+    "sku_id": "SKU-QCOM-FRESH-06",
+    "retailer_forecast_units": 534255,
+    "manufacturer_unconstrained_units": 308353,
+    "variance_gap_units": 12638,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 506357,
+    "recommended_replenishment_order_units": 62659,
+    "target_dc": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-107",
+    "retailer": "Same-Day Omnichannel Marketplace Shoppers",
+    "sku_id": "SKU-TECH-GPU800-07",
+    "retailer_forecast_units": 1183507,
+    "manufacturer_unconstrained_units": 628453,
+    "variance_gap_units": 95830,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 1079116,
+    "recommended_replenishment_order_units": 148876,
+    "target_dc": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-108",
+    "retailer": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "sku_id": "SKU-TECH-OPT400-08",
+    "retailer_forecast_units": 201570,
+    "manufacturer_unconstrained_units": 232981,
+    "variance_gap_units": 9136,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 280620,
+    "recommended_replenishment_order_units": 23008,
+    "target_dc": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-109",
+    "retailer": "Hyperscale Regional Data Center Campuses",
+    "sku_id": "SKU-TECH-SSD15T-09",
+    "retailer_forecast_units": 463945,
+    "manufacturer_unconstrained_units": 283197,
+    "variance_gap_units": 52490,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 430765,
+    "recommended_replenishment_order_units": 62208,
+    "target_dc": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-110",
+    "retailer": "Global Enterprise IT Infrastructure Accounts",
+    "sku_id": "SKU-TECH-PSU3K-10",
+    "retailer_forecast_units": 183562,
+    "manufacturer_unconstrained_units": 160922,
+    "variance_gap_units": 10118,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 145916,
+    "recommended_replenishment_order_units": 26131,
+    "target_dc": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-111",
+    "retailer": "Same-Day Omnichannel Marketplace Shoppers",
+    "sku_id": "SKU-ECOM-FAST1-11",
+    "retailer_forecast_units": 483905,
+    "manufacturer_unconstrained_units": 468106,
+    "variance_gap_units": 68783,
+    "reconciliation_status": "ALIGNED_CONSENSUS",
+    "recommended_consensus_units": 581754,
+    "recommended_replenishment_order_units": 50788,
+    "target_dc": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "packet_id": "CPFR-TECH-112",
+    "retailer": "10-Minute Hyperlocal Urban Micro-Fulfillment Zones",
+    "sku_id": "SKU-QCOM-FRESH-12",
+    "retailer_forecast_units": 215210,
+    "manufacturer_unconstrained_units": 157455,
+    "variance_gap_units": 5278,
+    "reconciliation_status": "DIVERGENT_EXCEPTION",
+    "recommended_consensus_units": 148162,
+    "recommended_replenishment_order_units": 21745,
+    "target_dc": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "rationale": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

@@ -4,223 +4,687 @@
     "osd_id": "OSD-901",
     "gross_loss_usd": 2422.5,
     "recoverable_carmack_usd": 2422.5,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-102",
     "osd_id": "OSD-902",
     "gross_loss_usd": 5580.0,
     "recoverable_carmack_usd": 4860.0,
-    "claim_decision": "FILE_LTL_CAPPED_CLAIM"
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-103",
     "osd_id": "OSD-903",
     "gross_loss_usd": 15120.0,
     "recoverable_carmack_usd": 15120.0,
-    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM"
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-104",
     "osd_id": "OSD-904",
     "gross_loss_usd": 4110.0,
     "recoverable_carmack_usd": 4110.0,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-105",
     "osd_id": "OSD-905",
     "gross_loss_usd": 3532.8,
     "recoverable_carmack_usd": 3532.8,
-    "claim_decision": "FILE_WET_TRAILER_CLAIM"
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-106",
     "osd_id": "OSD-906",
     "gross_loss_usd": 4440.0,
     "recoverable_carmack_usd": 3980.0,
-    "claim_decision": "FILE_MONTREAL_SDR_CLAIM"
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-107",
     "osd_id": "OSD-907",
     "gross_loss_usd": 1764.0,
     "recoverable_carmack_usd": 0.0,
-    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC"
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-108",
     "osd_id": "OSD-908",
     "gross_loss_usd": 1710.0,
     "recoverable_carmack_usd": 1710.0,
-    "claim_decision": "FILE_BROKEN_SEAL_CLAIM"
+    "claim_decision": "FILE_BROKEN_SEAL_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-167",
     "osd_id": "OSD-967",
     "gross_loss_usd": 2386.86,
     "recoverable_carmack_usd": 2314.76,
-    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM"
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-175",
     "osd_id": "OSD-975",
     "gross_loss_usd": 6450.06,
     "recoverable_carmack_usd": 4600.65,
-    "claim_decision": "FILE_WET_TRAILER_CLAIM"
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-183",
     "osd_id": "OSD-983",
     "gross_loss_usd": 11617.03,
     "recoverable_carmack_usd": 16371.47,
-    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM"
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-191",
     "osd_id": "OSD-991",
     "gross_loss_usd": 3345.89,
     "recoverable_carmack_usd": 3112.23,
-    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC"
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-199",
     "osd_id": "OSD-999",
     "gross_loss_usd": 1846.31,
     "recoverable_carmack_usd": 2090.96,
-    "claim_decision": "FILE_WET_TRAILER_CLAIM"
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-207",
     "osd_id": "OSD-1007",
     "gross_loss_usd": 1710.36,
     "recoverable_carmack_usd": 1500.42,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-215",
     "osd_id": "OSD-1015",
     "gross_loss_usd": 1798.77,
     "recoverable_carmack_usd": 0.1,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-223",
     "osd_id": "OSD-1023",
     "gross_loss_usd": 2075.74,
     "recoverable_carmack_usd": 1661.27,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-223",
     "osd_id": "OSD-1023",
     "gross_loss_usd": 1231.93,
     "recoverable_carmack_usd": 991.87,
-    "claim_decision": "FILE_MONTREAL_SDR_CLAIM"
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-231",
     "osd_id": "OSD-1031",
     "gross_loss_usd": 5329.31,
     "recoverable_carmack_usd": 5035.34,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-239",
     "osd_id": "OSD-1039",
     "gross_loss_usd": 19284.49,
     "recoverable_carmack_usd": 18734.99,
-    "claim_decision": "FILE_BROKEN_SEAL_CLAIM"
+    "claim_decision": "FILE_BROKEN_SEAL_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-247",
     "osd_id": "OSD-1047",
     "gross_loss_usd": 4282.58,
     "recoverable_carmack_usd": 4555.48,
-    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC"
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-255",
     "osd_id": "OSD-1055",
     "gross_loss_usd": 2367.58,
     "recoverable_carmack_usd": 2527.83,
-    "claim_decision": "FILE_MONTREAL_SDR_CLAIM"
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-263",
     "osd_id": "OSD-1063",
     "gross_loss_usd": 1710.36,
     "recoverable_carmack_usd": 1676.19,
-    "claim_decision": "FILE_LTL_CAPPED_CLAIM"
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-271",
     "osd_id": "OSD-1071",
     "gross_loss_usd": 1275.9,
     "recoverable_carmack_usd": 0.1,
-    "claim_decision": "FILE_LTL_CAPPED_CLAIM"
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-279",
     "osd_id": "OSD-1079",
     "gross_loss_usd": 1372.66,
     "recoverable_carmack_usd": 1393.34,
-    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM"
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-279",
     "osd_id": "OSD-1079",
     "gross_loss_usd": 1904.24,
     "recoverable_carmack_usd": 1652.63,
-    "claim_decision": "FILE_WET_TRAILER_CLAIM"
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-287",
     "osd_id": "OSD-1087",
     "gross_loss_usd": 4599.11,
     "recoverable_carmack_usd": 3958.63,
-    "claim_decision": "FILE_MONTREAL_SDR_CLAIM"
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-295",
     "osd_id": "OSD-1095",
     "gross_loss_usd": 9635.38,
     "recoverable_carmack_usd": 12537.56,
-    "claim_decision": "FILE_LTL_CAPPED_CLAIM"
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-303",
     "osd_id": "OSD-1103",
     "gross_loss_usd": 3236.74,
     "recoverable_carmack_usd": 3433.79,
-    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM"
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-311",
     "osd_id": "OSD-1111",
     "gross_loss_usd": 1547.0,
     "recoverable_carmack_usd": 1581.75,
-    "claim_decision": "FILE_MONTREAL_SDR_CLAIM"
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-319",
     "osd_id": "OSD-1119",
     "gross_loss_usd": 1694.62,
     "recoverable_carmack_usd": 1602.98,
-    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM"
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-327",
     "osd_id": "OSD-1127",
     "gross_loss_usd": 759.8,
     "recoverable_carmack_usd": 0.1,
-    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC"
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "claim_id": "CLM-OSD-335",
     "osd_id": "OSD-1135",
     "gross_loss_usd": 2409.28,
     "recoverable_carmack_usd": 2203.0,
-    "claim_decision": "FILE_LTL_CAPPED_CLAIM"
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "claim_id": "CLM-AUTO-101",
+    "osd_id": "OSD-AUTO-101",
+    "gross_loss_usd": 2379.77,
+    "recoverable_carmack_usd": 2258.55,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-102",
+    "osd_id": "OSD-AUTO-102",
+    "gross_loss_usd": 4712.2,
+    "recoverable_carmack_usd": 4464.59,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-103",
+    "osd_id": "OSD-AUTO-103",
+    "gross_loss_usd": 17259.18,
+    "recoverable_carmack_usd": 12812.08,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-104",
+    "osd_id": "OSD-AUTO-104",
+    "gross_loss_usd": 3710.51,
+    "recoverable_carmack_usd": 3969.44,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-105",
+    "osd_id": "OSD-AUTO-105",
+    "gross_loss_usd": 3297.52,
+    "recoverable_carmack_usd": 3729.93,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-106",
+    "osd_id": "OSD-AUTO-106",
+    "gross_loss_usd": 4908.33,
+    "recoverable_carmack_usd": 4300.95,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-107",
+    "osd_id": "OSD-AUTO-107",
+    "gross_loss_usd": 1855.45,
+    "recoverable_carmack_usd": 0.01,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-108",
+    "osd_id": "OSD-AUTO-108",
+    "gross_loss_usd": 1420.05,
+    "recoverable_carmack_usd": 1658.29,
+    "claim_decision": "FILE_BROKEN_SEAL_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-109",
+    "osd_id": "OSD-AUTO-109",
+    "gross_loss_usd": 2658.39,
+    "recoverable_carmack_usd": 1956.44,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-110",
+    "osd_id": "OSD-AUTO-110",
+    "gross_loss_usd": 6614.92,
+    "recoverable_carmack_usd": 4029.25,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-111",
+    "osd_id": "OSD-AUTO-111",
+    "gross_loss_usd": 11177.91,
+    "recoverable_carmack_usd": 19235.82,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-AUTO-112",
+    "osd_id": "OSD-AUTO-112",
+    "gross_loss_usd": 3694.0,
+    "recoverable_carmack_usd": 2945.29,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "claim_id": "CLM-MFG-101",
+    "osd_id": "OSD-MFG-101",
+    "gross_loss_usd": 2076.95,
+    "recoverable_carmack_usd": 2002.89,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-102",
+    "osd_id": "OSD-MFG-102",
+    "gross_loss_usd": 1978.82,
+    "recoverable_carmack_usd": 1584.68,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-103",
+    "osd_id": "OSD-MFG-103",
+    "gross_loss_usd": 2113.48,
+    "recoverable_carmack_usd": 0.09,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-104",
+    "osd_id": "OSD-MFG-104",
+    "gross_loss_usd": 2009.23,
+    "recoverable_carmack_usd": 1672.04,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-105",
+    "osd_id": "OSD-MFG-105",
+    "gross_loss_usd": 1157.42,
+    "recoverable_carmack_usd": 1113.27,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-106",
+    "osd_id": "OSD-MFG-106",
+    "gross_loss_usd": 5807.03,
+    "recoverable_carmack_usd": 4765.24,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-107",
+    "osd_id": "OSD-MFG-107",
+    "gross_loss_usd": 19222.01,
+    "recoverable_carmack_usd": 15531.31,
+    "claim_decision": "FILE_BROKEN_SEAL_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-108",
+    "osd_id": "OSD-MFG-108",
+    "gross_loss_usd": 4467.59,
+    "recoverable_carmack_usd": 3945.41,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-109",
+    "osd_id": "OSD-MFG-109",
+    "gross_loss_usd": 2073.53,
+    "recoverable_carmack_usd": 2290.32,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-110",
+    "osd_id": "OSD-MFG-110",
+    "gross_loss_usd": 1885.23,
+    "recoverable_carmack_usd": 1640.59,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-111",
+    "osd_id": "OSD-MFG-111",
+    "gross_loss_usd": 1112.38,
+    "recoverable_carmack_usd": 0.1,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-MFG-112",
+    "osd_id": "OSD-MFG-112",
+    "gross_loss_usd": 1238.74,
+    "recoverable_carmack_usd": 1515.23,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "claim_id": "CLM-PHARMA-101",
+    "osd_id": "OSD-PHARMA-101",
+    "gross_loss_usd": 1926.86,
+    "recoverable_carmack_usd": 1637.16,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-102",
+    "osd_id": "OSD-PHARMA-102",
+    "gross_loss_usd": 4719.97,
+    "recoverable_carmack_usd": 4196.62,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-103",
+    "osd_id": "OSD-PHARMA-103",
+    "gross_loss_usd": 9156.69,
+    "recoverable_carmack_usd": 11436.26,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-104",
+    "osd_id": "OSD-PHARMA-104",
+    "gross_loss_usd": 2658.79,
+    "recoverable_carmack_usd": 3238.48,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-105",
+    "osd_id": "OSD-PHARMA-105",
+    "gross_loss_usd": 1291.37,
+    "recoverable_carmack_usd": 1666.03,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-106",
+    "osd_id": "OSD-PHARMA-106",
+    "gross_loss_usd": 1781.86,
+    "recoverable_carmack_usd": 1746.67,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-107",
+    "osd_id": "OSD-PHARMA-107",
+    "gross_loss_usd": 780.59,
+    "recoverable_carmack_usd": 0.08,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-108",
+    "osd_id": "OSD-PHARMA-108",
+    "gross_loss_usd": 2417.09,
+    "recoverable_carmack_usd": 1964.28,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-109",
+    "osd_id": "OSD-PHARMA-109",
+    "gross_loss_usd": 2843.72,
+    "recoverable_carmack_usd": 2210.58,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-110",
+    "osd_id": "OSD-PHARMA-110",
+    "gross_loss_usd": 5831.1,
+    "recoverable_carmack_usd": 4420.85,
+    "claim_decision": "FILE_LTL_CAPPED_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-111",
+    "osd_id": "OSD-PHARMA-111",
+    "gross_loss_usd": 15696.98,
+    "recoverable_carmack_usd": 14009.59,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-PHARMA-112",
+    "osd_id": "OSD-PHARMA-112",
+    "gross_loss_usd": 4068.57,
+    "recoverable_carmack_usd": 4155.87,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "claim_id": "CLM-TECH-101",
+    "osd_id": "OSD-TECH-101",
+    "gross_loss_usd": 3069.86,
+    "recoverable_carmack_usd": 3637.09,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-102",
+    "osd_id": "OSD-TECH-102",
+    "gross_loss_usd": 3776.66,
+    "recoverable_carmack_usd": 3590.28,
+    "claim_decision": "FILE_MONTREAL_SDR_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-103",
+    "osd_id": "OSD-TECH-103",
+    "gross_loss_usd": 1561.42,
+    "recoverable_carmack_usd": 0.01,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-104",
+    "osd_id": "OSD-TECH-104",
+    "gross_loss_usd": 1645.98,
+    "recoverable_carmack_usd": 1711.23,
+    "claim_decision": "FILE_BROKEN_SEAL_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-105",
+    "osd_id": "OSD-TECH-105",
+    "gross_loss_usd": 2343.04,
+    "recoverable_carmack_usd": 2147.26,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-106",
+    "osd_id": "OSD-TECH-106",
+    "gross_loss_usd": 5514.29,
+    "recoverable_carmack_usd": 4443.31,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-107",
+    "osd_id": "OSD-TECH-107",
+    "gross_loss_usd": 13498.99,
+    "recoverable_carmack_usd": 15510.99,
+    "claim_decision": "FILE_REEFER_SPOILAGE_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-108",
+    "osd_id": "OSD-TECH-108",
+    "gross_loss_usd": 2808.67,
+    "recoverable_carmack_usd": 3208.58,
+    "claim_decision": "INTERNAL_ORIGIN_DC_RECOUNT_SLC",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-109",
+    "osd_id": "OSD-TECH-109",
+    "gross_loss_usd": 1840.99,
+    "recoverable_carmack_usd": 1873.42,
+    "claim_decision": "FILE_WET_TRAILER_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-110",
+    "osd_id": "OSD-TECH-110",
+    "gross_loss_usd": 1888.31,
+    "recoverable_carmack_usd": 1480.97,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-111",
+    "osd_id": "OSD-TECH-111",
+    "gross_loss_usd": 1624.58,
+    "recoverable_carmack_usd": 0.09,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "claim_id": "CLM-TECH-112",
+    "osd_id": "OSD-TECH-112",
+    "gross_loss_usd": 1938.24,
+    "recoverable_carmack_usd": 1403.51,
+    "claim_decision": "FILE_CARRIER_CARMACK_CLAIM",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

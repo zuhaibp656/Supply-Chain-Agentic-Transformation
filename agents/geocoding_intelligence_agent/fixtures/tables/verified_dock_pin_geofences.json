@@ -4,223 +4,687 @@
     "stop_id": "STP-CHI-401",
     "entry_street": "Lower Michigan Service Level Ramp B",
     "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
-    "geofence_radius_m": 15
+    "geofence_radius_m": 15,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-402",
     "stop_id": "STP-DAL-402",
     "entry_street": "Worcola St Rear Truck Court",
     "dock_instructions": "Avoid retail parking lot; punch gate #4482 at Worcola alley.",
-    "geofence_radius_m": 18
+    "geofence_radius_m": 18,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-403",
     "stop_id": "STP-FRA-403",
     "entry_street": "Sandhofstrasse Gate 4 Biologics",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 12
+    "geofence_radius_m": 12,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-404",
     "stop_id": "STP-ATL-404",
     "entry_street": "Spring St NW West Tunnel",
     "dock_instructions": "Check in via intercom Channel 2 before descending dock ramp.",
-    "geofence_radius_m": 15
+    "geofence_radius_m": 15,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-405",
     "stop_id": "STP-MUM-405",
     "entry_street": "Senapati Bapat Service Lane East",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 12
+    "geofence_radius_m": 12,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-406",
     "stop_id": "STP-CHI-406",
     "entry_street": "Clybourn Ave South Apron",
     "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
-    "geofence_radius_m": 20
+    "geofence_radius_m": 20,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-407",
     "stop_id": "STP-STU-407",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
-    "geofence_radius_m": 15
+    "geofence_radius_m": 15,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-408",
     "stop_id": "STP-DAL-408",
     "entry_street": "kingsley Rd Rear Service Drive",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 16
+    "geofence_radius_m": 16,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-467",
     "stop_id": "STP-CHI-467",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
-    "geofence_radius_m": 9
+    "geofence_radius_m": 9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-475",
     "stop_id": "STP-DAL-475",
     "entry_street": "Worcola St Rear Truck Court",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 30
+    "geofence_radius_m": 30,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-483",
     "stop_id": "STP-FRA-483",
     "entry_street": "Worcola St Rear Truck Court",
     "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
-    "geofence_radius_m": 8
+    "geofence_radius_m": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-491",
     "stop_id": "STP-ATL-491",
     "entry_street": "kingsley Rd Rear Service Drive",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 7
+    "geofence_radius_m": 7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-499",
     "stop_id": "STP-MUM-499",
     "entry_street": "Senapati Bapat Service Lane East",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 14
+    "geofence_radius_m": 14,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-507",
     "stop_id": "STP-CHI-507",
     "entry_street": "Clybourn Ave South Apron",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 10
+    "geofence_radius_m": 10,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-515",
     "stop_id": "STP-STU-515",
     "entry_street": "Lower Michigan Service Level Ramp B",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 8
+    "geofence_radius_m": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-523",
     "stop_id": "STP-DAL-523",
     "entry_street": "Sandhofstrasse Gate 4 Biologics",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 8
+    "geofence_radius_m": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-523",
     "stop_id": "STP-CHI-523",
     "entry_street": "Clybourn Ave South Apron",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 18
+    "geofence_radius_m": 18,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-531",
     "stop_id": "STP-DAL-531",
     "entry_street": "Lower Michigan Service Level Ramp B",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 16
+    "geofence_radius_m": 16,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-539",
     "stop_id": "STP-FRA-539",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
-    "geofence_radius_m": 9
+    "geofence_radius_m": 9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-547",
     "stop_id": "STP-ATL-547",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 18
+    "geofence_radius_m": 18,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-555",
     "stop_id": "STP-MUM-555",
     "entry_street": "Lower Michigan Service Level Ramp B",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 9
+    "geofence_radius_m": 9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-563",
     "stop_id": "STP-CHI-563",
     "entry_street": "Senapati Bapat Service Lane East",
     "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
-    "geofence_radius_m": 21
+    "geofence_radius_m": 21,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-571",
     "stop_id": "STP-STU-571",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
-    "geofence_radius_m": 13
+    "geofence_radius_m": 13,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-579",
     "stop_id": "STP-DAL-579",
     "entry_street": "Clybourn Ave South Apron",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 27
+    "geofence_radius_m": 27,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-579",
     "stop_id": "STP-CHI-579",
     "entry_street": "Worcola St Rear Truck Court",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 13
+    "geofence_radius_m": 13,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-587",
     "stop_id": "STP-DAL-587",
     "entry_street": "Lower Michigan Service Level Ramp B",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 30
+    "geofence_radius_m": 30,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-595",
     "stop_id": "STP-FRA-595",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
-    "geofence_radius_m": 8
+    "geofence_radius_m": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-603",
     "stop_id": "STP-ATL-603",
     "entry_street": "Spring St NW West Tunnel",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 6
+    "geofence_radius_m": 6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-611",
     "stop_id": "STP-MUM-611",
     "entry_street": "Sandhofstrasse Gate 4 Biologics",
     "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
-    "geofence_radius_m": 14
+    "geofence_radius_m": 14,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-619",
     "stop_id": "STP-CHI-619",
     "entry_street": "Sandhofstrasse Gate 4 Biologics",
     "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
-    "geofence_radius_m": 17
+    "geofence_radius_m": 17,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-627",
     "stop_id": "STP-STU-627",
     "entry_street": "Mercedesstrasse Tor B7",
     "dock_instructions": "Avoid retail parking lot; punch gate #4482 at Worcola alley.",
-    "geofence_radius_m": 19
+    "geofence_radius_m": 19,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "geofence_id": "GEO-635",
     "stop_id": "STP-DAL-635",
     "entry_street": "Sandhofstrasse Gate 4 Biologics",
     "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
-    "geofence_radius_m": 22
+    "geofence_radius_m": 22,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "geofence_id": "GEO-AUTO-101",
+    "stop_id": "STP-AUTO-101",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
+    "geofence_radius_m": 15,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-102",
+    "stop_id": "STP-AUTO-102",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "Avoid retail parking lot; punch gate #4482 at Worcola alley.",
+    "geofence_radius_m": 20,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-103",
+    "stop_id": "STP-AUTO-103",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 10,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-104",
+    "stop_id": "STP-AUTO-104",
+    "entry_street": "Spring St NW West Tunnel",
+    "dock_instructions": "Check in via intercom Channel 2 before descending dock ramp.",
+    "geofence_radius_m": 13,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-105",
+    "stop_id": "STP-AUTO-105",
+    "entry_street": "Senapati Bapat Service Lane East",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 14,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-106",
+    "stop_id": "STP-AUTO-106",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
+    "geofence_radius_m": 17,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-107",
+    "stop_id": "STP-AUTO-107",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
+    "geofence_radius_m": 14,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-108",
+    "stop_id": "STP-AUTO-108",
+    "entry_street": "kingsley Rd Rear Service Drive",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 17,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-109",
+    "stop_id": "STP-AUTO-109",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
+    "geofence_radius_m": 8,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-110",
+    "stop_id": "STP-AUTO-110",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 33,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-111",
+    "stop_id": "STP-AUTO-111",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
+    "geofence_radius_m": 6,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-AUTO-112",
+    "stop_id": "STP-AUTO-112",
+    "entry_street": "kingsley Rd Rear Service Drive",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 7,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "geofence_id": "GEO-MFG-101",
+    "stop_id": "STP-MFG-101",
+    "entry_street": "Senapati Bapat Service Lane East",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 12,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-102",
+    "stop_id": "STP-MFG-102",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-103",
+    "stop_id": "STP-MFG-103",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-104",
+    "stop_id": "STP-MFG-104",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 8,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-105",
+    "stop_id": "STP-MFG-105",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 16,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-106",
+    "stop_id": "STP-MFG-106",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 13,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-107",
+    "stop_id": "STP-MFG-107",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
+    "geofence_radius_m": 11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-108",
+    "stop_id": "STP-MFG-108",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 19,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-109",
+    "stop_id": "STP-MFG-109",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 8,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-110",
+    "stop_id": "STP-MFG-110",
+    "entry_street": "Senapati Bapat Service Lane East",
+    "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
+    "geofence_radius_m": 20,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-111",
+    "stop_id": "STP-MFG-111",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
+    "geofence_radius_m": 16,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-MFG-112",
+    "stop_id": "STP-MFG-112",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 31,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-101",
+    "stop_id": "STP-PHARMA-101",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 15,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-102",
+    "stop_id": "STP-PHARMA-102",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 35,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-103",
+    "stop_id": "STP-PHARMA-103",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-104",
+    "stop_id": "STP-PHARMA-104",
+    "entry_street": "Spring St NW West Tunnel",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 7,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-105",
+    "stop_id": "STP-PHARMA-105",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
+    "geofence_radius_m": 14,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-106",
+    "stop_id": "STP-PHARMA-106",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 14,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-107",
+    "stop_id": "STP-PHARMA-107",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Avoid retail parking lot; punch gate #4482 at Worcola alley.",
+    "geofence_radius_m": 21,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-108",
+    "stop_id": "STP-PHARMA-108",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 17,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-109",
+    "stop_id": "STP-PHARMA-109",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "Enter Lower Wacker service ramp; max 12ft-6in height; Freight Elevator #3.",
+    "geofence_radius_m": 17,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-110",
+    "stop_id": "STP-PHARMA-110",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "Avoid retail parking lot; punch gate #4482 at Worcola alley.",
+    "geofence_radius_m": 21,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-111",
+    "stop_id": "STP-PHARMA-111",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 11,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-PHARMA-112",
+    "stop_id": "STP-PHARMA-112",
+    "entry_street": "Spring St NW West Tunnel",
+    "dock_instructions": "Check in via intercom Channel 2 before descending dock ramp.",
+    "geofence_radius_m": 15,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "geofence_id": "GEO-TECH-101",
+    "stop_id": "STP-TECH-101",
+    "entry_street": "Senapati Bapat Service Lane East",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-102",
+    "stop_id": "STP-TECH-102",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
+    "geofence_radius_m": 20,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-103",
+    "stop_id": "STP-TECH-103",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
+    "geofence_radius_m": 14,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-104",
+    "stop_id": "STP-TECH-104",
+    "entry_street": "kingsley Rd Rear Service Drive",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 19,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-105",
+    "stop_id": "STP-TECH-105",
+    "entry_street": "Mercedesstrasse Tor B7",
+    "dock_instructions": "Back into Bays 1-3 from south apron; chock wheels immediately.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-106",
+    "stop_id": "STP-TECH-106",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 33,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-107",
+    "stop_id": "STP-TECH-107",
+    "entry_street": "Worcola St Rear Truck Court",
+    "dock_instructions": "RFID transponder lane 2; direct side-curtain unload at Hall 9.",
+    "geofence_radius_m": 8,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-108",
+    "stop_id": "STP-TECH-108",
+    "entry_street": "kingsley Rd Rear Service Drive",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 6,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-109",
+    "stop_id": "STP-TECH-109",
+    "entry_street": "Senapati Bapat Service Lane East",
+    "dock_instructions": "No raised dock; deploy 2,500-lb hydraulic liftgate onto concrete pad.",
+    "geofence_radius_m": 13,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-110",
+    "stop_id": "STP-TECH-110",
+    "entry_street": "Clybourn Ave South Apron",
+    "dock_instructions": "Cold-chain dock bay B2; scan 2D temperature bar code at security.",
+    "geofence_radius_m": 12,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-111",
+    "stop_id": "STP-TECH-111",
+    "entry_street": "Lower Michigan Service Level Ramp B",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "geofence_id": "GEO-TECH-112",
+    "stop_id": "STP-TECH-112",
+    "entry_street": "Sandhofstrasse Gate 4 Biologics",
+    "dock_instructions": "Strict 06:00-10:00 window; hand-truck ramp behind Tower C.",
+    "geofence_radius_m": 9,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

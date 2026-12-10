@@ -4,223 +4,687 @@
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 25.0,
     "max_load_cap_usd": 100000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-LTL",
     "liability_regime": "NMFC_RELEASED_VALUE_CAP",
     "max_liability_per_lb_usd": 15.0,
     "max_load_cap_usd": 50000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-CRYOEXP-REEFER",
     "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
     "max_liability_per_lb_usd": 35.0,
     "max_load_cap_usd": 150000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-BNSF-RAIL",
     "liability_regime": "MITA_INTERMODAL_CIRCULAR",
     "max_liability_per_lb_usd": 20.0,
     "max_load_cap_usd": 100000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-LH-AIRCARGO",
     "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
     "max_liability_per_lb_usd": 16.5,
     "max_load_cap_usd": 250000.0,
-    "concealed_notice_days": 14
+    "concealed_notice_days": 14,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-MAERSK-OCEAN",
     "liability_regime": "COGSA_500_PER_PACKAGE",
     "max_liability_per_lb_usd": 10.0,
     "max_load_cap_usd": 100000.0,
-    "concealed_notice_days": 3
+    "concealed_notice_days": 3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-DEDICATED",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 25.0,
     "max_load_cap_usd": 100000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-EXPEDITE",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 25.0,
     "max_load_cap_usd": 75000.0,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-FTL-18",
     "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
     "max_liability_per_lb_usd": 27.39,
     "max_load_cap_usd": 123111.86,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-LTL-19",
     "liability_regime": "NMFC_RELEASED_VALUE_CAP",
     "max_liability_per_lb_usd": 24.38,
     "max_load_cap_usd": 80580.88,
-    "concealed_notice_days": 8
+    "concealed_notice_days": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-CRYOEXP-REEFER-20",
     "liability_regime": "NMFC_RELEASED_VALUE_CAP",
     "max_liability_per_lb_usd": 54.37,
     "max_load_cap_usd": 246808.77,
-    "concealed_notice_days": 6
+    "concealed_notice_days": 6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-BNSF-RAIL-21",
     "liability_regime": "MITA_INTERMODAL_CIRCULAR",
     "max_liability_per_lb_usd": 33.95,
     "max_load_cap_usd": 124029.59,
-    "concealed_notice_days": 6
+    "concealed_notice_days": 6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-LH-AIRCARGO-22",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 7.46,
     "max_load_cap_usd": 122297.59,
-    "concealed_notice_days": 6
+    "concealed_notice_days": 6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-MAERSK-OCEAN-23",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 11.57,
     "max_load_cap_usd": 109346.79,
-    "concealed_notice_days": 4
+    "concealed_notice_days": 4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-DEDICATED-24",
     "liability_regime": "COGSA_500_PER_PACKAGE",
     "max_liability_per_lb_usd": 25.62,
     "max_load_cap_usd": 103121.57,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-EXPEDITE-25",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 15.55,
     "max_load_cap_usd": 39143.9,
-    "concealed_notice_days": 3
+    "concealed_notice_days": 3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-FTL-26",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 38.71,
     "max_load_cap_usd": 142254.53,
-    "concealed_notice_days": 8
+    "concealed_notice_days": 8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-LTL-27",
     "liability_regime": "NMFC_RELEASED_VALUE_CAP",
     "max_liability_per_lb_usd": 12.62,
     "max_load_cap_usd": 32090.28,
-    "concealed_notice_days": 4
+    "concealed_notice_days": 4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-CRYOEXP-REEFER-28",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 42.62,
     "max_load_cap_usd": 164441.18,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-BNSF-RAIL-29",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 9.84,
     "max_load_cap_usd": 64025.88,
-    "concealed_notice_days": 3
+    "concealed_notice_days": 3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-LH-AIRCARGO-30",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 11.77,
     "max_load_cap_usd": 184629.63,
-    "concealed_notice_days": 10
+    "concealed_notice_days": 10,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-MAERSK-OCEAN-31",
     "liability_regime": "COGSA_500_PER_PACKAGE",
     "max_liability_per_lb_usd": 11.61,
     "max_load_cap_usd": 90537.36,
-    "concealed_notice_days": 4
+    "concealed_notice_days": 4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-DEDICATED-32",
     "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
     "max_liability_per_lb_usd": 41.65,
     "max_load_cap_usd": 136315.22,
-    "concealed_notice_days": 7
+    "concealed_notice_days": 7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-EXPEDITE-33",
     "liability_regime": "COGSA_500_PER_PACKAGE",
     "max_liability_per_lb_usd": 27.28,
     "max_load_cap_usd": 83691.76,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-FTL-34",
     "liability_regime": "MITA_INTERMODAL_CIRCULAR",
     "max_liability_per_lb_usd": 14.93,
     "max_load_cap_usd": 67232.96,
-    "concealed_notice_days": 2
+    "concealed_notice_days": 2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-LTL-35",
     "liability_regime": "NMFC_RELEASED_VALUE_CAP",
     "max_liability_per_lb_usd": 16.44,
     "max_load_cap_usd": 47244.34,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-CRYOEXP-REEFER-36",
     "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
     "max_liability_per_lb_usd": 31.02,
     "max_load_cap_usd": 133167.26,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-BNSF-RAIL-37",
     "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
     "max_liability_per_lb_usd": 30.35,
     "max_load_cap_usd": 160957.41,
-    "concealed_notice_days": 7
+    "concealed_notice_days": 7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-LH-AIRCARGO-38",
     "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
     "max_liability_per_lb_usd": 25.82,
     "max_load_cap_usd": 337017.82,
-    "concealed_notice_days": 23
+    "concealed_notice_days": 23,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-MAERSK-OCEAN-39",
     "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
     "max_liability_per_lb_usd": 9.91,
     "max_load_cap_usd": 101145.3,
-    "concealed_notice_days": 2
+    "concealed_notice_days": 2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-JBHT-DEDICATED-40",
     "liability_regime": "COGSA_500_PER_PACKAGE",
     "max_liability_per_lb_usd": 24.57,
     "max_load_cap_usd": 118927.78,
-    "concealed_notice_days": 5
+    "concealed_notice_days": 5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "carrier_id": "CAR-XPO-EXPEDITE-41",
     "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
     "max_liability_per_lb_usd": 12.0,
     "max_load_cap_usd": 36466.71,
-    "concealed_notice_days": 3
+    "concealed_notice_days": 3,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "carrier_id": "CAR-AUTO-01",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 21.49,
+    "max_load_cap_usd": 113356.0,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-02",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 17.6,
+    "max_load_cap_usd": 56318.0,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-03",
+    "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
+    "max_liability_per_lb_usd": 30.31,
+    "max_load_cap_usd": 175110.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-04",
+    "liability_regime": "MITA_INTERMODAL_CIRCULAR",
+    "max_liability_per_lb_usd": 19.08,
+    "max_load_cap_usd": 109000.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-05",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 14.3,
+    "max_load_cap_usd": 269350.0,
+    "concealed_notice_days": 15,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-06",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 11.2,
+    "max_load_cap_usd": 113824.0,
+    "concealed_notice_days": 3,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-07",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 24.91,
+    "max_load_cap_usd": 94744.0,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-08",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 25.8,
+    "max_load_cap_usd": 80400.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-09",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 26.31,
+    "max_load_cap_usd": 112297.71,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-10",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 22.9,
+    "max_load_cap_usd": 71123.91,
+    "concealed_notice_days": 8,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-11",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 56.21,
+    "max_load_cap_usd": 249474.3,
+    "concealed_notice_days": 7,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-AUTO-12",
+    "liability_regime": "MITA_INTERMODAL_CIRCULAR",
+    "max_liability_per_lb_usd": 35.4,
+    "max_load_cap_usd": 108491.16,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "carrier_id": "CAR-MFG-01",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 8.1,
+    "max_load_cap_usd": 144002.97,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-02",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 13.59,
+    "max_load_cap_usd": 115527.07,
+    "concealed_notice_days": 3,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-03",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 30.04,
+    "max_load_cap_usd": 119567.4,
+    "concealed_notice_days": 4,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-04",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 15.01,
+    "max_load_cap_usd": 42850.04,
+    "concealed_notice_days": 3,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-05",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 38.4,
+    "max_load_cap_usd": 158334.98,
+    "concealed_notice_days": 8,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-06",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 12.82,
+    "max_load_cap_usd": 32910.51,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-07",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 50.26,
+    "max_load_cap_usd": 143780.79,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-08",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 10.87,
+    "max_load_cap_usd": 54644.81,
+    "concealed_notice_days": 3,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-09",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 12.16,
+    "max_load_cap_usd": 167082.43,
+    "concealed_notice_days": 9,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-10",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 12.04,
+    "max_load_cap_usd": 78380.0,
+    "concealed_notice_days": 4,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-11",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 34.41,
+    "max_load_cap_usd": 137885.57,
+    "concealed_notice_days": 7,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-MFG-12",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 25.07,
+    "max_load_cap_usd": 76972.99,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-01",
+    "liability_regime": "MITA_INTERMODAL_CIRCULAR",
+    "max_liability_per_lb_usd": 15.74,
+    "max_load_cap_usd": 69895.39,
+    "concealed_notice_days": 2,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-02",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 17.54,
+    "max_load_cap_usd": 44897.24,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-03",
+    "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
+    "max_liability_per_lb_usd": 36.15,
+    "max_load_cap_usd": 119072.84,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-04",
+    "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
+    "max_liability_per_lb_usd": 25.55,
+    "max_load_cap_usd": 170923.89,
+    "concealed_notice_days": 8,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-05",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 29.52,
+    "max_load_cap_usd": 288851.23,
+    "concealed_notice_days": 20,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-06",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 10.03,
+    "max_load_cap_usd": 101545.84,
+    "concealed_notice_days": 2,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-07",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 22.67,
+    "max_load_cap_usd": 109851.21,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-08",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 12.63,
+    "max_load_cap_usd": 37149.37,
+    "concealed_notice_days": 4,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-09",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 22.31,
+    "max_load_cap_usd": 93376.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-10",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 12.65,
+    "max_load_cap_usd": 47192.0,
+    "concealed_notice_days": 4,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-11",
+    "liability_regime": "CARMACK_REEFER_SPOILAGE_ENDORSEMENT",
+    "max_liability_per_lb_usd": 34.16,
+    "max_load_cap_usd": 170574.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-PHARMA-12",
+    "liability_regime": "MITA_INTERMODAL_CIRCULAR",
+    "max_liability_per_lb_usd": 21.26,
+    "max_load_cap_usd": 87148.0,
+    "concealed_notice_days": 6,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "carrier_id": "CAR-TECH-01",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 16.63,
+    "max_load_cap_usd": 253150.0,
+    "concealed_notice_days": 13,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-02",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 9.47,
+    "max_load_cap_usd": 115912.0,
+    "concealed_notice_days": 4,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-03",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 25.76,
+    "max_load_cap_usd": 89920.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-04",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 29.04,
+    "max_load_cap_usd": 67467.0,
+    "concealed_notice_days": 5,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-05",
+    "liability_regime": "MONTREAL_CONVENTION_22_SDR_KG",
+    "max_liability_per_lb_usd": 27.89,
+    "max_load_cap_usd": 140618.37,
+    "concealed_notice_days": 6,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-06",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 22.62,
+    "max_load_cap_usd": 84845.22,
+    "concealed_notice_days": 7,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-07",
+    "liability_regime": "NMFC_RELEASED_VALUE_CAP",
+    "max_liability_per_lb_usd": 46.74,
+    "max_load_cap_usd": 243254.72,
+    "concealed_notice_days": 6,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-08",
+    "liability_regime": "MITA_INTERMODAL_CIRCULAR",
+    "max_liability_per_lb_usd": 33.24,
+    "max_load_cap_usd": 126797.93,
+    "concealed_notice_days": 7,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-09",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 6.81,
+    "max_load_cap_usd": 140921.07,
+    "concealed_notice_days": 5,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-10",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 12.85,
+    "max_load_cap_usd": 118125.15,
+    "concealed_notice_days": 3,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-11",
+    "liability_regime": "COGSA_500_PER_PACKAGE",
+    "max_liability_per_lb_usd": 21.76,
+    "max_load_cap_usd": 112662.38,
+    "concealed_notice_days": 5,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "carrier_id": "CAR-TECH-12",
+    "liability_regime": "CARMACK_FULL_INVOICE_VALUE",
+    "max_liability_per_lb_usd": 16.99,
+    "max_load_cap_usd": 38918.43,
+    "concealed_notice_days": 3,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

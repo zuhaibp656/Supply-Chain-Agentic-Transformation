@@ -5,7 +5,8 @@
     "workcenter": "Aseptic Rotary Filler #1",
     "current_utilization_pct": 96.8,
     "annual_cmo_overflow_spend_usd": 3420000,
-    "scrap_rate_pct": 3.4
+    "scrap_rate_pct": 3.4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LASER",
@@ -13,7 +14,8 @@
     "workcenter": "800V Cell Laser Tab Welder",
     "current_utilization_pct": 94.5,
     "annual_cmo_overflow_spend_usd": 2890000,
-    "scrap_rate_pct": 2.9
+    "scrap_rate_pct": 2.9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-CHI-PAL",
@@ -21,7 +23,8 @@
     "workcenter": "Manual Case Layer Palletizing",
     "current_utilization_pct": 92.1,
     "annual_cmo_overflow_spend_usd": 1950000,
-    "scrap_rate_pct": 1.8
+    "scrap_rate_pct": 1.8,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-BLR-AOI",
@@ -29,7 +32,8 @@
     "workcenter": "SMT Inline Optical Inspection",
     "current_utilization_pct": 91.4,
     "annual_cmo_overflow_spend_usd": 1180000,
-    "scrap_rate_pct": 4.1
+    "scrap_rate_pct": 4.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-MTY-FURN",
@@ -37,7 +41,8 @@
     "workcenter": "CAB Vacuum Brazing Furnace",
     "current_utilization_pct": 95.2,
     "annual_cmo_overflow_spend_usd": 1640000,
-    "scrap_rate_pct": 2.6
+    "scrap_rate_pct": 2.6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-CIP",
@@ -45,7 +50,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 89.0,
     "annual_cmo_overflow_spend_usd": 920000,
-    "scrap_rate_pct": 1.5
+    "scrap_rate_pct": 1.5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-FRA-VAULT",
@@ -53,7 +59,8 @@
     "workcenter": "2-8C AS/RS Cold Shuttle Bay",
     "current_utilization_pct": 93.7,
     "annual_cmo_overflow_spend_usd": 1480000,
-    "scrap_rate_pct": 0.9
+    "scrap_rate_pct": 0.9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LYO",
@@ -61,7 +68,8 @@
     "workcenter": "GMP Lyophilizer Freeze Dryer",
     "current_utilization_pct": 84.0,
     "annual_cmo_overflow_spend_usd": 610000,
-    "scrap_rate_pct": 1.1
+    "scrap_rate_pct": 1.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-ASEP-18",
@@ -69,7 +77,8 @@
     "workcenter": "CAB Vacuum Brazing Furnace",
     "current_utilization_pct": 85.2,
     "annual_cmo_overflow_spend_usd": 4650050,
-    "scrap_rate_pct": 3.79
+    "scrap_rate_pct": 3.79,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LASER-19",
@@ -77,7 +86,8 @@
     "workcenter": "Manual Case Layer Palletizing",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 2200778,
-    "scrap_rate_pct": 3.16
+    "scrap_rate_pct": 3.16,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-CHI-PAL-20",
@@ -85,7 +95,8 @@
     "workcenter": "CAB Vacuum Brazing Furnace",
     "current_utilization_pct": 97.64,
     "annual_cmo_overflow_spend_usd": 1649952,
-    "scrap_rate_pct": 1.86
+    "scrap_rate_pct": 1.86,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-BLR-AOI-21",
@@ -93,7 +104,8 @@
     "workcenter": "Manual Case Layer Palletizing",
     "current_utilization_pct": 78.44,
     "annual_cmo_overflow_spend_usd": 680340,
-    "scrap_rate_pct": 4.32
+    "scrap_rate_pct": 4.32,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-MTY-FURN-22",
@@ -101,7 +113,8 @@
     "workcenter": "CAB Vacuum Brazing Furnace",
     "current_utilization_pct": 88.87,
     "annual_cmo_overflow_spend_usd": 644723,
-    "scrap_rate_pct": 2.66
+    "scrap_rate_pct": 2.66,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-CIP-23",
@@ -109,7 +122,8 @@
     "workcenter": "Aseptic Rotary Filler #1",
     "current_utilization_pct": 83.87,
     "annual_cmo_overflow_spend_usd": 583329,
-    "scrap_rate_pct": 1.42
+    "scrap_rate_pct": 1.42,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-FRA-VAULT-24",
@@ -117,7 +131,8 @@
     "workcenter": "Manual Case Layer Palletizing",
     "current_utilization_pct": 91.53,
     "annual_cmo_overflow_spend_usd": 605361,
-    "scrap_rate_pct": 0.93
+    "scrap_rate_pct": 0.93,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LYO-25",
@@ -125,7 +140,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 72.85,
     "annual_cmo_overflow_spend_usd": 661046,
-    "scrap_rate_pct": 1.1
+    "scrap_rate_pct": 1.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-ASEP-26",
@@ -133,7 +149,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 1416482,
-    "scrap_rate_pct": 2.99
+    "scrap_rate_pct": 2.99,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LASER-27",
@@ -141,7 +158,8 @@
     "workcenter": "Aseptic Rotary Filler #1",
     "current_utilization_pct": 86.43,
     "annual_cmo_overflow_spend_usd": 4798968,
-    "scrap_rate_pct": 2.45
+    "scrap_rate_pct": 2.45,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-CHI-PAL-28",
@@ -149,7 +167,8 @@
     "workcenter": "SMT Inline Optical Inspection",
     "current_utilization_pct": 90.03,
     "annual_cmo_overflow_spend_usd": 926801,
-    "scrap_rate_pct": 1.95
+    "scrap_rate_pct": 1.95,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-BLR-AOI-29",
@@ -157,7 +176,8 @@
     "workcenter": "GMP Lyophilizer Freeze Dryer",
     "current_utilization_pct": 79.62,
     "annual_cmo_overflow_spend_usd": 1371093,
-    "scrap_rate_pct": 3.59
+    "scrap_rate_pct": 3.59,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-MTY-FURN-30",
@@ -165,7 +185,8 @@
     "workcenter": "GMP Lyophilizer Freeze Dryer",
     "current_utilization_pct": 99.45,
     "annual_cmo_overflow_spend_usd": 1195245,
-    "scrap_rate_pct": 2.73
+    "scrap_rate_pct": 2.73,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-CIP-31",
@@ -173,7 +194,8 @@
     "workcenter": "GMP Lyophilizer Freeze Dryer",
     "current_utilization_pct": 76.54,
     "annual_cmo_overflow_spend_usd": 614997,
-    "scrap_rate_pct": 1.46
+    "scrap_rate_pct": 1.46,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-FRA-VAULT-32",
@@ -181,7 +203,8 @@
     "workcenter": "2-8C AS/RS Cold Shuttle Bay",
     "current_utilization_pct": 92.79,
     "annual_cmo_overflow_spend_usd": 1115026,
-    "scrap_rate_pct": 1.06
+    "scrap_rate_pct": 1.06,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LYO-33",
@@ -189,7 +212,8 @@
     "workcenter": "SMT Inline Optical Inspection",
     "current_utilization_pct": 79.02,
     "annual_cmo_overflow_spend_usd": 407420,
-    "scrap_rate_pct": 1.08
+    "scrap_rate_pct": 1.08,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-ASEP-34",
@@ -197,7 +221,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 5725642,
-    "scrap_rate_pct": 2.9
+    "scrap_rate_pct": 2.9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LASER-35",
@@ -205,7 +230,8 @@
     "workcenter": "800V Cell Laser Tab Welder",
     "current_utilization_pct": 83.19,
     "annual_cmo_overflow_spend_usd": 2275889,
-    "scrap_rate_pct": 3.37
+    "scrap_rate_pct": 3.37,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-CHI-PAL-36",
@@ -213,7 +239,8 @@
     "workcenter": "SMT Inline Optical Inspection",
     "current_utilization_pct": 76.45,
     "annual_cmo_overflow_spend_usd": 3124824,
-    "scrap_rate_pct": 2.01
+    "scrap_rate_pct": 2.01,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-BLR-AOI-37",
@@ -221,7 +248,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 965712,
-    "scrap_rate_pct": 4.03
+    "scrap_rate_pct": 4.03,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-MTY-FURN-38",
@@ -229,7 +257,8 @@
     "workcenter": "2-8C AS/RS Cold Shuttle Bay",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 1349595,
-    "scrap_rate_pct": 2.5
+    "scrap_rate_pct": 2.5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-AUS-CIP-39",
@@ -237,7 +266,8 @@
     "workcenter": "800V Cell Laser Tab Welder",
     "current_utilization_pct": 90.89,
     "annual_cmo_overflow_spend_usd": 450439,
-    "scrap_rate_pct": 1.52
+    "scrap_rate_pct": 1.52,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-FRA-VAULT-40",
@@ -245,7 +275,8 @@
     "workcenter": "Dual-Loop CIP Skid Recovery",
     "current_utilization_pct": 99.8,
     "annual_cmo_overflow_spend_usd": 743131,
-    "scrap_rate_pct": 0.77
+    "scrap_rate_pct": 0.77,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "constraint_id": "BNK-STU-LYO-41",
@@ -253,6 +284,487 @@
     "workcenter": "SMT Inline Optical Inspection",
     "current_utilization_pct": 75.12,
     "annual_cmo_overflow_spend_usd": 308322,
-    "scrap_rate_pct": 1.23
+    "scrap_rate_pct": 1.23,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "constraint_id": "BNK-AUTO-101",
+    "plant_id": "AUTO-NODE-01",
+    "workcenter": "Aseptic Rotary Filler #1",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 3754066,
+    "scrap_rate_pct": 3.75,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-102",
+    "plant_id": "AUTO-NODE-02",
+    "workcenter": "800V Cell Laser Tab Welder",
+    "current_utilization_pct": 79.23,
+    "annual_cmo_overflow_spend_usd": 2387718,
+    "scrap_rate_pct": 2.43,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-103",
+    "plant_id": "AUTO-NODE-03",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 98.17,
+    "annual_cmo_overflow_spend_usd": 1561326,
+    "scrap_rate_pct": 1.74,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-104",
+    "plant_id": "AUTO-NODE-04",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 91.01,
+    "annual_cmo_overflow_spend_usd": 1157155,
+    "scrap_rate_pct": 4.8,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-105",
+    "plant_id": "AUTO-NODE-05",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 82.55,
+    "annual_cmo_overflow_spend_usd": 1865139,
+    "scrap_rate_pct": 2.48,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-106",
+    "plant_id": "AUTO-NODE-06",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1037797,
+    "scrap_rate_pct": 1.66,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-107",
+    "plant_id": "AUTO-NODE-07",
+    "workcenter": "2-8C AS/RS Cold Shuttle Bay",
+    "current_utilization_pct": 78.49,
+    "annual_cmo_overflow_spend_usd": 1644102,
+    "scrap_rate_pct": 0.99,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-108",
+    "plant_id": "AUTO-NODE-08",
+    "workcenter": "GMP Lyophilizer Freeze Dryer",
+    "current_utilization_pct": 73.81,
+    "annual_cmo_overflow_spend_usd": 678174,
+    "scrap_rate_pct": 1.21,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-109",
+    "plant_id": "AUTO-NODE-09",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 77.78,
+    "annual_cmo_overflow_spend_usd": 3757984,
+    "scrap_rate_pct": 3.32,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-110",
+    "plant_id": "AUTO-NODE-10",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1941262,
+    "scrap_rate_pct": 3.11,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-111",
+    "plant_id": "AUTO-NODE-11",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 82.35,
+    "annual_cmo_overflow_spend_usd": 1968657,
+    "scrap_rate_pct": 2.17,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-AUTO-112",
+    "plant_id": "AUTO-NODE-12",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 85.02,
+    "annual_cmo_overflow_spend_usd": 537251,
+    "scrap_rate_pct": 4.49,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "constraint_id": "BNK-MFG-101",
+    "plant_id": "MFG-NODE-01",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 522741,
+    "scrap_rate_pct": 2.49,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-102",
+    "plant_id": "MFG-NODE-02",
+    "workcenter": "Aseptic Rotary Filler #1",
+    "current_utilization_pct": 81.06,
+    "annual_cmo_overflow_spend_usd": 674958,
+    "scrap_rate_pct": 1.45,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-103",
+    "plant_id": "MFG-NODE-03",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 704180,
+    "scrap_rate_pct": 1.03,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-104",
+    "plant_id": "MFG-NODE-04",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 77.94,
+    "annual_cmo_overflow_spend_usd": 535104,
+    "scrap_rate_pct": 0.99,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-105",
+    "plant_id": "MFG-NODE-05",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1152223,
+    "scrap_rate_pct": 3.5,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-106",
+    "plant_id": "MFG-NODE-06",
+    "workcenter": "Aseptic Rotary Filler #1",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 4583590,
+    "scrap_rate_pct": 2.79,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-107",
+    "plant_id": "MFG-NODE-07",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 81.6,
+    "annual_cmo_overflow_spend_usd": 948414,
+    "scrap_rate_pct": 2.03,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-108",
+    "plant_id": "MFG-NODE-08",
+    "workcenter": "GMP Lyophilizer Freeze Dryer",
+    "current_utilization_pct": 74.12,
+    "annual_cmo_overflow_spend_usd": 1618438,
+    "scrap_rate_pct": 3.78,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-109",
+    "plant_id": "MFG-NODE-09",
+    "workcenter": "GMP Lyophilizer Freeze Dryer",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1158957,
+    "scrap_rate_pct": 3.19,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-110",
+    "plant_id": "MFG-NODE-10",
+    "workcenter": "GMP Lyophilizer Freeze Dryer",
+    "current_utilization_pct": 64.97,
+    "annual_cmo_overflow_spend_usd": 624197,
+    "scrap_rate_pct": 1.47,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-111",
+    "plant_id": "MFG-NODE-11",
+    "workcenter": "2-8C AS/RS Cold Shuttle Bay",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 905535,
+    "scrap_rate_pct": 1.24,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-MFG-112",
+    "plant_id": "MFG-NODE-12",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 74.95,
+    "annual_cmo_overflow_spend_usd": 490061,
+    "scrap_rate_pct": 1.18,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-101",
+    "plant_id": "PHARMA-NODE-01",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 88.7,
+    "annual_cmo_overflow_spend_usd": 6657777,
+    "scrap_rate_pct": 2.96,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-102",
+    "plant_id": "PHARMA-NODE-02",
+    "workcenter": "800V Cell Laser Tab Welder",
+    "current_utilization_pct": 75.73,
+    "annual_cmo_overflow_spend_usd": 2603344,
+    "scrap_rate_pct": 3.44,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-103",
+    "plant_id": "PHARMA-NODE-03",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 67.81,
+    "annual_cmo_overflow_spend_usd": 3130324,
+    "scrap_rate_pct": 1.83,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-104",
+    "plant_id": "PHARMA-NODE-04",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 86.47,
+    "annual_cmo_overflow_spend_usd": 1077039,
+    "scrap_rate_pct": 3.56,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-105",
+    "plant_id": "PHARMA-NODE-05",
+    "workcenter": "2-8C AS/RS Cold Shuttle Bay",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1147696,
+    "scrap_rate_pct": 2.91,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-106",
+    "plant_id": "PHARMA-NODE-06",
+    "workcenter": "800V Cell Laser Tab Welder",
+    "current_utilization_pct": 90.96,
+    "annual_cmo_overflow_spend_usd": 457772,
+    "scrap_rate_pct": 1.61,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-107",
+    "plant_id": "PHARMA-NODE-07",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 790870,
+    "scrap_rate_pct": 0.88,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-108",
+    "plant_id": "PHARMA-NODE-08",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 81.85,
+    "annual_cmo_overflow_spend_usd": 342237,
+    "scrap_rate_pct": 1.04,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-109",
+    "plant_id": "PHARMA-NODE-09",
+    "workcenter": "Aseptic Rotary Filler #1",
+    "current_utilization_pct": 93.04,
+    "annual_cmo_overflow_spend_usd": 3611110,
+    "scrap_rate_pct": 3.0,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-110",
+    "plant_id": "PHARMA-NODE-10",
+    "workcenter": "800V Cell Laser Tab Welder",
+    "current_utilization_pct": 87.87,
+    "annual_cmo_overflow_spend_usd": 3288011,
+    "scrap_rate_pct": 2.96,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-111",
+    "plant_id": "PHARMA-NODE-11",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1767246,
+    "scrap_rate_pct": 1.51,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-PHARMA-112",
+    "plant_id": "PHARMA-NODE-12",
+    "workcenter": "SMT Inline Optical Inspection",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1326934,
+    "scrap_rate_pct": 4.51,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "constraint_id": "BNK-TECH-101",
+    "plant_id": "TECH-NODE-01",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 85.4,
+    "annual_cmo_overflow_spend_usd": 1375173,
+    "scrap_rate_pct": 2.26,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-102",
+    "plant_id": "TECH-NODE-02",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 99.32,
+    "annual_cmo_overflow_spend_usd": 988006,
+    "scrap_rate_pct": 1.6,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-103",
+    "plant_id": "TECH-NODE-03",
+    "workcenter": "2-8C AS/RS Cold Shuttle Bay",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1379715,
+    "scrap_rate_pct": 0.75,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-104",
+    "plant_id": "TECH-NODE-04",
+    "workcenter": "GMP Lyophilizer Freeze Dryer",
+    "current_utilization_pct": 91.11,
+    "annual_cmo_overflow_spend_usd": 566519,
+    "scrap_rate_pct": 1.08,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-105",
+    "plant_id": "TECH-NODE-05",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 76.34,
+    "annual_cmo_overflow_spend_usd": 4527289,
+    "scrap_rate_pct": 3.14,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-106",
+    "plant_id": "TECH-NODE-06",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 93.62,
+    "annual_cmo_overflow_spend_usd": 1949009,
+    "scrap_rate_pct": 3.62,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-107",
+    "plant_id": "TECH-NODE-07",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 1918564,
+    "scrap_rate_pct": 1.7,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-108",
+    "plant_id": "TECH-NODE-08",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 67.37,
+    "annual_cmo_overflow_spend_usd": 550722,
+    "scrap_rate_pct": 5.04,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-109",
+    "plant_id": "TECH-NODE-09",
+    "workcenter": "CAB Vacuum Brazing Furnace",
+    "current_utilization_pct": 98.21,
+    "annual_cmo_overflow_spend_usd": 767272,
+    "scrap_rate_pct": 2.73,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-110",
+    "plant_id": "TECH-NODE-10",
+    "workcenter": "Aseptic Rotary Filler #1",
+    "current_utilization_pct": 86.1,
+    "annual_cmo_overflow_spend_usd": 518136,
+    "scrap_rate_pct": 1.21,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-111",
+    "plant_id": "TECH-NODE-11",
+    "workcenter": "Manual Case Layer Palletizing",
+    "current_utilization_pct": 99.9,
+    "annual_cmo_overflow_spend_usd": 513467,
+    "scrap_rate_pct": 0.78,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "constraint_id": "BNK-TECH-112",
+    "plant_id": "TECH-NODE-12",
+    "workcenter": "Dual-Loop CIP Skid Recovery",
+    "current_utilization_pct": 63.28,
+    "annual_cmo_overflow_spend_usd": 764301,
+    "scrap_rate_pct": 1.0,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

@@ -10,7 +10,8 @@
     "stockout_risk_usd": 4450000.0,
     "overtime_cost_usd": 0.0,
     "trapped_working_capital_usd": 38500000.0,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX",
@@ -23,7 +24,8 @@
     "stockout_risk_usd": 450000.0,
     "overtime_cost_usd": 850000.0,
     "trapped_working_capital_usd": 46200000.0,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO",
@@ -36,7 +38,8 @@
     "stockout_risk_usd": 220000.0,
     "overtime_cost_usd": 220000.0,
     "trapped_working_capital_usd": 32800000.0,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0381F",
@@ -49,7 +52,8 @@
     "stockout_risk_usd": 4761500.0,
     "overtime_cost_usd": 0.0,
     "trapped_working_capital_usd": 48125000.0,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R044AE",
@@ -62,7 +66,8 @@
     "stockout_risk_usd": 481500.0,
     "overtime_cost_usd": 960500.0,
     "trapped_working_capital_usd": 39732000.0,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-R05DE7",
@@ -75,7 +80,8 @@
     "stockout_risk_usd": 189200.0,
     "overtime_cost_usd": 171600.0,
     "trapped_working_capital_usd": 25584000.0,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0681D",
@@ -88,7 +94,8 @@
     "stockout_risk_usd": 5562500.0,
     "overtime_cost_usd": 0.0,
     "trapped_working_capital_usd": 41195000.0,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R07D51",
@@ -101,7 +108,8 @@
     "stockout_risk_usd": 414000.0,
     "overtime_cost_usd": 909500.0,
     "trapped_working_capital_usd": 42504000.0,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-18",
@@ -114,7 +122,8 @@
     "stockout_risk_usd": 2705555.59,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 23278480.19,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-19",
@@ -127,7 +136,8 @@
     "stockout_risk_usd": 556331.27,
     "overtime_cost_usd": 783105.09,
     "trapped_working_capital_usd": 45630712.57,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-20",
@@ -140,7 +150,8 @@
     "stockout_risk_usd": 89369.43,
     "overtime_cost_usd": 100319.31,
     "trapped_working_capital_usd": 13785466.31,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0381F-21",
@@ -153,7 +164,8 @@
     "stockout_risk_usd": 6786421.1,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 80177755.21,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R044AE-22",
@@ -166,7 +178,8 @@
     "stockout_risk_usd": 238187.79,
     "overtime_cost_usd": 615409.91,
     "trapped_working_capital_usd": 26622600.04,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-R05DE108",
@@ -179,7 +192,8 @@
     "stockout_risk_usd": 200369.86,
     "overtime_cost_usd": 136800.46,
     "trapped_working_capital_usd": 25153606.65,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0681D-24",
@@ -192,7 +206,8 @@
     "stockout_risk_usd": 4418227.38,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 32694569.77,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R07D166",
@@ -205,7 +220,8 @@
     "stockout_risk_usd": 548812.01,
     "overtime_cost_usd": 1238129.47,
     "trapped_working_capital_usd": 52776965.26,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-26",
@@ -218,7 +234,8 @@
     "stockout_risk_usd": 3910689.66,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 44601370.9,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-27",
@@ -231,7 +248,8 @@
     "stockout_risk_usd": 493322.28,
     "overtime_cost_usd": 989745.71,
     "trapped_working_capital_usd": 57155049.24,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-28",
@@ -244,7 +262,8 @@
     "stockout_risk_usd": 275727.56,
     "overtime_cost_usd": 268203.32,
     "trapped_working_capital_usd": 42230113.73,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0381F-29",
@@ -257,7 +276,8 @@
     "stockout_risk_usd": 3479634.75,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 42794577.79,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R044AE-30",
@@ -270,7 +290,8 @@
     "stockout_risk_usd": 523939.34,
     "overtime_cost_usd": 1049090.45,
     "trapped_working_capital_usd": 45491733.4,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-R05DE164",
@@ -283,7 +304,8 @@
     "stockout_risk_usd": 177880.15,
     "overtime_cost_usd": 166110.9,
     "trapped_working_capital_usd": 23408499.0,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0681D-32",
@@ -296,7 +318,8 @@
     "stockout_risk_usd": 5976959.69,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 40753860.13,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R07D222",
@@ -309,7 +332,8 @@
     "stockout_risk_usd": 406689.71,
     "overtime_cost_usd": 820057.6,
     "trapped_working_capital_usd": 32834637.34,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-34",
@@ -322,7 +346,8 @@
     "stockout_risk_usd": 4987369.79,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 42957946.88,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-35",
@@ -335,7 +360,8 @@
     "stockout_risk_usd": 347956.63,
     "overtime_cost_usd": 857000.78,
     "trapped_working_capital_usd": 44110559.93,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-36",
@@ -348,7 +374,8 @@
     "stockout_risk_usd": 142587.64,
     "overtime_cost_usd": 144583.87,
     "trapped_working_capital_usd": 20087260.46,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0381F-37",
@@ -361,7 +388,8 @@
     "stockout_risk_usd": 2958744.55,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 37513551.64,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R044AE-38",
@@ -374,7 +402,8 @@
     "stockout_risk_usd": 536369.46,
     "overtime_cost_usd": 1298435.15,
     "trapped_working_capital_usd": 53041929.77,
-    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER"
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-03-SYNAPSE-PARETO-R05DE220",
@@ -387,7 +416,8 @@
     "stockout_risk_usd": 169201.96,
     "overtime_cost_usd": 193295.79,
     "trapped_working_capital_usd": 29327221.45,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-01-UNCONSTRAINED-R0681D-40",
@@ -400,7 +430,8 @@
     "stockout_risk_usd": 9184660.1,
     "overtime_cost_usd": 0.1,
     "trapped_working_capital_usd": 63275079.65,
-    "or_tools_solver_status": "FEASIBLE_EXPENSIVE"
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-02-OVERTIME-MAX-R07D278",
@@ -413,6 +444,727 @@
     "stockout_risk_usd": 330461.51,
     "overtime_cost_usd": 648172.78,
     "trapped_working_capital_usd": 30818734.52,
-    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL"
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-101",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "revenue_usd": 75343968.0,
+    "gross_margin_usd": 39598144.0,
+    "gross_margin_pct": 50.3,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 4119988.0,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 45249820.0,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-102",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "ADAS Radar & Electronic Control Unit (ECU)",
+    "revenue_usd": 63198832.0,
+    "gross_margin_usd": 50219008.0,
+    "gross_margin_pct": 53.73,
+    "otif_delivery_pct": 88.49,
+    "stockout_risk_usd": 426834.0,
+    "overtime_cost_usd": 958630.0,
+    "trapped_working_capital_usd": 42141792.0,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-103",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "revenue_usd": 83890752.0,
+    "gross_margin_usd": 42336432.0,
+    "gross_margin_pct": 75.98,
+    "otif_delivery_pct": 94.79,
+    "stockout_risk_usd": 199170.4,
+    "overtime_cost_usd": 210416.8,
+    "trapped_working_capital_usd": 33036160.0,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-104",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Hybrid Dual-Clutch Transmission Assembly",
+    "revenue_usd": 83914378.56,
+    "gross_margin_usd": 48218420.0,
+    "gross_margin_pct": 41.89,
+    "otif_delivery_pct": 72.34,
+    "stockout_risk_usd": 5082044.18,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 54275375.0,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-105",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "High-Tensile Stamped Door-In-White Frame",
+    "revenue_usd": 96367670.12,
+    "gross_margin_usd": 37043901.44,
+    "gross_margin_pct": 62.11,
+    "otif_delivery_pct": 86.84,
+    "stockout_risk_usd": 549795.96,
+    "overtime_cost_usd": 1042449.86,
+    "trapped_working_capital_usd": 36399279.84,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-106",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "revenue_usd": 96686705.28,
+    "gross_margin_usd": 35130373.92,
+    "gross_margin_pct": 64.39,
+    "otif_delivery_pct": 82.4,
+    "stockout_risk_usd": 181367.12,
+    "overtime_cost_usd": 141144.43,
+    "trapped_working_capital_usd": 27960241.92,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-107",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "EV High-Voltage Lithium Battery Pack (72 kWh)",
+    "revenue_usd": 54715677.12,
+    "gross_margin_usd": 30674191.04,
+    "gross_margin_pct": 46.46,
+    "otif_delivery_pct": 87.16,
+    "stockout_risk_usd": 4941725.0,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 44591115.8,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-108",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "ADAS Radar & Electronic Control Unit (ECU)",
+    "revenue_usd": 50276990.4,
+    "gross_margin_usd": 36393728.0,
+    "gross_margin_pct": 49.85,
+    "otif_delivery_pct": 85.04,
+    "stockout_risk_usd": 482707.44,
+    "overtime_cost_usd": 853183.76,
+    "trapped_working_capital_usd": 38831654.4,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-109",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "Multi-Zone Cockpit Wiring Harness Assembly",
+    "revenue_usd": 36467813.2,
+    "gross_margin_usd": 28818769.0,
+    "gross_margin_pct": 53.42,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 2503937.59,
+    "overtime_cost_usd": 0.12,
+    "trapped_working_capital_usd": 20303490.42,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-110",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Hybrid Dual-Clutch Transmission Assembly",
+    "revenue_usd": 82568168.14,
+    "gross_margin_usd": 43822173.11,
+    "gross_margin_pct": 51.3,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 517677.37,
+    "overtime_cost_usd": 878111.4,
+    "trapped_working_capital_usd": 41047563.8,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-111",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "High-Tensile Stamped Door-In-White Frame",
+    "revenue_usd": 29895496.62,
+    "gross_margin_usd": 21326990.36,
+    "gross_margin_pct": 55.3,
+    "otif_delivery_pct": 85.25,
+    "stockout_risk_usd": 86055.61,
+    "overtime_cost_usd": 102811.24,
+    "trapped_working_capital_usd": 16088190.6,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-112",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "Regenerative Ceramic Disc Brake Caliper Kit",
+    "revenue_usd": 142868543.3,
+    "gross_margin_usd": 89078638.38,
+    "gross_margin_pct": 41.39,
+    "otif_delivery_pct": 89.79,
+    "stockout_risk_usd": 5777416.01,
+    "overtime_cost_usd": 0.1,
+    "trapped_working_capital_usd": 94580887.16,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-MFG-101",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "High-Strength Structural Grade Cement Bulk (MT)",
+    "revenue_usd": 40754738.38,
+    "gross_margin_usd": 19436644.54,
+    "gross_margin_pct": 86.48,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 199601.37,
+    "overtime_cost_usd": 599015.39,
+    "trapped_working_capital_usd": 30772530.93,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-102",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "revenue_usd": 52306149.15,
+    "gross_margin_usd": 33110913.61,
+    "gross_margin_pct": 74.58,
+    "otif_delivery_pct": 81.13,
+    "stockout_risk_usd": 231964.18,
+    "overtime_cost_usd": 149703.48,
+    "trapped_working_capital_usd": 26050081.19,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-103",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Galvanized High-Tensile Structural Steel Sheet",
+    "revenue_usd": 38636927.63,
+    "gross_margin_usd": 18019964.01,
+    "gross_margin_pct": 53.89,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 4313250.3,
+    "overtime_cost_usd": 0.11,
+    "trapped_working_capital_usd": 29657898.13,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-104",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "CNC Precision Hydraulic Valve Manifold",
+    "revenue_usd": 70081264.0,
+    "gross_margin_usd": 60282476.93,
+    "gross_margin_pct": 37.96,
+    "otif_delivery_pct": 98.97,
+    "stockout_risk_usd": 562642.07,
+    "overtime_cost_usd": 1411517.12,
+    "trapped_working_capital_usd": 51959977.84,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-105",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "revenue_usd": 73913444.97,
+    "gross_margin_usd": 30101359.8,
+    "gross_margin_pct": 71.21,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 4392173.77,
+    "overtime_cost_usd": 0.11,
+    "trapped_working_capital_usd": 39174276.09,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-106",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "revenue_usd": 103672754.83,
+    "gross_margin_usd": 73689594.38,
+    "gross_margin_pct": 68.4,
+    "otif_delivery_pct": 98.76,
+    "stockout_risk_usd": 408253.79,
+    "overtime_cost_usd": 824774.9,
+    "trapped_working_capital_usd": 49665451.59,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-107",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "High-Strength Structural Grade Cement Bulk (MT)",
+    "revenue_usd": 84550637.58,
+    "gross_margin_usd": 71597926.42,
+    "gross_margin_pct": 60.01,
+    "otif_delivery_pct": 82.52,
+    "stockout_risk_usd": 261533.11,
+    "overtime_cost_usd": 292631.28,
+    "trapped_working_capital_usd": 44708176.8,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-108",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)",
+    "revenue_usd": 74548171.19,
+    "gross_margin_usd": 32707728.19,
+    "gross_margin_pct": 40.18,
+    "otif_delivery_pct": 86.73,
+    "stockout_risk_usd": 3220332.37,
+    "overtime_cost_usd": 0.1,
+    "trapped_working_capital_usd": 47724513.15,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-109",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Galvanized High-Tensile Structural Steel Sheet",
+    "revenue_usd": 102088226.81,
+    "gross_margin_usd": 42996426.93,
+    "gross_margin_pct": 54.2,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 537331.23,
+    "overtime_cost_usd": 1142375.57,
+    "trapped_working_capital_usd": 46752764.25,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-110",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "CNC Precision Hydraulic Valve Manifold",
+    "revenue_usd": 74169573.46,
+    "gross_margin_usd": 49799760.7,
+    "gross_margin_pct": 73.86,
+    "otif_delivery_pct": 73.54,
+    "stockout_risk_usd": 201701.86,
+    "overtime_cost_usd": 137466.74,
+    "trapped_working_capital_usd": 25161327.41,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-111",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend",
+    "revenue_usd": 50610987.63,
+    "gross_margin_usd": 34097402.18,
+    "gross_margin_pct": 53.65,
+    "otif_delivery_pct": 89.51,
+    "stockout_risk_usd": 5449791.85,
+    "overtime_cost_usd": 0.09,
+    "trapped_working_capital_usd": 40343061.22,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-112",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Electrolytic Grade Copper Busbar Rod (8mm)",
+    "revenue_usd": 46730828.27,
+    "gross_margin_usd": 39602131.57,
+    "gross_margin_pct": 36.99,
+    "otif_delivery_pct": 80.96,
+    "stockout_risk_usd": 362474.4,
+    "overtime_cost_usd": 738576.68,
+    "trapped_working_capital_usd": 36274393.95,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-101",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "revenue_usd": 83317192.77,
+    "gross_margin_usd": 49584822.44,
+    "gross_margin_pct": 67.3,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 5547551.16,
+    "overtime_cost_usd": 0.1,
+    "trapped_working_capital_usd": 49978993.72,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-102",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "revenue_usd": 81968778.53,
+    "gross_margin_usd": 31275533.43,
+    "gross_margin_pct": 54.77,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 393427.6,
+    "overtime_cost_usd": 1004164.95,
+    "trapped_working_capital_usd": 38949624.42,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-103",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "revenue_usd": 51819309.01,
+    "gross_margin_usd": 23521132.82,
+    "gross_margin_pct": 81.59,
+    "otif_delivery_pct": 87.5,
+    "stockout_risk_usd": 161631.65,
+    "overtime_cost_usd": 149060.19,
+    "trapped_working_capital_usd": 23500487.76,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-104",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "revenue_usd": 73384188.41,
+    "gross_margin_usd": 41017346.46,
+    "gross_margin_pct": 56.88,
+    "otif_delivery_pct": 91.03,
+    "stockout_risk_usd": 2970461.18,
+    "overtime_cost_usd": 0.09,
+    "trapped_working_capital_usd": 37148919.92,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-105",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Cardiovascular Extended-Release Blister Pack",
+    "revenue_usd": 113279603.1,
+    "gross_margin_usd": 45733966.54,
+    "gross_margin_pct": 80.74,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 603952.01,
+    "overtime_cost_usd": 1518130.38,
+    "trapped_working_capital_usd": 56669997.77,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-106",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "revenue_usd": 87089062.01,
+    "gross_margin_usd": 53103081.06,
+    "gross_margin_pct": 62.14,
+    "otif_delivery_pct": 84.05,
+    "stockout_risk_usd": 147334.3,
+    "overtime_cost_usd": 193156.62,
+    "trapped_working_capital_usd": 31143163.0,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-107",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Monoclonal Antibody Biologic Vial (2-8C Sterile)",
+    "revenue_usd": 75552143.11,
+    "gross_margin_usd": 47480759.28,
+    "gross_margin_pct": 44.72,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 7640535.04,
+    "overtime_cost_usd": 0.1,
+    "trapped_working_capital_usd": 70108788.25,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-108",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Multi-Dose Recombinant Vaccine Cold-Pack",
+    "revenue_usd": 29970847.74,
+    "gross_margin_usd": 25373601.35,
+    "gross_margin_pct": 47.78,
+    "otif_delivery_pct": 95.59,
+    "stockout_risk_usd": 291678.55,
+    "overtime_cost_usd": 573036.59,
+    "trapped_working_capital_usd": 31184861.09,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-109",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "High-Purity Oncology Active Pharmaceutical Ingredient",
+    "revenue_usd": 71527248.0,
+    "gross_margin_usd": 42520048.0,
+    "gross_margin_pct": 57.71,
+    "otif_delivery_pct": 96.14,
+    "stockout_risk_usd": 4252954.0,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 40759180.0,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-110",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Temperature-Controlled Pre-Filled Insulin Pen",
+    "revenue_usd": 83943598.0,
+    "gross_margin_usd": 42622720.0,
+    "gross_margin_pct": 70.44,
+    "otif_delivery_pct": 86.45,
+    "stockout_risk_usd": 451620.0,
+    "overtime_cost_usd": 969646.0,
+    "trapped_working_capital_usd": 52503528.0,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-111",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "Cardiovascular Extended-Release Blister Pack",
+    "revenue_usd": 69672768.0,
+    "gross_margin_usd": 46850400.0,
+    "gross_margin_pct": 63.67,
+    "otif_delivery_pct": 93.9,
+    "stockout_risk_usd": 224276.8,
+    "overtime_cost_usd": 205348.0,
+    "trapped_working_capital_usd": 38396992.0,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-112",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Diagnostic Cold-Reagent Assay Cartridge Kit",
+    "revenue_usd": 67274956.8,
+    "gross_margin_usd": 45956540.0,
+    "gross_margin_pct": 53.15,
+    "otif_delivery_pct": 97.23,
+    "stockout_risk_usd": 4831779.74,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 54743150.0,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-TECH-101",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "revenue_usd": 72807543.02,
+    "gross_margin_usd": 41302016.0,
+    "gross_margin_pct": 59.53,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 444578.58,
+    "overtime_cost_usd": 831869.84,
+    "trapped_working_capital_usd": 42220812.48,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-102",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "400G Optical Transceiver & Fiber Switch Module",
+    "revenue_usd": 91163907.12,
+    "gross_margin_usd": 36168586.56,
+    "gross_margin_pct": 52.71,
+    "otif_delivery_pct": 90.9,
+    "stockout_risk_usd": 215695.57,
+    "overtime_cost_usd": 181113.5,
+    "trapped_working_capital_usd": 26505024.0,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-103",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "revenue_usd": 60938654.4,
+    "gross_margin_usd": 31860454.4,
+    "gross_margin_pct": 54.61,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 5612562.5,
+    "overtime_cost_usd": 0.01,
+    "trapped_working_capital_usd": 42411076.4,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-104",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Redundant 3000W Data Center Power Supply Unit",
+    "revenue_usd": 58745890.32,
+    "gross_margin_usd": 38144583.68,
+    "gross_margin_pct": 44.93,
+    "otif_delivery_pct": 99.9,
+    "stockout_risk_usd": 375547.68,
+    "overtime_cost_usd": 826990.16,
+    "trapped_working_capital_usd": 36567041.28,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-105",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "revenue_usd": 39580071.54,
+    "gross_margin_usd": 29163710.7,
+    "gross_margin_pct": 51.09,
+    "otif_delivery_pct": 82.75,
+    "stockout_risk_usd": 2513677.59,
+    "overtime_cost_usd": 0.09,
+    "trapped_working_capital_usd": 26588680.07,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-106",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "revenue_usd": 83626477.01,
+    "gross_margin_usd": 45991921.1,
+    "gross_margin_pct": 53.41,
+    "otif_delivery_pct": 85.68,
+    "stockout_risk_usd": 614412.25,
+    "overtime_cost_usd": 897563.73,
+    "trapped_working_capital_usd": 53203585.63,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-107",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Liquid-Cooled AI Compute Server Node (8x Accelerator)",
+    "revenue_usd": 36187968.69,
+    "gross_margin_usd": 20432444.56,
+    "gross_margin_pct": 58.24,
+    "otif_delivery_pct": 81.79,
+    "stockout_risk_usd": 99021.33,
+    "overtime_cost_usd": 109781.43,
+    "trapped_working_capital_usd": 13537327.92,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-108",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "400G Optical Transceiver & Fiber Switch Module",
+    "revenue_usd": 137144158.34,
+    "gross_margin_usd": 85733505.34,
+    "gross_margin_pct": 47.89,
+    "otif_delivery_pct": 92.06,
+    "stockout_risk_usd": 6339331.68,
+    "overtime_cost_usd": 0.12,
+    "trapped_working_capital_usd": 87451481.16,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-109",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)",
+    "revenue_usd": 35533855.06,
+    "gross_margin_usd": 22156048.17,
+    "gross_margin_pct": 66.25,
+    "otif_delivery_pct": 98.65,
+    "stockout_risk_usd": 197629.17,
+    "overtime_cost_usd": 666587.4,
+    "trapped_working_capital_usd": 26488422.14,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-110",
+    "name": "Aggressive Weekend Overtime Plan",
+    "description": "Redundant 3000W Data Center Power Supply Unit",
+    "revenue_usd": 59089760.95,
+    "gross_margin_usd": 40586077.69,
+    "gross_margin_pct": 61.71,
+    "otif_delivery_pct": 73.12,
+    "stockout_risk_usd": 221432.74,
+    "overtime_cost_usd": 125128.64,
+    "trapped_working_capital_usd": 28730449.52,
+    "or_tools_solver_status": "FEASIBLE_SUBOPTIMAL",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-111",
+    "name": "Unconstrained Sales Forecast Plan",
+    "description": "High-Velocity Omnichannel Consumer Electronics Bundle",
+    "revenue_usd": 35743565.51,
+    "gross_margin_usd": 24735875.82,
+    "gross_margin_pct": 49.74,
+    "otif_delivery_pct": 95.92,
+    "stockout_risk_usd": 3802679.94,
+    "overtime_cost_usd": 0.08,
+    "trapped_working_capital_usd": 32588639.36,
+    "or_tools_solver_status": "FEASIBLE_EXPENSIVE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-112",
+    "name": "Synapse Balanced Pareto Optimization Plan",
+    "description": "10-Minute Hyperlocal Fresh & Daily Essentials Pack",
+    "revenue_usd": 68226643.12,
+    "gross_margin_usd": 61905512.33,
+    "gross_margin_pct": 48.48,
+    "otif_delivery_pct": 95.38,
+    "stockout_risk_usd": 534784.38,
+    "overtime_cost_usd": 1317023.08,
+    "trapped_working_capital_usd": 61535830.41,
+    "or_tools_solver_status": "OPTIMAL_PARETO_FRONTIER",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

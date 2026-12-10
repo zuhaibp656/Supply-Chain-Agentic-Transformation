@@ -5,7 +5,8 @@
     "cagr_5yr_pct": 11.4,
     "wacc_hurdle_pct": 9.5,
     "tax_rate_pct": 24.0,
-    "probability_weight": 0.55
+    "probability_weight": 0.55,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BULL",
@@ -13,7 +14,8 @@
     "cagr_5yr_pct": 16.8,
     "wacc_hurdle_pct": 9.5,
     "tax_rate_pct": 24.0,
-    "probability_weight": 0.25
+    "probability_weight": 0.25,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BEAR",
@@ -21,7 +23,8 @@
     "cagr_5yr_pct": 5.2,
     "wacc_hurdle_pct": 9.5,
     "tax_rate_pct": 24.0,
-    "probability_weight": 0.2
+    "probability_weight": 0.2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BASE",
@@ -29,7 +32,8 @@
     "cagr_5yr_pct": 14.2,
     "wacc_hurdle_pct": 10.0,
     "tax_rate_pct": 26.0,
-    "probability_weight": 0.6
+    "probability_weight": 0.6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BEAR",
@@ -37,7 +41,8 @@
     "cagr_5yr_pct": 6.5,
     "wacc_hurdle_pct": 10.0,
     "tax_rate_pct": 26.0,
-    "probability_weight": 0.4
+    "probability_weight": 0.4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-IOT-BASE",
@@ -45,7 +50,8 @@
     "cagr_5yr_pct": 18.5,
     "wacc_hurdle_pct": 10.0,
     "tax_rate_pct": 22.0,
-    "probability_weight": 0.7
+    "probability_weight": 0.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BIO-BASE",
@@ -53,7 +59,8 @@
     "cagr_5yr_pct": 15.0,
     "wacc_hurdle_pct": 9.0,
     "tax_rate_pct": 25.0,
-    "probability_weight": 0.65
+    "probability_weight": 0.65,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-THERM-BASE",
@@ -61,7 +68,8 @@
     "cagr_5yr_pct": 9.8,
     "wacc_hurdle_pct": 10.5,
     "tax_rate_pct": 25.0,
-    "probability_weight": 0.6
+    "probability_weight": 0.6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BASE-18",
@@ -69,7 +77,8 @@
     "cagr_5yr_pct": 13.19,
     "wacc_hurdle_pct": 11.08,
     "tax_rate_pct": 25.95,
-    "probability_weight": 0.6
+    "probability_weight": 0.6,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BULL-19",
@@ -77,7 +86,8 @@
     "cagr_5yr_pct": 16.48,
     "wacc_hurdle_pct": 10.67,
     "tax_rate_pct": 21.74,
-    "probability_weight": 0.22
+    "probability_weight": 0.22,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BEAR-20",
@@ -85,7 +95,8 @@
     "cagr_5yr_pct": 5.79,
     "wacc_hurdle_pct": 8.44,
     "tax_rate_pct": 23.56,
-    "probability_weight": 0.13
+    "probability_weight": 0.13,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BASE-21",
@@ -93,7 +104,8 @@
     "cagr_5yr_pct": 14.87,
     "wacc_hurdle_pct": 10.09,
     "tax_rate_pct": 23.72,
-    "probability_weight": 0.52
+    "probability_weight": 0.52,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BEAR-22",
@@ -101,7 +113,8 @@
     "cagr_5yr_pct": 6.43,
     "wacc_hurdle_pct": 10.8,
     "tax_rate_pct": 21.74,
-    "probability_weight": 0.39
+    "probability_weight": 0.39,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-IOT-BASE-23",
@@ -109,7 +122,8 @@
     "cagr_5yr_pct": 19.49,
     "wacc_hurdle_pct": 9.71,
     "tax_rate_pct": 22.56,
-    "probability_weight": 0.64
+    "probability_weight": 0.64,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BIO-BASE-24",
@@ -117,7 +131,8 @@
     "cagr_5yr_pct": 16.14,
     "wacc_hurdle_pct": 8.15,
     "tax_rate_pct": 23.1,
-    "probability_weight": 0.52
+    "probability_weight": 0.52,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-THERM-BASE-25",
@@ -125,7 +140,8 @@
     "cagr_5yr_pct": 8.58,
     "wacc_hurdle_pct": 10.24,
     "tax_rate_pct": 28.73,
-    "probability_weight": 0.53
+    "probability_weight": 0.53,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BASE-26",
@@ -133,7 +149,8 @@
     "cagr_5yr_pct": 11.86,
     "wacc_hurdle_pct": 9.63,
     "tax_rate_pct": 25.35,
-    "probability_weight": 0.49
+    "probability_weight": 0.49,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BULL-27",
@@ -141,7 +158,8 @@
     "cagr_5yr_pct": 14.12,
     "wacc_hurdle_pct": 10.07,
     "tax_rate_pct": 26.22,
-    "probability_weight": 0.27
+    "probability_weight": 0.27,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BEAR-28",
@@ -149,7 +167,8 @@
     "cagr_5yr_pct": 5.14,
     "wacc_hurdle_pct": 10.79,
     "tax_rate_pct": 27.11,
-    "probability_weight": 0.13
+    "probability_weight": 0.13,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BASE-29",
@@ -157,7 +176,8 @@
     "cagr_5yr_pct": 14.94,
     "wacc_hurdle_pct": 11.27,
     "tax_rate_pct": 27.48,
-    "probability_weight": 0.38
+    "probability_weight": 0.38,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BEAR-30",
@@ -165,7 +185,8 @@
     "cagr_5yr_pct": 6.84,
     "wacc_hurdle_pct": 11.7,
     "tax_rate_pct": 25.91,
-    "probability_weight": 0.32
+    "probability_weight": 0.32,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-IOT-BASE-31",
@@ -173,7 +194,8 @@
     "cagr_5yr_pct": 15.63,
     "wacc_hurdle_pct": 11.11,
     "tax_rate_pct": 21.82,
-    "probability_weight": 0.45
+    "probability_weight": 0.45,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BIO-BASE-32",
@@ -181,7 +203,8 @@
     "cagr_5yr_pct": 13.74,
     "wacc_hurdle_pct": 8.96,
     "tax_rate_pct": 20.57,
-    "probability_weight": 0.7
+    "probability_weight": 0.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-THERM-BASE-33",
@@ -189,7 +212,8 @@
     "cagr_5yr_pct": 8.66,
     "wacc_hurdle_pct": 12.2,
     "tax_rate_pct": 23.03,
-    "probability_weight": 0.36
+    "probability_weight": 0.36,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BASE-34",
@@ -197,7 +221,8 @@
     "cagr_5yr_pct": 10.94,
     "wacc_hurdle_pct": 10.76,
     "tax_rate_pct": 21.51,
-    "probability_weight": 0.48
+    "probability_weight": 0.48,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BULL-35",
@@ -205,7 +230,8 @@
     "cagr_5yr_pct": 19.33,
     "wacc_hurdle_pct": 10.59,
     "tax_rate_pct": 26.87,
-    "probability_weight": 0.16
+    "probability_weight": 0.16,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BEAR-36",
@@ -213,7 +239,8 @@
     "cagr_5yr_pct": 4.81,
     "wacc_hurdle_pct": 8.38,
     "tax_rate_pct": 26.17,
-    "probability_weight": 0.21
+    "probability_weight": 0.21,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BASE-37",
@@ -221,7 +248,8 @@
     "cagr_5yr_pct": 16.29,
     "wacc_hurdle_pct": 8.76,
     "tax_rate_pct": 25.64,
-    "probability_weight": 0.33
+    "probability_weight": 0.33,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-EV-BEAR-38",
@@ -229,7 +257,8 @@
     "cagr_5yr_pct": 6.68,
     "wacc_hurdle_pct": 9.74,
     "tax_rate_pct": 24.87,
-    "probability_weight": 0.39
+    "probability_weight": 0.39,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-IOT-BASE-39",
@@ -237,7 +266,8 @@
     "cagr_5yr_pct": 18.95,
     "wacc_hurdle_pct": 8.46,
     "tax_rate_pct": 19.04,
-    "probability_weight": 0.62
+    "probability_weight": 0.62,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-BIO-BASE-40",
@@ -245,7 +275,8 @@
     "cagr_5yr_pct": 16.53,
     "wacc_hurdle_pct": 9.18,
     "tax_rate_pct": 25.96,
-    "probability_weight": 0.25
+    "probability_weight": 0.25,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scenario_id": "SCEN-THERM-BASE-41",
@@ -253,6 +284,487 @@
     "cagr_5yr_pct": 9.17,
     "wacc_hurdle_pct": 10.97,
     "tax_rate_pct": 26.01,
-    "probability_weight": 0.86
+    "probability_weight": 0.86,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-101",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 11.35,
+    "wacc_hurdle_pct": 10.27,
+    "tax_rate_pct": 27.14,
+    "probability_weight": 0.57,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-102",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 17.65,
+    "wacc_hurdle_pct": 11.11,
+    "tax_rate_pct": 23.27,
+    "probability_weight": 0.22,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-103",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 4.63,
+    "wacc_hurdle_pct": 10.83,
+    "tax_rate_pct": 27.67,
+    "probability_weight": 0.21,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-104",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 14.84,
+    "wacc_hurdle_pct": 8.37,
+    "tax_rate_pct": 28.56,
+    "probability_weight": 0.53,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-105",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 7.6,
+    "wacc_hurdle_pct": 11.6,
+    "tax_rate_pct": 25.85,
+    "probability_weight": 0.41,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-106",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 20.23,
+    "wacc_hurdle_pct": 10.28,
+    "tax_rate_pct": 20.23,
+    "probability_weight": 0.74,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-107",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 13.23,
+    "wacc_hurdle_pct": 7.54,
+    "tax_rate_pct": 20.51,
+    "probability_weight": 0.56,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-108",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 9.34,
+    "wacc_hurdle_pct": 9.38,
+    "tax_rate_pct": 25.92,
+    "probability_weight": 0.65,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-109",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 11.32,
+    "wacc_hurdle_pct": 10.53,
+    "tax_rate_pct": 28.66,
+    "probability_weight": 0.57,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-110",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 19.29,
+    "wacc_hurdle_pct": 12.28,
+    "tax_rate_pct": 25.32,
+    "probability_weight": 0.18,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-111",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 6.81,
+    "wacc_hurdle_pct": 8.99,
+    "tax_rate_pct": 26.77,
+    "probability_weight": 0.11,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-AUTO-112",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 13.07,
+    "wacc_hurdle_pct": 8.37,
+    "tax_rate_pct": 26.91,
+    "probability_weight": 0.61,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scenario_id": "SCEN-MFG-101",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 5.84,
+    "wacc_hurdle_pct": 9.22,
+    "tax_rate_pct": 21.83,
+    "probability_weight": 0.42,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-102",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 17.81,
+    "wacc_hurdle_pct": 8.14,
+    "tax_rate_pct": 20.3,
+    "probability_weight": 0.54,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-103",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 13.92,
+    "wacc_hurdle_pct": 7.85,
+    "tax_rate_pct": 22.61,
+    "probability_weight": 0.43,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-104",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 9.15,
+    "wacc_hurdle_pct": 8.62,
+    "tax_rate_pct": 32.54,
+    "probability_weight": 0.46,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-105",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 12.94,
+    "wacc_hurdle_pct": 10.54,
+    "tax_rate_pct": 29.46,
+    "probability_weight": 0.43,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-106",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 15.66,
+    "wacc_hurdle_pct": 9.31,
+    "tax_rate_pct": 26.48,
+    "probability_weight": 0.23,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-107",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 4.73,
+    "wacc_hurdle_pct": 10.02,
+    "tax_rate_pct": 31.52,
+    "probability_weight": 0.13,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-108",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 13.74,
+    "wacc_hurdle_pct": 11.41,
+    "tax_rate_pct": 25.8,
+    "probability_weight": 0.4,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-109",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 6.58,
+    "wacc_hurdle_pct": 12.39,
+    "tax_rate_pct": 26.86,
+    "probability_weight": 0.3,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-110",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 17.24,
+    "wacc_hurdle_pct": 10.87,
+    "tax_rate_pct": 25.1,
+    "probability_weight": 0.4,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-111",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 14.38,
+    "wacc_hurdle_pct": 9.59,
+    "tax_rate_pct": 23.97,
+    "probability_weight": 0.82,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-MFG-112",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 7.17,
+    "wacc_hurdle_pct": 12.1,
+    "tax_rate_pct": 21.68,
+    "probability_weight": 0.37,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-101",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 9.88,
+    "wacc_hurdle_pct": 12.32,
+    "tax_rate_pct": 20.85,
+    "probability_weight": 0.55,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-102",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 20.67,
+    "wacc_hurdle_pct": 9.77,
+    "tax_rate_pct": 29.98,
+    "probability_weight": 0.15,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-103",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 4.64,
+    "wacc_hurdle_pct": 9.68,
+    "tax_rate_pct": 29.79,
+    "probability_weight": 0.19,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-104",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 15.04,
+    "wacc_hurdle_pct": 10.04,
+    "tax_rate_pct": 25.37,
+    "probability_weight": 0.36,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-105",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 6.37,
+    "wacc_hurdle_pct": 9.76,
+    "tax_rate_pct": 22.95,
+    "probability_weight": 0.33,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-106",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 19.44,
+    "wacc_hurdle_pct": 9.72,
+    "tax_rate_pct": 16.94,
+    "probability_weight": 0.73,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-107",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 15.92,
+    "wacc_hurdle_pct": 9.8,
+    "tax_rate_pct": 30.32,
+    "probability_weight": 0.22,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-108",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 10.62,
+    "wacc_hurdle_pct": 9.14,
+    "tax_rate_pct": 30.3,
+    "probability_weight": 0.99,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-109",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 10.91,
+    "wacc_hurdle_pct": 10.77,
+    "tax_rate_pct": 20.02,
+    "probability_weight": 0.5,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-110",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 15.34,
+    "wacc_hurdle_pct": 10.91,
+    "tax_rate_pct": 22.79,
+    "probability_weight": 0.24,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-111",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 4.38,
+    "wacc_hurdle_pct": 8.06,
+    "tax_rate_pct": 22.33,
+    "probability_weight": 0.23,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-PHARMA-112",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 15.03,
+    "wacc_hurdle_pct": 10.99,
+    "tax_rate_pct": 22.2,
+    "probability_weight": 0.69,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scenario_id": "SCEN-TECH-101",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 6.58,
+    "wacc_hurdle_pct": 10.91,
+    "tax_rate_pct": 23.2,
+    "probability_weight": 0.35,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-102",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 20.17,
+    "wacc_hurdle_pct": 10.21,
+    "tax_rate_pct": 22.77,
+    "probability_weight": 0.67,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-103",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 14.68,
+    "wacc_hurdle_pct": 8.33,
+    "tax_rate_pct": 25.95,
+    "probability_weight": 0.76,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-104",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 11.38,
+    "wacc_hurdle_pct": 10.91,
+    "tax_rate_pct": 22.47,
+    "probability_weight": 0.66,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-105",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 13.08,
+    "wacc_hurdle_pct": 10.57,
+    "tax_rate_pct": 26.09,
+    "probability_weight": 0.59,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-106",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 16.31,
+    "wacc_hurdle_pct": 10.99,
+    "tax_rate_pct": 18.36,
+    "probability_weight": 0.21,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-107",
+    "business_unit": "Industrial Power & Mobility",
+    "cagr_5yr_pct": 6.38,
+    "wacc_hurdle_pct": 7.63,
+    "tax_rate_pct": 23.73,
+    "probability_weight": 0.14,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-108",
+    "business_unit": "Thermal Management Systems",
+    "cagr_5yr_pct": 16.36,
+    "wacc_hurdle_pct": 9.92,
+    "tax_rate_pct": 26.38,
+    "probability_weight": 0.53,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-109",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 6.18,
+    "wacc_hurdle_pct": 12.58,
+    "tax_rate_pct": 19.29,
+    "probability_weight": 0.4,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-110",
+    "business_unit": "Consumer Health & Beverages",
+    "cagr_5yr_pct": 21.71,
+    "wacc_hurdle_pct": 11.38,
+    "tax_rate_pct": 20.03,
+    "probability_weight": 0.61,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-111",
+    "business_unit": "Cold-Chain Biologics",
+    "cagr_5yr_pct": 15.51,
+    "wacc_hurdle_pct": 8.88,
+    "tax_rate_pct": 23.17,
+    "probability_weight": 0.5,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scenario_id": "SCEN-TECH-112",
+    "business_unit": "Connected Supply Chain Devices",
+    "cagr_5yr_pct": 8.16,
+    "wacc_hurdle_pct": 11.27,
+    "tax_rate_pct": 25.95,
+    "probability_weight": 0.51,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

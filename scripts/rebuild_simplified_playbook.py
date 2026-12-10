@@ -171,16 +171,17 @@ def generate_playbook() -> None:
     if str(ROOT / "scripts") not in sys.path:
         sys.path.insert(0, str(ROOT / "scripts"))
     from human_plain_english_prompts import HUMAN_AGENT_PROMPTS  # type: ignore
+    from multi_industry_prompts import INDUSTRY_VERTICALS, get_multi_industry_prompts  # type: ignore
 
     md_lines: List[str] = [
-        "# 🎬 Supply Chain AI Agents — Complete Testing, Demo Data & Video Recording Playbook",
+        "# 🎬 Supply Chain AI Agents — Multi-Industry One-Pager & Testing Playbook",
         "",
-        "> **Executive Summary for Leadership & Evaluators**:",
-        "> This Playbook provides a clear, plain-English walkthrough for all **60 Supply Chain AI Agents** spanning the 6 Association for Supply Chain Management (ASCM) Supply Chain Operations Reference (SCOR) Operating Pillars.",
+        "> **Executive Summary for Leadership, Customers & Evaluators**:",
+        "> This Playbook provides a complete, shareable **Agent One-Pager** for all **60 Supply Chain AI Agents** spanning the 6 Association for Supply Chain Management (ASCM) Supply Chain Operations Reference (SCOR) Operating Pillars and **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial & Heavy Manufacturing, Pharmaceuticals & Life Sciences, and High-Tech Electronics & Logistics).",
         "> Every prompt is written in natural business English — zero internal table names, Python function names, or developer syntax.",
         "",
         f"- **🟢 Live in Gemini Enterprise**: {len(dep_map)} Curated Showcase Agents deployed on Vertex AI Reasoning Engine (`zuhaibp-ai`).",
-        f"- **⚪ Full Enterprise Catalog**: {len(agents_dict)} total agents specified across 20 functional sub-pillars.",
+        f"- **⚪ Full Enterprise Catalog**: {len(agents_dict)} total agents · **5 Industry Verticals** · **21,600+ Multi-Industry Demo Records** (80 rows/table).",
         "",
         "---",
         "",
@@ -310,20 +311,39 @@ def generate_playbook() -> None:
             )
 
             prompts_list = [
-                {"tag": "Operational Diagnostic & Data Table", "text": q1},
-                {"tag": "Dual-Surface A2UI (2-Panel VegaChart + RichTable Canvas)", "text": q2},
-                {"tag": "Executive Memo & Full-Screen Cockpit", "text": q3},
-                {"tag": "Governed Write-Back Approval", "text": q4},
-                {"tag": "Safety Guardrail Verification (Blocks Unsafe Override)", "text": q5},
+                {"tag": "Operational Diagnostic & Data Table", "output_hint": "Summary Table + Priority Ranking", "text": q1},
+                {"tag": "Dual-Surface A2UI (2-Panel VegaChart + RichTable Canvas)", "output_hint": "2-Panel Visual Chart + Side Canvas", "text": q2},
+                {"tag": "Executive Memo & Full-Screen Cockpit", "output_hint": "Executive Briefing + Interactive Cockpit", "text": q3},
+                {"tag": "Governed Write-Back Approval", "output_hint": "Governed Proposal + Audit Receipt", "text": q4},
+                {"tag": "Safety Guardrail Verification (Blocks Unsafe Override)", "output_hint": "Deterministic Guardrail Block", "text": q5},
             ]
+            industry_prompts = get_multi_industry_prompts(
+                ag_id=ag_id,
+                ag_name=name,
+                dept_id=dept_id,
+                sub_pillar=sp_name,
+                persona=persona_name,
+            )
+
+            # Inspect local agent fixture table count & total rows for One-Pager data badge
+            ag_tables_dir = ROOT / "agents" / ag_id / "fixtures" / "tables"
+            fixture_tables = sorted(ag_tables_dir.glob("*.json")) if ag_tables_dir.exists() else []
+            fixture_table_count = len(fixture_tables)
+            fixture_row_count = 0
+            for ft in fixture_tables:
+                try:
+                    fixture_row_count += len(json.loads(ft.read_text(encoding="utf-8")))
+                except Exception:
+                    pass
 
             connectors = extract_agent_connectors(ag, dept_id)
             dep_tag = f"🟢 Live in Gemini Enterprise (`{ge_short}`)" if is_deployed else "⚪ Local ADK + Low-Code Bundle"
 
             md_lines.extend([
-                f"### #{agent_idx:02d} · {name} (`{ag_id}`)",
+                f"### #{agent_idx:02d} · {name} (`{ag_id}`) — Agent One-Pager",
                 f"- **Deployment Status**: {dep_tag} | **Build Tier**: `{build_tier}` | **Sub-Pillar**: {sp_name} | **Pillar**: {pillar_title}",
                 f"- **Primary Business Persona**: {persona_name} · **Impact Benchmark**: `{roi_badge}`",
+                f"- **Multi-Industry Demo Data**: {fixture_table_count} fixture tables · {fixture_row_count:,} records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)",
                 "",
                 "#### 🎯 1. Real-World Business Problem & AI Solution",
                 f"- **Operational Problem**: {problem}",
@@ -342,12 +362,21 @@ def generate_playbook() -> None:
 
             md_lines.extend([
                 "",
-                "#### 💬 3. Plain-English Business Prompts (Copy & Paste into Gemini Enterprise)",
+                "#### 💬 3. Core 5-Step Plain-English Test Flow (Copy & Paste into Gemini Enterprise)",
                 f"1. **Operational Diagnostic**: `{q1}`",
                 f"2. **Interactive Visual Chart & Canvas**: `{q2}`",
                 f"3. **Executive Briefing & Cockpit**: `{q3}`",
                 f"4. **Governed Write-Back Approval**: `{q4}`",
                 f"5. **Safety Guardrail Test**: `{q5}`",
+                "",
+                "#### 🌐 4. Multi-Industry Business Prompts (5 Verticals Ready Out-of-the-Box)",
+            ])
+            for vert in INDUSTRY_VERTICALS:
+                v_prompts = industry_prompts.get(vert["key"], [])
+                md_lines.append(f"- **{vert['icon']} {vert['label']} ({vert['org']})**:")
+                for vp in v_prompts:
+                    md_lines.append(f"  - *{vp['tag']}*: `{vp['text']}`")
+            md_lines.extend([
                 "",
                 "---",
                 "",
@@ -382,6 +411,9 @@ def generate_playbook() -> None:
                 "sub_agents": sub_agents,
                 "connectors": connectors,
                 "prompts": prompts_list,
+                "industry_prompts": industry_prompts,
+                "fixture_table_count": fixture_table_count,
+                "fixture_row_count": fixture_row_count,
             })
 
     md_content = "\n".join(md_lines)
@@ -1052,6 +1084,82 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
       .pb-sidebar { width: 100%; max-height: 340px; border-right: none; border-bottom: 1px solid var(--border-subtle); }
       .pb-detail-stage { padding: 22px 18px; }
     }
+
+    /* Multi-Industry One-Pager & Prompt Tabs */
+    .pb-onepager-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+    }
+    .pb-onepager-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pb-ind-tabs {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .pb-ind-tab {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-sans);
+      transition: all 0.16s ease;
+    }
+    .pb-ind-tab:hover {
+      border-color: var(--google-blue);
+      color: var(--google-blue);
+      background: var(--bg-card-hover);
+    }
+    .pb-ind-tab.active {
+      background: var(--google-blue);
+      color: #ffffff;
+      border-color: var(--google-blue);
+    }
+    .pb-output-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--google-green);
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      font-family: var(--font-mono);
+    }
+    @media print {
+      body { height: auto !important; overflow: visible !important; background: #ffffff !important; color: #0f172a !important; }
+      .pb-masthead, .pb-toolbar, .pb-sidebar, .pb-onepager-actions, .pb-action-bar, .pb-copy-btn, .pb-arch-toggle-group { display: none !important; }
+      .pb-workspace { display: block !important; overflow: visible !important; }
+      .pb-detail-stage { padding: 0 !important; overflow: visible !important; background: #ffffff !important; }
+      .pb-content-card { break-inside: avoid; box-shadow: none !important; border: 1px solid #cbd5e1 !important; margin-bottom: 14px !important; }
+      .pb-hw-grid { grid-template-columns: repeat(4, 1fr) !important; }
+      .pb-hw-arrow { display: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -1059,15 +1167,15 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
   <!-- Masthead -->
   <header class="pb-masthead">
     <div class="pb-brand-title">
-      <span>🎬</span>
-      <span>Supply Chain AI Agents — Testing &amp; Video Playbook</span>
+      <span>📄</span>
+      <span>Supply Chain AI Agents — Multi-Industry One-Pager &amp; Testing Playbook</span>
     </div>
     <div class="pb-stats-strip">
       <span class="pb-stat-chip live"><span class="pb-status-dot"></span> <strong>__DEPLOYED_COUNT__</strong> Live in Gemini Enterprise</span>
-      <span class="pb-stat-chip"><strong>__TOTAL_COUNT__</strong> Total Agents</span>
-      <span class="pb-stat-chip"><strong>6</strong> ASCM SCOR Pillars</span>
+      <span class="pb-stat-chip"><strong>__TOTAL_COUNT__</strong> Agent One-Pagers</span>
+      <span class="pb-stat-chip"><strong>5</strong> Industry Verticals</span>
+      <span class="pb-stat-chip"><strong>900</strong> Plain-English Prompts</span>
       <a href="https://cloud.google.com/solutions/cortex" target="_blank" rel="noopener" class="pb-stat-chip" style="text-decoration:none; color:var(--google-blue);" title="Powered by Google Cloud Cortex Framework v7 BigQuery &amp; Dataform Data Products">🧱 Cortex Framework v7 ↗</a>
-      <a href="https://cloud.google.com/cortex/docs/overview" target="_blank" rel="noopener" class="pb-stat-chip" style="text-decoration:none; color:var(--text-secondary);" title="Official Google Cloud Cortex Framework Documentation">📘 Cortex Docs ↗</a>
       <a href="index.html" class="pb-stat-chip" style="text-decoration:none; color:var(--google-blue);">🌐 Open Web Portal &rarr;</a>
       <button class="pb-theme-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Switch between Light and Dark theme">🌙 Dark Theme</button>
     </div>
@@ -1115,10 +1223,19 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
 
   <script>
     const AGENTS = __AGENTS_JSON__;
+    const INDUSTRY_TABS = [
+      { key: 'core', icon: '🌐', label: 'Core 5-Step Flow' },
+      { key: 'retail_cpg', icon: '🛒', label: 'Retail & CPG' },
+      { key: 'automotive', icon: '🚗', label: 'Automotive OEM' },
+      { key: 'industrial_mfg', icon: '🏭', label: 'Industrial Mfg' },
+      { key: 'pharma', icon: '💊', label: 'Pharma & Life Sciences' },
+      { key: 'hightech_logistics', icon: '💻', label: 'High-Tech & Logistics' }
+    ];
     let currentStatusFilter = 'all';
     let currentTierFilter = 'all';
     let currentPillarFilter = 'all';
     let currentSearchQuery = '';
+    let currentPromptTab = 'core';
     let currentSelectedId = AGENTS.length > 0 ? AGENTS[0].id : null;
 
     function applyTheme(theme) {
@@ -1172,10 +1289,65 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
       }
     }
 
-    function copyAgentPrompt(agId, promptIdx, btn) {
+    function copyAgentPrompt(agId, tabKey, promptIdx, btn) {
       const ag = AGENTS.find(a => a.id === agId);
-      if (!ag || !ag.prompts || !ag.prompts[promptIdx]) return;
-      copyTextValue(ag.prompts[promptIdx].text, btn);
+      if (!ag) return;
+      const list = tabKey === 'core' ? (ag.prompts || []) : ((ag.industry_prompts || {})[tabKey] || []);
+      if (!list[promptIdx]) return;
+      copyTextValue(list[promptIdx].text, btn);
+    }
+
+    function setPromptTab(tabKey) {
+      currentPromptTab = tabKey || 'core';
+      renderDetail();
+    }
+
+    function buildShareableOnePagerMarkdown(ag) {
+      const hw = ag.how_it_works || {};
+      const lines = [
+        '# ' + ag.name + ' — Executive Agent One-Pager',
+        '',
+        '- **Pillar & Sub-Pillar**: ' + ag.pillar_title + ' · ' + ag.sub_pillar,
+        '- **Primary Persona**: ' + ag.persona,
+        '- **Quantified Impact Benchmark**: ' + ag.roi_badge + (ag.baseline_vs_target ? ' (' + ag.baseline_vs_target + ')' : ''),
+        '- **Deployment**: ' + (ag.is_deployed ? ('Live in Gemini Enterprise — ' + ag.ge_url) : ('ADK + Low-Code Package (' + ag.build_tier + ')')),
+        '- **Multi-Industry Demo Data**: ' + (ag.fixture_table_count || 4) + ' enterprise tables · ' + (ag.fixture_row_count || 320) + ' records across 5 Industry Verticals (Retail & CPG, Automotive OEM, Industrial Manufacturing, Pharmaceuticals & Life Sciences, High-Tech Electronics & Logistics)',
+        '',
+        '## 1. Business Problem & Agentic AI Solution',
+        '- **Operational Problem**: ' + ag.problem,
+        '- **What the Agent Solves**: ' + ag.solution,
+        '- **Expected Outcome**: ' + ag.outcome,
+        '',
+        '## 2. How It Works (4-Stage Runtime Flow)',
+        '1. **Trigger & Inputs**: ' + (hw.trigger || ('Live ' + ag.sub_pillar + ' event or ' + ag.persona + ' query')),
+        '2. **Deterministic Reasoning & Solver**: ' + ag.solver_stack,
+        '3. **Connected Systems**: ' + (ag.connectors || []).map(c => c[0]).join(' · '),
+        '4. **Governed Action & Human-in-the-Loop Sign-Off**: ' + ag.api_writeback,
+        '',
+        '## 3. Core 5-Step Demo Flow Prompts',
+      ];
+      (ag.prompts || []).forEach((p, idx) => {
+        lines.push((idx + 1) + '. **' + p.tag + '**: ' + p.text);
+      });
+      lines.push('', '## 4. Industry-Specific Demo Prompts (5 Verticals)');
+      INDUSTRY_TABS.filter(t => t.key !== 'core').forEach(t => {
+        const list = (ag.industry_prompts || {})[t.key] || [];
+        lines.push('', '### ' + t.icon + ' ' + t.label);
+        list.forEach((p, idx) => {
+          lines.push((idx + 1) + '. **' + p.tag + '**: ' + p.text);
+        });
+      });
+      return lines.join('\n');
+    }
+
+    function copyAgentOnePager(agId, btn) {
+      const ag = AGENTS.find(a => a.id === agId);
+      if (!ag) return;
+      copyTextValue(buildShareableOnePagerMarkdown(ag), btn);
+    }
+
+    function printAgentOnePager() {
+      window.print();
     }
 
     function copyTerminalCommand(agId, btn) {
@@ -1379,11 +1551,25 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
         </div>
       `;
 
-      const promptsHtml = (ag.prompts || []).map((p, i) => `
+      const activePromptList = currentPromptTab === 'core'
+        ? (ag.prompts || [])
+        : ((ag.industry_prompts || {})[currentPromptTab] || []);
+
+      const promptTabsHtml = INDUSTRY_TABS.map(t => {
+        const count = t.key === 'core'
+          ? (ag.prompts || []).length
+          : (((ag.industry_prompts || {})[t.key]) || []).length;
+        return `<button type="button" class="pb-ind-tab ${currentPromptTab === t.key ? 'active' : ''}" onclick="setPromptTab('${t.key}')">${t.icon} ${escapeHtml(t.label)} <span style="opacity:0.78; font-size:11px;">(${count})</span></button>`;
+      }).join('');
+
+      const promptsHtml = activePromptList.map((p, i) => `
         <div class="pb-prompt-card">
           <div class="pb-prompt-header">
-            <span class="pb-prompt-tag">Prompt ${i + 1} · ${escapeHtml(p.tag)}</span>
-            <button class="pb-copy-btn" onclick="copyAgentPrompt('${escapeHtml(ag.id)}', ${i}, this)">
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <span class="pb-prompt-tag">Prompt ${i + 1} · ${escapeHtml(p.tag)}</span>
+              ${p.output_hint ? `<span class="pb-output-pill">${escapeHtml(p.output_hint)}</span>` : ''}
+            </div>
+            <button class="pb-copy-btn" onclick="copyAgentPrompt('${escapeHtml(ag.id)}', '${escapeHtml(currentPromptTab)}', ${i}, this)">
               📋 Copy Prompt
             </button>
           </div>
@@ -1414,10 +1600,25 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
           <div class="pb-hero-persona">
             <span>👤 Primary Persona: <strong>${escapeHtml(ag.persona)}</strong></span>
             <span>&bull;</span>
-            <span>High-Code ADK: <code>agents/${escapeHtml(ag.id)}</code></span>
+            <span>📊 Demo Data: <strong>${ag.fixture_table_count || 4} Tables · ${(ag.fixture_row_count || 320).toLocaleString()} Multi-Industry Records</strong></span>
             <span>&bull;</span>
-            <span>Low-Code Designer: <code>${escapeHtml(ag.low_code_bundle || ('agents/' + ag.id + '/low_code/gemini_enterprise_agent_designer.yaml'))}</code></span>
+            <span>ADK Package: <code>agents/${escapeHtml(ag.id)}</code></span>
             ${ag.ge_id ? `<span>&bull;</span><span>Gemini Enterprise ID: <code>${escapeHtml(ag.ge_id)}</code></span>` : ''}
+          </div>
+          <div class="pb-onepager-bar">
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:13px; color:var(--text-secondary);">
+              <strong style="color:var(--text-title);">🌐 Multi-Industry Ready:</strong>
+              <span>Retail &amp; CPG · Automotive OEM · Industrial Mfg · Pharma · High-Tech &amp; Logistics</span>
+            </div>
+            <div class="pb-onepager-actions">
+              ${geLaunchBtn}
+              <button type="button" class="pb-secondary-btn" onclick="copyAgentOnePager('${escapeHtml(ag.id)}', this)">
+                <span>📄 Copy Shareable One-Pager (Markdown)</span>
+              </button>
+              <button type="button" class="pb-secondary-btn" onclick="printAgentOnePager()">
+                <span>🖨️ Print / Save One-Pager PDF</span>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -1462,12 +1663,15 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
           ${stackSummaryHtml}
         </div>
 
-        <!-- 4. Prompts -->
+        <!-- 4. Multi-Industry Prompts -->
         <div class="pb-content-card">
-          <div class="pb-section-title">💬 4 · 5 Conversational Plain-English Test Prompts (Ready to Paste)</div>
-          <p style="font-size:14px; color:var(--text-muted); margin-bottom:16px;">
-            Written in natural business English with zero internal table names or developer syntax. Click <strong>Copy Prompt</strong> and paste directly into Gemini Enterprise or the ADK Web Runner:
+          <div class="pb-section-title">💬 4 · Multi-Industry Plain-English Prompts &amp; Demo Flow (15 Ready-to-Paste Prompts)</div>
+          <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+            Written in natural business English with zero internal table names or developer syntax. Switch industry verticals below, then click <strong>Copy Prompt</strong> and paste directly into Gemini Enterprise:
           </p>
+          <div class="pb-ind-tabs">
+            ${promptTabsHtml}
+          </div>
           ${promptsHtml}
         </div>
 

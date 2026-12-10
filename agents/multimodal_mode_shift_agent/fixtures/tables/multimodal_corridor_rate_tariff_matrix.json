@@ -3,192 +3,608 @@
     "mode_code": "OCEAN_FCL_SUEZ",
     "transit_days": 34,
     "cost_per_kg_usd": 0.42,
-    "co2e_g_per_tkm": 11.2
+    "co2e_g_per_tkm": 11.2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID",
     "transit_days": 14,
     "cost_per_kg_usd": 1.85,
-    "co2e_g_per_tkm": 215.0
+    "co2e_g_per_tkm": 215.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT",
     "transit_days": 4,
     "cost_per_kg_usd": 5.9,
-    "co2e_g_per_tkm": 680.0
+    "co2e_g_per_tkm": 680.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R0305D",
     "transit_days": 27,
     "cost_per_kg_usd": 0.36,
-    "co2e_g_per_tkm": 10.3
+    "co2e_g_per_tkm": 10.3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R046EA",
     "transit_days": 15,
     "cost_per_kg_usd": 1.54,
-    "co2e_g_per_tkm": 255.85
+    "co2e_g_per_tkm": 255.85,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-R05484",
     "transit_days": 4,
     "cost_per_kg_usd": 7.38,
-    "co2e_g_per_tkm": 530.4
+    "co2e_g_per_tkm": 530.4,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R064DE",
     "transit_days": 28,
     "cost_per_kg_usd": 0.45,
-    "co2e_g_per_tkm": 8.74
+    "co2e_g_per_tkm": 8.74,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R077AA",
     "transit_days": 13,
     "cost_per_kg_usd": 2.09,
-    "co2e_g_per_tkm": 242.95
+    "co2e_g_per_tkm": 242.95,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-18",
     "transit_days": 22,
     "cost_per_kg_usd": 0.27,
-    "co2e_g_per_tkm": 7.54
+    "co2e_g_per_tkm": 7.54,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-19",
     "transit_days": 11,
     "cost_per_kg_usd": 1.1,
-    "co2e_g_per_tkm": 170.86
+    "co2e_g_per_tkm": 170.86,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-20",
     "transit_days": 3,
     "cost_per_kg_usd": 4.18,
-    "co2e_g_per_tkm": 528.7
+    "co2e_g_per_tkm": 528.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R0305D-21",
     "transit_days": 13,
     "cost_per_kg_usd": 0.18,
-    "co2e_g_per_tkm": 5.41
+    "co2e_g_per_tkm": 5.41,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-22",
     "transit_days": 18,
     "cost_per_kg_usd": 2.01,
-    "co2e_g_per_tkm": 326.78
+    "co2e_g_per_tkm": 326.78,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-R05585",
     "transit_days": 4,
     "cost_per_kg_usd": 8.46,
-    "co2e_g_per_tkm": 619.1
+    "co2e_g_per_tkm": 619.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R064DE-24",
     "transit_days": 26,
     "cost_per_kg_usd": 0.41,
-    "co2e_g_per_tkm": 8.53
+    "co2e_g_per_tkm": 8.53,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-25",
     "transit_days": 12,
     "cost_per_kg_usd": 1.93,
-    "co2e_g_per_tkm": 274.34
+    "co2e_g_per_tkm": 274.34,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-26",
     "transit_days": 35,
     "cost_per_kg_usd": 0.5,
-    "co2e_g_per_tkm": 14.67
+    "co2e_g_per_tkm": 14.67,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-27",
     "transit_days": 10,
     "cost_per_kg_usd": 1.67,
-    "co2e_g_per_tkm": 191.79
+    "co2e_g_per_tkm": 191.79,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-28",
     "transit_days": 3,
     "cost_per_kg_usd": 2.96,
-    "co2e_g_per_tkm": 359.23
+    "co2e_g_per_tkm": 359.23,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R0305D-29",
     "transit_days": 18,
     "cost_per_kg_usd": 0.3,
-    "co2e_g_per_tkm": 7.7
+    "co2e_g_per_tkm": 7.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-30",
     "transit_days": 11,
     "cost_per_kg_usd": 1.23,
-    "co2e_g_per_tkm": 207.37
+    "co2e_g_per_tkm": 207.37,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-R05641",
     "transit_days": 3,
     "cost_per_kg_usd": 4.51,
-    "co2e_g_per_tkm": 279.73
+    "co2e_g_per_tkm": 279.73,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R064DE-32",
     "transit_days": 40,
     "cost_per_kg_usd": 0.61,
-    "co2e_g_per_tkm": 9.01
+    "co2e_g_per_tkm": 9.01,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-33",
     "transit_days": 7,
     "cost_per_kg_usd": 1.41,
-    "co2e_g_per_tkm": 163.62
+    "co2e_g_per_tkm": 163.62,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-34",
     "transit_days": 13,
     "cost_per_kg_usd": 0.21,
-    "co2e_g_per_tkm": 4.21
+    "co2e_g_per_tkm": 4.21,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-35",
     "transit_days": 7,
     "cost_per_kg_usd": 1.07,
-    "co2e_g_per_tkm": 141.2
+    "co2e_g_per_tkm": 141.2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-36",
     "transit_days": 3,
     "cost_per_kg_usd": 4.09,
-    "co2e_g_per_tkm": 525.16
+    "co2e_g_per_tkm": 525.16,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R0305D-37",
     "transit_days": 38,
     "cost_per_kg_usd": 0.49,
-    "co2e_g_per_tkm": 14.7
+    "co2e_g_per_tkm": 14.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-38",
     "transit_days": 11,
     "cost_per_kg_usd": 1.1,
-    "co2e_g_per_tkm": 170.46
+    "co2e_g_per_tkm": 170.46,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "DIRECT_AIR_FREIGHT-R05697",
     "transit_days": 6,
     "cost_per_kg_usd": 9.01,
-    "co2e_g_per_tkm": 732.87
+    "co2e_g_per_tkm": 732.87,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "OCEAN_FCL_SUEZ-R064DE-40",
     "transit_days": 20,
     "cost_per_kg_usd": 0.28,
-    "co2e_g_per_tkm": 6.98
+    "co2e_g_per_tkm": 6.98,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-41",
     "transit_days": 5,
     "cost_per_kg_usd": 0.83,
-    "co2e_g_per_tkm": 121.88
+    "co2e_g_per_tkm": 121.88,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ",
+    "transit_days": 40,
+    "cost_per_kg_usd": 0.35,
+    "co2e_g_per_tkm": 11.95,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID",
+    "transit_days": 12,
+    "cost_per_kg_usd": 1.74,
+    "co2e_g_per_tkm": 224.21,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT",
+    "transit_days": 3,
+    "cost_per_kg_usd": 6.61,
+    "co2e_g_per_tkm": 717.45,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D",
+    "transit_days": 22,
+    "cost_per_kg_usd": 0.34,
+    "co2e_g_per_tkm": 10.97,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA",
+    "transit_days": 17,
+    "cost_per_kg_usd": 1.63,
+    "co2e_g_per_tkm": 270.49,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05484",
+    "transit_days": 4,
+    "cost_per_kg_usd": 8.17,
+    "co2e_g_per_tkm": 520.85,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE",
+    "transit_days": 31,
+    "cost_per_kg_usd": 0.43,
+    "co2e_g_per_tkm": 9.02,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA",
+    "transit_days": 11,
+    "cost_per_kg_usd": 1.78,
+    "co2e_g_per_tkm": 226.86,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-18",
+    "transit_days": 21,
+    "cost_per_kg_usd": 0.24,
+    "co2e_g_per_tkm": 8.8,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-19",
+    "transit_days": 13,
+    "cost_per_kg_usd": 1.19,
+    "co2e_g_per_tkm": 146.44,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-20",
+    "transit_days": 3,
+    "cost_per_kg_usd": 4.26,
+    "co2e_g_per_tkm": 545.64,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D-21",
+    "transit_days": 13,
+    "cost_per_kg_usd": 0.18,
+    "co2e_g_per_tkm": 4.77,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-22",
+    "transit_days": 20,
+    "cost_per_kg_usd": 2.04,
+    "co2e_g_per_tkm": 356.9,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05585",
+    "transit_days": 4,
+    "cost_per_kg_usd": 9.42,
+    "co2e_g_per_tkm": 701.79,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE-24",
+    "transit_days": 26,
+    "cost_per_kg_usd": 0.43,
+    "co2e_g_per_tkm": 7.17,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-25",
+    "transit_days": 11,
+    "cost_per_kg_usd": 1.84,
+    "co2e_g_per_tkm": 282.83,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-26",
+    "transit_days": 34,
+    "cost_per_kg_usd": 0.41,
+    "co2e_g_per_tkm": 14.02,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-27",
+    "transit_days": 8,
+    "cost_per_kg_usd": 1.44,
+    "co2e_g_per_tkm": 216.3,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-28",
+    "transit_days": 3,
+    "cost_per_kg_usd": 3.42,
+    "co2e_g_per_tkm": 411.86,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D-29",
+    "transit_days": 19,
+    "cost_per_kg_usd": 0.3,
+    "co2e_g_per_tkm": 6.44,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-30",
+    "transit_days": 9,
+    "cost_per_kg_usd": 1.41,
+    "co2e_g_per_tkm": 232.08,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05641",
+    "transit_days": 3,
+    "cost_per_kg_usd": 3.71,
+    "co2e_g_per_tkm": 320.62,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE-32",
+    "transit_days": 44,
+    "cost_per_kg_usd": 0.66,
+    "co2e_g_per_tkm": 7.56,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-33",
+    "transit_days": 8,
+    "cost_per_kg_usd": 1.55,
+    "co2e_g_per_tkm": 190.72,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-34",
+    "transit_days": 14,
+    "cost_per_kg_usd": 0.24,
+    "co2e_g_per_tkm": 4.55,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-35",
+    "transit_days": 7,
+    "cost_per_kg_usd": 1.21,
+    "co2e_g_per_tkm": 166.11,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-36",
+    "transit_days": 3,
+    "cost_per_kg_usd": 3.5,
+    "co2e_g_per_tkm": 551.06,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D-37",
+    "transit_days": 33,
+    "cost_per_kg_usd": 0.55,
+    "co2e_g_per_tkm": 13.6,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-38",
+    "transit_days": 9,
+    "cost_per_kg_usd": 1.26,
+    "co2e_g_per_tkm": 184.7,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05697",
+    "transit_days": 7,
+    "cost_per_kg_usd": 9.9,
+    "co2e_g_per_tkm": 834.45,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE-40",
+    "transit_days": 18,
+    "cost_per_kg_usd": 0.26,
+    "co2e_g_per_tkm": 5.81,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-41",
+    "transit_days": 6,
+    "cost_per_kg_usd": 0.8,
+    "co2e_g_per_tkm": 101.74,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ",
+    "transit_days": 28,
+    "cost_per_kg_usd": 0.39,
+    "co2e_g_per_tkm": 9.79,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID",
+    "transit_days": 15,
+    "cost_per_kg_usd": 1.99,
+    "co2e_g_per_tkm": 239.69,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT",
+    "transit_days": 4,
+    "cost_per_kg_usd": 6.03,
+    "co2e_g_per_tkm": 761.76,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D",
+    "transit_days": 28,
+    "cost_per_kg_usd": 0.37,
+    "co2e_g_per_tkm": 10.76,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA",
+    "transit_days": 12,
+    "cost_per_kg_usd": 1.29,
+    "co2e_g_per_tkm": 270.68,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05484",
+    "transit_days": 3,
+    "cost_per_kg_usd": 6.54,
+    "co2e_g_per_tkm": 495.84,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE",
+    "transit_days": 25,
+    "cost_per_kg_usd": 0.42,
+    "co2e_g_per_tkm": 8.86,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA",
+    "transit_days": 12,
+    "cost_per_kg_usd": 2.36,
+    "co2e_g_per_tkm": 278.2,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-18",
+    "transit_days": 25,
+    "cost_per_kg_usd": 0.29,
+    "co2e_g_per_tkm": 6.93,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-19",
+    "transit_days": 9,
+    "cost_per_kg_usd": 0.96,
+    "co2e_g_per_tkm": 193.62,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-20",
+    "transit_days": 3,
+    "cost_per_kg_usd": 4.16,
+    "co2e_g_per_tkm": 534.22,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R0305D-21",
+    "transit_days": 15,
+    "cost_per_kg_usd": 0.2,
+    "co2e_g_per_tkm": 5.96,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R046EA-22",
+    "transit_days": 20,
+    "cost_per_kg_usd": 1.91,
+    "co2e_g_per_tkm": 371.84,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "DIRECT_AIR_FREIGHT-R05585",
+    "transit_days": 4,
+    "cost_per_kg_usd": 8.72,
+    "co2e_g_per_tkm": 585.22,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "OCEAN_FCL_SUEZ-R064DE-24",
+    "transit_days": 25,
+    "cost_per_kg_usd": 0.35,
+    "co2e_g_per_tkm": 8.76,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "mode_code": "SEA_AIR_DXB_HYBRID-R077AA-25",
+    "transit_days": 10,
+    "cost_per_kg_usd": 2.15,
+    "co2e_g_per_tkm": 248.96,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

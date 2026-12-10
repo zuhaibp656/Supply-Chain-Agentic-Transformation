@@ -5,7 +5,8 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 22040.0,
     "backhaul_sweep_cost_usd": 420.0,
-    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP"
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-702",
@@ -13,7 +14,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 15080.0,
     "backhaul_sweep_cost_usd": 380.0,
-    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP"
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-703",
@@ -21,7 +23,8 @@
     "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
     "lost_fee_exposure_usd": 63700.0,
     "backhaul_sweep_cost_usd": 890.0,
-    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY"
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-704",
@@ -29,7 +32,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 50320.0,
     "backhaul_sweep_cost_usd": 640.0,
-    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK"
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-705",
@@ -37,7 +41,8 @@
     "asset_type": "PECO_BLOCK_PALLET",
     "lost_fee_exposure_usd": 0.0,
     "backhaul_sweep_cost_usd": 0.0,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-706",
@@ -45,7 +50,8 @@
     "asset_type": "INSULATED_DAIRY_ROLLCAGE",
     "lost_fee_exposure_usd": 88150.0,
     "backhaul_sweep_cost_usd": 710.0,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-707",
@@ -53,7 +59,8 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 16340.0,
     "backhaul_sweep_cost_usd": 490.0,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-708",
@@ -61,7 +68,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 8990.0,
     "backhaul_sweep_cost_usd": 310.0,
-    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP"
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-767",
@@ -69,7 +77,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 8497.64,
     "backhaul_sweep_cost_usd": 214.41,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-775",
@@ -77,7 +86,8 @@
     "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
     "lost_fee_exposure_usd": 14624.31,
     "backhaul_sweep_cost_usd": 319.36,
-    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP"
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-783",
@@ -85,7 +95,8 @@
     "asset_type": "PECO_BLOCK_PALLET",
     "lost_fee_exposure_usd": 84288.63,
     "backhaul_sweep_cost_usd": 1015.4,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-791",
@@ -93,7 +104,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 63835.81,
     "backhaul_sweep_cost_usd": 811.37,
-    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP"
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-799",
@@ -101,7 +113,8 @@
     "asset_type": "PECO_BLOCK_PALLET",
     "lost_fee_exposure_usd": 0.1,
     "backhaul_sweep_cost_usd": 0.1,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-807",
@@ -109,7 +122,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 51987.69,
     "backhaul_sweep_cost_usd": 376.92,
-    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY"
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-815",
@@ -117,7 +131,8 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 14403.71,
     "backhaul_sweep_cost_usd": 354.03,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-823",
@@ -125,7 +140,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 4661.18,
     "backhaul_sweep_cost_usd": 141.61,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-823",
@@ -133,7 +149,8 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 29670.77,
     "backhaul_sweep_cost_usd": 639.96,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-831",
@@ -141,7 +158,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 8853.26,
     "backhaul_sweep_cost_usd": 232.11,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-839",
@@ -149,7 +167,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 26397.27,
     "backhaul_sweep_cost_usd": 347.37,
-    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK"
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-847",
@@ -157,7 +176,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 76844.83,
     "backhaul_sweep_cost_usd": 979.77,
-    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP"
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-855",
@@ -165,7 +185,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 0.1,
     "backhaul_sweep_cost_usd": 0.1,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-863",
@@ -173,7 +194,8 @@
     "asset_type": "PECO_BLOCK_PALLET",
     "lost_fee_exposure_usd": 67536.7,
     "backhaul_sweep_cost_usd": 597.91,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-871",
@@ -181,7 +203,8 @@
     "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
     "lost_fee_exposure_usd": 15565.02,
     "backhaul_sweep_cost_usd": 423.74,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-879",
@@ -189,7 +212,8 @@
     "asset_type": "INSULATED_DAIRY_ROLLCAGE",
     "lost_fee_exposure_usd": 9535.82,
     "backhaul_sweep_cost_usd": 245.5,
-    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH"
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-879",
@@ -197,7 +221,8 @@
     "asset_type": "IFCO_FOLDING_RPC_TOTE",
     "lost_fee_exposure_usd": 19788.7,
     "backhaul_sweep_cost_usd": 406.68,
-    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY"
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-887",
@@ -205,7 +230,8 @@
     "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
     "lost_fee_exposure_usd": 14078.88,
     "backhaul_sweep_cost_usd": 359.92,
-    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP"
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-895",
@@ -213,7 +239,8 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 77021.68,
     "backhaul_sweep_cost_usd": 916.24,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-903",
@@ -221,7 +248,8 @@
     "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
     "lost_fee_exposure_usd": 45980.11,
     "backhaul_sweep_cost_usd": 567.63,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-911",
@@ -229,7 +257,8 @@
     "asset_type": "INSULATED_DAIRY_ROLLCAGE",
     "lost_fee_exposure_usd": 0.1,
     "backhaul_sweep_cost_usd": 0.1,
-    "reclamation_action": "WITHIN_GRACE_NO_ACTION"
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-919",
@@ -237,7 +266,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 72445.32,
     "backhaul_sweep_cost_usd": 527.25,
-    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP"
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-927",
@@ -245,7 +275,8 @@
     "asset_type": "AUTO_STEEL_STILLAGE_RACK",
     "lost_fee_exposure_usd": 10209.57,
     "backhaul_sweep_cost_usd": 298.94,
-    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE"
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "sweep_id": "SWP-935",
@@ -253,6 +284,487 @@
     "asset_type": "CHEP_48X40_BLUE_PALLET",
     "lost_fee_exposure_usd": 4589.5,
     "backhaul_sweep_cost_usd": 155.72,
-    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK"
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "sweep_id": "SWP-AUTO-101",
+    "custodian_id": "CUST-AUTO-101",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 20111.94,
+    "backhaul_sweep_cost_usd": 421.21,
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-102",
+    "custodian_id": "CUST-AUTO-102",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 14005.1,
+    "backhaul_sweep_cost_usd": 313.79,
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-103",
+    "custodian_id": "CUST-AUTO-103",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 60329.0,
+    "backhaul_sweep_cost_usd": 1010.79,
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-104",
+    "custodian_id": "CUST-AUTO-104",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 44668.06,
+    "backhaul_sweep_cost_usd": 684.24,
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-105",
+    "custodian_id": "CUST-AUTO-105",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 0.01,
+    "backhaul_sweep_cost_usd": 0.01,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-106",
+    "custodian_id": "CUST-AUTO-106",
+    "asset_type": "INSULATED_DAIRY_ROLLCAGE",
+    "lost_fee_exposure_usd": 100367.59,
+    "backhaul_sweep_cost_usd": 673.96,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-107",
+    "custodian_id": "CUST-AUTO-107",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 18481.19,
+    "backhaul_sweep_cost_usd": 516.28,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-108",
+    "custodian_id": "CUST-AUTO-108",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 7815.19,
+    "backhaul_sweep_cost_usd": 351.07,
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-109",
+    "custodian_id": "CUST-AUTO-109",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 9605.05,
+    "backhaul_sweep_cost_usd": 211.71,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-110",
+    "custodian_id": "CUST-AUTO-110",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 13181.77,
+    "backhaul_sweep_cost_usd": 331.89,
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-111",
+    "custodian_id": "CUST-AUTO-111",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 88749.18,
+    "backhaul_sweep_cost_usd": 1074.98,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-AUTO-112",
+    "custodian_id": "CUST-AUTO-112",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 61882.43,
+    "backhaul_sweep_cost_usd": 946.9,
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "sweep_id": "SWP-MFG-101",
+    "custodian_id": "CUST-MFG-101",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 0.1,
+    "backhaul_sweep_cost_usd": 0.09,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-102",
+    "custodian_id": "CUST-MFG-102",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 49161.64,
+    "backhaul_sweep_cost_usd": 314.09,
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-103",
+    "custodian_id": "CUST-MFG-103",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 12267.35,
+    "backhaul_sweep_cost_usd": 303.18,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-104",
+    "custodian_id": "CUST-MFG-104",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 5359.24,
+    "backhaul_sweep_cost_usd": 146.25,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-105",
+    "custodian_id": "CUST-MFG-105",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 26252.7,
+    "backhaul_sweep_cost_usd": 607.25,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-106",
+    "custodian_id": "CUST-MFG-106",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 9388.71,
+    "backhaul_sweep_cost_usd": 242.97,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-107",
+    "custodian_id": "CUST-MFG-107",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 28677.99,
+    "backhaul_sweep_cost_usd": 319.61,
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-108",
+    "custodian_id": "CUST-MFG-108",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 74465.71,
+    "backhaul_sweep_cost_usd": 1119.8,
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-109",
+    "custodian_id": "CUST-MFG-109",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 0.08,
+    "backhaul_sweep_cost_usd": 0.08,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-110",
+    "custodian_id": "CUST-MFG-110",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 65372.82,
+    "backhaul_sweep_cost_usd": 633.86,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-111",
+    "custodian_id": "CUST-MFG-111",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 13217.19,
+    "backhaul_sweep_cost_usd": 479.72,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-MFG-112",
+    "custodian_id": "CUST-MFG-112",
+    "asset_type": "INSULATED_DAIRY_ROLLCAGE",
+    "lost_fee_exposure_usd": 8063.11,
+    "backhaul_sweep_cost_usd": 252.48,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-101",
+    "custodian_id": "CUST-PHARMA-101",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 17594.53,
+    "backhaul_sweep_cost_usd": 451.63,
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-102",
+    "custodian_id": "CUST-PHARMA-102",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 15558.85,
+    "backhaul_sweep_cost_usd": 361.35,
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-103",
+    "custodian_id": "CUST-PHARMA-103",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 88695.09,
+    "backhaul_sweep_cost_usd": 759.89,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-104",
+    "custodian_id": "CUST-PHARMA-104",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 48976.17,
+    "backhaul_sweep_cost_usd": 518.18,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-105",
+    "custodian_id": "CUST-PHARMA-105",
+    "asset_type": "INSULATED_DAIRY_ROLLCAGE",
+    "lost_fee_exposure_usd": 0.11,
+    "backhaul_sweep_cost_usd": 0.11,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-106",
+    "custodian_id": "CUST-PHARMA-106",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 75261.99,
+    "backhaul_sweep_cost_usd": 592.35,
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-107",
+    "custodian_id": "CUST-PHARMA-107",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 11900.27,
+    "backhaul_sweep_cost_usd": 283.98,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-108",
+    "custodian_id": "CUST-PHARMA-108",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 4908.38,
+    "backhaul_sweep_cost_usd": 156.95,
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-109",
+    "custodian_id": "CUST-PHARMA-109",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 19873.91,
+    "backhaul_sweep_cost_usd": 408.66,
+    "reclamation_action": "DEDICATED_EMPTY_BACKHAUL_SWEEP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-110",
+    "custodian_id": "CUST-PHARMA-110",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 14043.1,
+    "backhaul_sweep_cost_usd": 351.55,
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-111",
+    "custodian_id": "CUST-PHARMA-111",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 63791.73,
+    "backhaul_sweep_cost_usd": 981.31,
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-PHARMA-112",
+    "custodian_id": "CUST-PHARMA-112",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 52801.78,
+    "backhaul_sweep_cost_usd": 632.86,
+    "reclamation_action": "MILKRUN_RETURN_LOOP_LOCK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "sweep_id": "SWP-TECH-101",
+    "custodian_id": "CUST-TECH-101",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 0.01,
+    "backhaul_sweep_cost_usd": 0.01,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-102",
+    "custodian_id": "CUST-TECH-102",
+    "asset_type": "INSULATED_DAIRY_ROLLCAGE",
+    "lost_fee_exposure_usd": 97321.13,
+    "backhaul_sweep_cost_usd": 703.87,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-103",
+    "custodian_id": "CUST-TECH-103",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 14522.34,
+    "backhaul_sweep_cost_usd": 418.73,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-104",
+    "custodian_id": "CUST-TECH-104",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 8527.19,
+    "backhaul_sweep_cost_usd": 360.89,
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-105",
+    "custodian_id": "CUST-TECH-105",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 8158.07,
+    "backhaul_sweep_cost_usd": 187.93,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-106",
+    "custodian_id": "CUST-TECH-106",
+    "asset_type": "VAQTEC_VIP_CRYO_SHIPPER",
+    "lost_fee_exposure_usd": 15682.53,
+    "backhaul_sweep_cost_usd": 341.66,
+    "reclamation_action": "COLLAPSED_RPC_BACKHAUL_PICKUP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-107",
+    "custodian_id": "CUST-TECH-107",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 99339.21,
+    "backhaul_sweep_cost_usd": 1074.62,
+    "reclamation_action": "SWEEP_OR_45D_DEPOSIT_INVOICE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-108",
+    "custodian_id": "CUST-TECH-108",
+    "asset_type": "IFCO_FOLDING_RPC_TOTE",
+    "lost_fee_exposure_usd": 70316.42,
+    "backhaul_sweep_cost_usd": 835.91,
+    "reclamation_action": "URBAN_REVERSE_VAN_SWEEP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-109",
+    "custodian_id": "CUST-TECH-109",
+    "asset_type": "PECO_BLOCK_PALLET",
+    "lost_fee_exposure_usd": 0.08,
+    "backhaul_sweep_cost_usd": 0.11,
+    "reclamation_action": "WITHIN_GRACE_NO_ACTION",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-110",
+    "custodian_id": "CUST-TECH-110",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 50434.3,
+    "backhaul_sweep_cost_usd": 426.58,
+    "reclamation_action": "PRIORITY_COURIER_CRYO_RECOVERY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-111",
+    "custodian_id": "CUST-TECH-111",
+    "asset_type": "CHEP_48X40_BLUE_PALLET",
+    "lost_fee_exposure_usd": 16576.37,
+    "backhaul_sweep_cost_usd": 398.13,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "sweep_id": "SWP-TECH-112",
+    "custodian_id": "CUST-TECH-112",
+    "asset_type": "AUTO_STEEL_STILLAGE_RACK",
+    "lost_fee_exposure_usd": 4337.32,
+    "backhaul_sweep_cost_usd": 141.36,
+    "reclamation_action": "REEFER_DEADHEAD_SWEEP_DISPATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

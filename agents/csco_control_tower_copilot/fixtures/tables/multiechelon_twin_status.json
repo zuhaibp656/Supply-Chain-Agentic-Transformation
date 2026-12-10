@@ -8,7 +8,8 @@
     "days_of_supply": 22.4,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 42,
-    "active_outbound_orders": 1280
+    "active_outbound_orders": 1280,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC",
@@ -19,7 +20,8 @@
     "days_of_supply": 11.2,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 18,
-    "active_outbound_orders": 840
+    "active_outbound_orders": 840,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY",
@@ -30,7 +32,8 @@
     "days_of_supply": 6.8,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 12,
-    "active_outbound_orders": 310
+    "active_outbound_orders": 310,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R034E0",
@@ -41,7 +44,8 @@
     "days_of_supply": 25.31,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 45,
-    "active_outbound_orders": 998
+    "active_outbound_orders": 998,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R04B34",
@@ -52,7 +56,8 @@
     "days_of_supply": 10.3,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 15,
-    "active_outbound_orders": 722
+    "active_outbound_orders": 722,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-R055AB",
@@ -63,7 +68,8 @@
     "days_of_supply": 5.64,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 14,
-    "active_outbound_orders": 388
+    "active_outbound_orders": 388,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R06270",
@@ -74,7 +80,8 @@
     "days_of_supply": 20.61,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 36,
-    "active_outbound_orders": 1523
+    "active_outbound_orders": 1523,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R0774B",
@@ -85,7 +92,8 @@
     "days_of_supply": 10.3,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 17,
-    "active_outbound_orders": 1000
+    "active_outbound_orders": 1000,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-18",
@@ -96,7 +104,8 @@
     "days_of_supply": 32.64,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 63,
-    "active_outbound_orders": 1646
+    "active_outbound_orders": 1646,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-19",
@@ -107,7 +116,8 @@
     "days_of_supply": 12.31,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 22,
-    "active_outbound_orders": 1011
+    "active_outbound_orders": 1011,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-20",
@@ -118,7 +128,8 @@
     "days_of_supply": 4.07,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 7,
-    "active_outbound_orders": 209
+    "active_outbound_orders": 209,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R034E87",
@@ -129,7 +140,8 @@
     "days_of_supply": 11.04,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 22,
-    "active_outbound_orders": 435
+    "active_outbound_orders": 435,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R04B128",
@@ -140,7 +152,8 @@
     "days_of_supply": 8.13,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 13,
-    "active_outbound_orders": 545
+    "active_outbound_orders": 545,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-R055AB-23",
@@ -151,7 +164,8 @@
     "days_of_supply": 4.14,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 9,
-    "active_outbound_orders": 316
+    "active_outbound_orders": 316,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R06378",
@@ -162,7 +176,8 @@
     "days_of_supply": 9.01,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 18,
-    "active_outbound_orders": 574
+    "active_outbound_orders": 574,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R0774B-25",
@@ -173,7 +188,8 @@
     "days_of_supply": 14.17,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 22,
-    "active_outbound_orders": 1385
+    "active_outbound_orders": 1385,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-26",
@@ -184,7 +200,8 @@
     "days_of_supply": 29.53,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 57,
-    "active_outbound_orders": 1716
+    "active_outbound_orders": 1716,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-27",
@@ -195,7 +212,8 @@
     "days_of_supply": 7.56,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 10,
-    "active_outbound_orders": 459
+    "active_outbound_orders": 459,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-28",
@@ -206,7 +224,8 @@
     "days_of_supply": 8.7,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 15,
-    "active_outbound_orders": 449
+    "active_outbound_orders": 449,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R034E143",
@@ -217,7 +236,8 @@
     "days_of_supply": 25.46,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 55,
-    "active_outbound_orders": 888
+    "active_outbound_orders": 888,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R04B184",
@@ -228,7 +248,8 @@
     "days_of_supply": 8.9,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 15,
-    "active_outbound_orders": 892
+    "active_outbound_orders": 892,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-R055AB-31",
@@ -239,7 +260,8 @@
     "days_of_supply": 3.55,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 8,
-    "active_outbound_orders": 226
+    "active_outbound_orders": 226,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R06434",
@@ -250,7 +272,8 @@
     "days_of_supply": 20.36,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 31,
-    "active_outbound_orders": 1060
+    "active_outbound_orders": 1060,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R0774B-33",
@@ -261,7 +284,8 @@
     "days_of_supply": 4.92,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 9,
-    "active_outbound_orders": 558
+    "active_outbound_orders": 558,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-34",
@@ -272,7 +296,8 @@
     "days_of_supply": 17.44,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 34,
-    "active_outbound_orders": 988
+    "active_outbound_orders": 988,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-35",
@@ -283,7 +308,8 @@
     "days_of_supply": 6.81,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 12,
-    "active_outbound_orders": 551
+    "active_outbound_orders": 551,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-36",
@@ -294,7 +320,8 @@
     "days_of_supply": 5.48,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 11,
-    "active_outbound_orders": 245
+    "active_outbound_orders": 245,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R034E199",
@@ -305,7 +332,8 @@
     "days_of_supply": 13.14,
     "safety_stock_health": "BELOW_BUFFER_RISK",
     "active_inbound_shipments": 24,
-    "active_outbound_orders": 624
+    "active_outbound_orders": 624,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R04B240",
@@ -316,7 +344,8 @@
     "days_of_supply": 6.16,
     "safety_stock_health": "CRITICAL_BUFFER_BREACH",
     "active_inbound_shipments": 9,
-    "active_outbound_orders": 421
+    "active_outbound_orders": 421,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-PLANT-GERMANY-R055AB-39",
@@ -327,7 +356,8 @@
     "days_of_supply": 4.75,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 12,
-    "active_outbound_orders": 375
+    "active_outbound_orders": 375,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-CENTRAL-US-R06490",
@@ -338,7 +368,8 @@
     "days_of_supply": 24.38,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 43,
-    "active_outbound_orders": 2015
+    "active_outbound_orders": 2015,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "node_id": "NODE-WEST-DC-R0774B-41",
@@ -349,6 +380,631 @@
     "days_of_supply": 15.73,
     "safety_stock_health": "OPTIMAL",
     "active_inbound_shipments": 22,
-    "active_outbound_orders": 1205
+    "active_outbound_orders": 1205,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "node_id": "AUTO-NODE-01",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 87.36,
+    "inventory_value_usd": 53472384,
+    "days_of_supply": 18.88,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 45,
+    "active_outbound_orders": 1297,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-02",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 36965764,
+    "days_of_supply": 11.03,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 15,
+    "active_outbound_orders": 1004,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-03",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 0,
+    "capacity_utilization_pct": 82.19,
+    "inventory_value_usd": 44489220,
+    "days_of_supply": 6.41,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 14,
+    "active_outbound_orders": 376,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-04",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1.03,
+    "capacity_utilization_pct": 94.41,
+    "inventory_value_usd": 67391510,
+    "days_of_supply": 24.86,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 47,
+    "active_outbound_orders": 901,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-05",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.79,
+    "capacity_utilization_pct": 89.63,
+    "inventory_value_usd": 35526908,
+    "days_of_supply": 9.61,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 16,
+    "active_outbound_orders": 597,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-06",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 0.05,
+    "capacity_utilization_pct": 81.79,
+    "inventory_value_usd": 41582408,
+    "days_of_supply": 5.58,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 12,
+    "active_outbound_orders": 409,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-07",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1.08,
+    "capacity_utilization_pct": 71.77,
+    "inventory_value_usd": 94528800,
+    "days_of_supply": 17.4,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 34,
+    "active_outbound_orders": 1530,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-08",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.77,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 28634343,
+    "days_of_supply": 10.37,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 14,
+    "active_outbound_orders": 1141,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-09",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 97.48,
+    "inventory_value_usd": 93142124,
+    "days_of_supply": 36.98,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 51,
+    "active_outbound_orders": 2001,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-10",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 30451787,
+    "days_of_supply": 10.7,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 22,
+    "active_outbound_orders": 973,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-11",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 80.31,
+    "inventory_value_usd": 28830188,
+    "days_of_supply": 3.86,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 7,
+    "active_outbound_orders": 200,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "AUTO-NODE-12",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 0.67,
+    "capacity_utilization_pct": 86.47,
+    "inventory_value_usd": 36327046,
+    "days_of_supply": 10.38,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 18,
+    "active_outbound_orders": 502,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "node_id": "MFG-NODE-01",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.98,
+    "capacity_utilization_pct": 76.15,
+    "inventory_value_usd": 20427856,
+    "days_of_supply": 9.36,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 11,
+    "active_outbound_orders": 561,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-02",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.11,
+    "capacity_utilization_pct": 79.15,
+    "inventory_value_usd": 21423964,
+    "days_of_supply": 4.21,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 8,
+    "active_outbound_orders": 300,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-03",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 0.89,
+    "capacity_utilization_pct": 74.99,
+    "inventory_value_usd": 36039387,
+    "days_of_supply": 9.0,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 21,
+    "active_outbound_orders": 493,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-04",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2.4,
+    "capacity_utilization_pct": 79.38,
+    "inventory_value_usd": 31058253,
+    "days_of_supply": 13.86,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 19,
+    "active_outbound_orders": 1312,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-05",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 78.99,
+    "inventory_value_usd": 76267524,
+    "days_of_supply": 27.9,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 58,
+    "active_outbound_orders": 1405,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-06",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 76.34,
+    "inventory_value_usd": 17158233,
+    "days_of_supply": 7.05,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 8,
+    "active_outbound_orders": 516,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-07",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 73.18,
+    "inventory_value_usd": 52939662,
+    "days_of_supply": 8.69,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 12,
+    "active_outbound_orders": 419,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-08",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.69,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 57243260,
+    "days_of_supply": 26.98,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 50,
+    "active_outbound_orders": 955,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-09",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 1.86,
+    "capacity_utilization_pct": 77.47,
+    "inventory_value_usd": 26085426,
+    "days_of_supply": 10.34,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 13,
+    "active_outbound_orders": 740,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-10",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.04,
+    "capacity_utilization_pct": 91.0,
+    "inventory_value_usd": 18037956,
+    "days_of_supply": 3.89,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 9,
+    "active_outbound_orders": 273,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-11",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1.32,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 70349054,
+    "days_of_supply": 18.77,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 30,
+    "active_outbound_orders": 1200,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "MFG-NODE-12",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.91,
+    "capacity_utilization_pct": 78.29,
+    "inventory_value_usd": 15544906,
+    "days_of_supply": 5.15,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 7,
+    "active_outbound_orders": 500,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "node_id": "PHARMA-NODE-01",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 88.9,
+    "inventory_value_usd": 53153619,
+    "days_of_supply": 19.57,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 32,
+    "active_outbound_orders": 1047,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-02",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 99.3,
+    "inventory_value_usd": 17179532,
+    "days_of_supply": 6.74,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 10,
+    "active_outbound_orders": 613,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-03",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 80.91,
+    "inventory_value_usd": 52200801,
+    "days_of_supply": 5.22,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 13,
+    "active_outbound_orders": 243,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-04",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.63,
+    "capacity_utilization_pct": 61.85,
+    "inventory_value_usd": 34190167,
+    "days_of_supply": 13.42,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 25,
+    "active_outbound_orders": 623,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-05",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 1.62,
+    "capacity_utilization_pct": 81.42,
+    "inventory_value_usd": 17983505,
+    "days_of_supply": 6.61,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 8,
+    "active_outbound_orders": 404,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-06",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 0.4,
+    "capacity_utilization_pct": 90.12,
+    "inventory_value_usd": 41590693,
+    "days_of_supply": 5.01,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 15,
+    "active_outbound_orders": 336,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-07",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1.41,
+    "capacity_utilization_pct": 76.13,
+    "inventory_value_usd": 102886270,
+    "days_of_supply": 25.8,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 47,
+    "active_outbound_orders": 1904,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-08",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 2.33,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 32393053,
+    "days_of_supply": 13.44,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 26,
+    "active_outbound_orders": 1067,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-09",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 87.56,
+    "inventory_value_usd": 78000624,
+    "days_of_supply": 25.92,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 40,
+    "active_outbound_orders": 1152,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-10",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 38481168,
+    "days_of_supply": 9.39,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 15,
+    "active_outbound_orders": 992,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-11",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 0,
+    "capacity_utilization_pct": 72.0,
+    "inventory_value_usd": 51783144,
+    "days_of_supply": 6.95,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 15,
+    "active_outbound_orders": 243,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "PHARMA-NODE-12",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.8,
+    "capacity_utilization_pct": 71.88,
+    "inventory_value_usd": 75409988,
+    "days_of_supply": 29.37,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 36,
+    "active_outbound_orders": 914,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "node_id": "TECH-NODE-01",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 2.24,
+    "capacity_utilization_pct": 88.88,
+    "inventory_value_usd": 27299914,
+    "days_of_supply": 9.77,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 16,
+    "active_outbound_orders": 849,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-02",
+    "name": "Stuttgart Advanced Battery Plant",
+    "echelon_level": 0.06,
+    "capacity_utilization_pct": 88.21,
+    "inventory_value_usd": 36027408,
+    "days_of_supply": 5.91,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 11,
+    "active_outbound_orders": 349,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-03",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1.23,
+    "capacity_utilization_pct": 68.1,
+    "inventory_value_usd": 79857000,
+    "days_of_supply": 21.63,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 42,
+    "active_outbound_orders": 1424,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-04",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.87,
+    "capacity_utilization_pct": 99.9,
+    "inventory_value_usd": 31958029,
+    "days_of_supply": 9.2,
+    "safety_stock_health": "BELOW_BUFFER_RISK",
+    "active_inbound_shipments": 19,
+    "active_outbound_orders": 969,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-05",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 77.53,
+    "inventory_value_usd": 97110653,
+    "days_of_supply": 34.97,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 76,
+    "active_outbound_orders": 1979,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-06",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2,
+    "capacity_utilization_pct": 91.91,
+    "inventory_value_usd": 36916514,
+    "days_of_supply": 14.42,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 26,
+    "active_outbound_orders": 1156,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-07",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 1,
+    "capacity_utilization_pct": 85.38,
+    "inventory_value_usd": 35009885,
+    "days_of_supply": 4.42,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 7,
+    "active_outbound_orders": 184,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-08",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 0.92,
+    "capacity_utilization_pct": 85.76,
+    "inventory_value_usd": 28680774,
+    "days_of_supply": 12.1,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 27,
+    "active_outbound_orders": 463,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-09",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 1.77,
+    "capacity_utilization_pct": 76.27,
+    "inventory_value_usd": 21804329,
+    "days_of_supply": 7.91,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 10,
+    "active_outbound_orders": 622,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-10",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 0.1,
+    "capacity_utilization_pct": 87.34,
+    "inventory_value_usd": 18719131,
+    "days_of_supply": 4.55,
+    "safety_stock_health": "OPTIMAL",
+    "active_inbound_shipments": 9,
+    "active_outbound_orders": 368,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-11",
+    "name": "Ontario California Regional DC",
+    "echelon_level": 0.82,
+    "capacity_utilization_pct": 98.37,
+    "inventory_value_usd": 47824762,
+    "days_of_supply": 10.34,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 16,
+    "active_outbound_orders": 541,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "node_id": "TECH-NODE-12",
+    "name": "Chicago Central Fulfillment Mega-Hub",
+    "echelon_level": 2.58,
+    "capacity_utilization_pct": 86.15,
+    "inventory_value_usd": 42447404,
+    "days_of_supply": 14.39,
+    "safety_stock_health": "CRITICAL_BUFFER_BREACH",
+    "active_inbound_shipments": 22,
+    "active_outbound_orders": 1369,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

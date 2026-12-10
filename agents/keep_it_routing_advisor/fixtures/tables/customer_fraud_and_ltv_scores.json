@@ -5,7 +5,8 @@
     "return_rate_12m_pct": 2.4,
     "fraud_abuse_score": 0.06,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3002",
@@ -13,7 +14,8 @@
     "return_rate_12m_pct": 4.1,
     "fraud_abuse_score": 0.11,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3003",
@@ -21,7 +23,8 @@
     "return_rate_12m_pct": 3.0,
     "fraud_abuse_score": 0.04,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3004",
@@ -29,7 +32,8 @@
     "return_rate_12m_pct": 3.8,
     "fraud_abuse_score": 0.09,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3005",
@@ -37,7 +41,8 @@
     "return_rate_12m_pct": 5.2,
     "fraud_abuse_score": 0.14,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_DONATE_DROP"
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3006",
@@ -45,7 +50,8 @@
     "return_rate_12m_pct": 48.0,
     "fraud_abuse_score": 0.84,
     "keep_it_claims_12m": 3,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3007",
@@ -53,7 +59,8 @@
     "return_rate_12m_pct": 2.1,
     "fraud_abuse_score": 0.05,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3008",
@@ -61,7 +68,8 @@
     "return_rate_12m_pct": 1.9,
     "fraud_abuse_score": 0.05,
     "keep_it_claims_12m": 0,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3067",
@@ -69,7 +77,8 @@
     "return_rate_12m_pct": 2.73,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3075",
@@ -77,7 +86,8 @@
     "return_rate_12m_pct": 3.67,
     "fraud_abuse_score": 0.18,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3083",
@@ -85,7 +95,8 @@
     "return_rate_12m_pct": 2.55,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3091",
@@ -93,7 +104,8 @@
     "return_rate_12m_pct": 4.39,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3099",
@@ -101,7 +113,8 @@
     "return_rate_12m_pct": 4.56,
     "fraud_abuse_score": 0.13,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3107",
@@ -109,7 +122,8 @@
     "return_rate_12m_pct": 54.69,
     "fraud_abuse_score": 0.71,
     "keep_it_claims_12m": 3,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3115",
@@ -117,7 +131,8 @@
     "return_rate_12m_pct": 2.41,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3123",
@@ -125,7 +140,8 @@
     "return_rate_12m_pct": 2.16,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_DONATE_DROP"
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3123",
@@ -133,7 +149,8 @@
     "return_rate_12m_pct": 2.82,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_DONATE_DROP"
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3131",
@@ -141,7 +158,8 @@
     "return_rate_12m_pct": 3.47,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3139",
@@ -149,7 +167,8 @@
     "return_rate_12m_pct": 2.71,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_DONATE_DROP"
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3147",
@@ -157,7 +176,8 @@
     "return_rate_12m_pct": 3.94,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3155",
@@ -165,7 +185,8 @@
     "return_rate_12m_pct": 5.41,
     "fraud_abuse_score": 0.19,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3163",
@@ -173,7 +194,8 @@
     "return_rate_12m_pct": 55.58,
     "fraud_abuse_score": 0.43,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3171",
@@ -181,7 +203,8 @@
     "return_rate_12m_pct": 2.1,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3179",
@@ -189,7 +212,8 @@
     "return_rate_12m_pct": 2.0,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3179",
@@ -197,7 +221,8 @@
     "return_rate_12m_pct": 2.65,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN"
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3187",
@@ -205,7 +230,8 @@
     "return_rate_12m_pct": 4.62,
     "fraud_abuse_score": 0.16,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3195",
@@ -213,7 +239,8 @@
     "return_rate_12m_pct": 3.12,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3203",
@@ -221,7 +248,8 @@
     "return_rate_12m_pct": 4.24,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3211",
@@ -229,7 +257,8 @@
     "return_rate_12m_pct": 6.0,
     "fraud_abuse_score": 0.15,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE"
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3219",
@@ -237,7 +266,8 @@
     "return_rate_12m_pct": 56.25,
     "fraud_abuse_score": 0.98,
     "keep_it_claims_12m": 3,
-    "eligibility_gate": "ELIGIBLE_LOW_RISK"
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3227",
@@ -245,7 +275,8 @@
     "return_rate_12m_pct": 1.94,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "ELIGIBLE_DONATE_DROP"
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3235",
@@ -253,6 +284,487 @@
     "return_rate_12m_pct": 2.04,
     "fraud_abuse_score": 0.1,
     "keep_it_claims_12m": 1,
-    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA"
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-101",
+    "customer_ltv_usd": 1580.17,
+    "return_rate_12m_pct": 2.2,
+    "fraud_abuse_score": 0.06,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-102",
+    "customer_ltv_usd": 1061.42,
+    "return_rate_12m_pct": 4.06,
+    "fraud_abuse_score": 0.1,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-103",
+    "customer_ltv_usd": 20347.46,
+    "return_rate_12m_pct": 3.01,
+    "fraud_abuse_score": 0.03,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-104",
+    "customer_ltv_usd": 689.54,
+    "return_rate_12m_pct": 4.27,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-105",
+    "customer_ltv_usd": 771.3,
+    "return_rate_12m_pct": 5.4,
+    "fraud_abuse_score": 0.14,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-106",
+    "customer_ltv_usd": 55.19,
+    "return_rate_12m_pct": 48.88,
+    "fraud_abuse_score": 0.71,
+    "keep_it_claims_12m": 3,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-107",
+    "customer_ltv_usd": 10553.86,
+    "return_rate_12m_pct": 1.73,
+    "fraud_abuse_score": 0.05,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-108",
+    "customer_ltv_usd": 1596.67,
+    "return_rate_12m_pct": 1.69,
+    "fraud_abuse_score": 0.04,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-109",
+    "customer_ltv_usd": 952.18,
+    "return_rate_12m_pct": 3.04,
+    "fraud_abuse_score": 0.1,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-110",
+    "customer_ltv_usd": 1347.06,
+    "return_rate_12m_pct": 4.09,
+    "fraud_abuse_score": 0.16,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-111",
+    "customer_ltv_usd": 24102.55,
+    "return_rate_12m_pct": 2.17,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-112",
+    "customer_ltv_usd": 556.55,
+    "return_rate_12m_pct": 4.71,
+    "fraud_abuse_score": 0.1,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-MFG-101",
+    "customer_ltv_usd": 610.76,
+    "return_rate_12m_pct": 4.75,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-102",
+    "customer_ltv_usd": 44.27,
+    "return_rate_12m_pct": 52.9,
+    "fraud_abuse_score": 0.77,
+    "keep_it_claims_12m": 3,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-103",
+    "customer_ltv_usd": 7494.73,
+    "return_rate_12m_pct": 2.64,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-104",
+    "customer_ltv_usd": 1281.62,
+    "return_rate_12m_pct": 2.43,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-105",
+    "customer_ltv_usd": 726.08,
+    "return_rate_12m_pct": 2.64,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-106",
+    "customer_ltv_usd": 662.93,
+    "return_rate_12m_pct": 3.51,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-107",
+    "customer_ltv_usd": 10440.88,
+    "return_rate_12m_pct": 2.92,
+    "fraud_abuse_score": 0.08,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-108",
+    "customer_ltv_usd": 540.0,
+    "return_rate_12m_pct": 4.05,
+    "fraud_abuse_score": 0.08,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-109",
+    "customer_ltv_usd": 743.31,
+    "return_rate_12m_pct": 5.75,
+    "fraud_abuse_score": 0.19,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-110",
+    "customer_ltv_usd": 25.95,
+    "return_rate_12m_pct": 49.54,
+    "fraud_abuse_score": 0.38,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-111",
+    "customer_ltv_usd": 8466.33,
+    "return_rate_12m_pct": 2.08,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-112",
+    "customer_ltv_usd": 2190.19,
+    "return_rate_12m_pct": 1.95,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-101",
+    "customer_ltv_usd": 1258.72,
+    "return_rate_12m_pct": 2.6,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-102",
+    "customer_ltv_usd": 997.48,
+    "return_rate_12m_pct": 5.44,
+    "fraud_abuse_score": 0.16,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-103",
+    "customer_ltv_usd": 9827.29,
+    "return_rate_12m_pct": 3.0,
+    "fraud_abuse_score": 0.12,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-104",
+    "customer_ltv_usd": 303.34,
+    "return_rate_12m_pct": 4.42,
+    "fraud_abuse_score": 0.12,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-105",
+    "customer_ltv_usd": 789.3,
+    "return_rate_12m_pct": 6.05,
+    "fraud_abuse_score": 0.16,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-106",
+    "customer_ltv_usd": 70.82,
+    "return_rate_12m_pct": 59.31,
+    "fraud_abuse_score": 0.93,
+    "keep_it_claims_12m": 3,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-107",
+    "customer_ltv_usd": 8512.86,
+    "return_rate_12m_pct": 1.7,
+    "fraud_abuse_score": 0.1,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-108",
+    "customer_ltv_usd": 1569.62,
+    "return_rate_12m_pct": 2.1,
+    "fraud_abuse_score": 0.1,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-109",
+    "customer_ltv_usd": 1435.78,
+    "return_rate_12m_pct": 2.01,
+    "fraud_abuse_score": 0.05,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-110",
+    "customer_ltv_usd": 838.52,
+    "return_rate_12m_pct": 4.66,
+    "fraud_abuse_score": 0.12,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-111",
+    "customer_ltv_usd": 19333.98,
+    "return_rate_12m_pct": 2.85,
+    "fraud_abuse_score": 0.04,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-112",
+    "customer_ltv_usd": 544.84,
+    "return_rate_12m_pct": 3.89,
+    "fraud_abuse_score": 0.08,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-TECH-101",
+    "customer_ltv_usd": 742.93,
+    "return_rate_12m_pct": 4.31,
+    "fraud_abuse_score": 0.16,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-102",
+    "customer_ltv_usd": 59.41,
+    "return_rate_12m_pct": 56.43,
+    "fraud_abuse_score": 0.87,
+    "keep_it_claims_12m": 2,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-103",
+    "customer_ltv_usd": 9959.42,
+    "return_rate_12m_pct": 1.85,
+    "fraud_abuse_score": 0.04,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-104",
+    "customer_ltv_usd": 1647.99,
+    "return_rate_12m_pct": 2.16,
+    "fraud_abuse_score": 0.04,
+    "keep_it_claims_12m": 0,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-105",
+    "customer_ltv_usd": 1003.33,
+    "return_rate_12m_pct": 3.1,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-106",
+    "customer_ltv_usd": 1001.01,
+    "return_rate_12m_pct": 3.18,
+    "fraud_abuse_score": 0.2,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "HIGH_VALUE_PHYSICAL_RMA",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-107",
+    "customer_ltv_usd": 28581.1,
+    "return_rate_12m_pct": 2.22,
+    "fraud_abuse_score": 0.09,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-108",
+    "customer_ltv_usd": 608.37,
+    "return_rate_12m_pct": 4.23,
+    "fraud_abuse_score": 0.08,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_LOW_RISK",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-109",
+    "customer_ltv_usd": 562.84,
+    "return_rate_12m_pct": 4.0,
+    "fraud_abuse_score": 0.14,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-110",
+    "customer_ltv_usd": 53.03,
+    "return_rate_12m_pct": 57.66,
+    "fraud_abuse_score": 0.71,
+    "keep_it_claims_12m": 3,
+    "eligibility_gate": "ELIGIBLE_PERISHABLE_SAFE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-111",
+    "customer_ltv_usd": 6847.64,
+    "return_rate_12m_pct": 2.49,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "BLOCKED_ABUSE_REQUIRE_DROP_SCAN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-112",
+    "customer_ltv_usd": 1762.0,
+    "return_rate_12m_pct": 1.78,
+    "fraud_abuse_score": 0.11,
+    "keep_it_claims_12m": 1,
+    "eligibility_gate": "ELIGIBLE_DONATE_DROP",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

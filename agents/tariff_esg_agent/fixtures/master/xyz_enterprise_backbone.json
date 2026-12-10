@@ -955,5 +955,242 @@
       "rma_ticket_id": "NONE",
       "end_to_end_status": "BATCH_21CFR11_RELEASED_ON_TIME"
     }
+  ],
+  "supported_industry_verticals": [
+    "Retail & Consumer Packaged Goods (CPG)",
+    "Automotive & Mobility Manufacturing (Cymbal Automotive)",
+    "Industrial & Heavy Manufacturing (Cymbal Industrial Materials)",
+    "Pharmaceuticals & Life Sciences (Cymbal BioPharma)",
+    "High-Tech Electronics, E-Commerce & Logistics (Cymbal Cloud Hardware & Logistics)"
+  ],
+  "multi_industry_divisions": [
+    {
+      "division_code": "AUTO",
+      "industry_vertical": "Automotive & Mobility Manufacturing",
+      "organization_name": "Cymbal Automotive",
+      "key_facilities": [
+        "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+        "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+        "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+        "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)"
+      ],
+      "flagship_materials": [
+        {
+          "sku_id": "SKU-AUTO-EVB400",
+          "name": "EV High-Voltage Lithium Battery Pack (72 kWh)"
+        },
+        {
+          "sku_id": "SKU-AUTO-ECU910",
+          "name": "ADAS Radar & Electronic Control Unit (ECU)"
+        },
+        {
+          "sku_id": "SKU-AUTO-WHR205",
+          "name": "Multi-Zone Cockpit Wiring Harness Assembly"
+        },
+        {
+          "sku_id": "SKU-AUTO-PWT330",
+          "name": "Hybrid Dual-Clutch Transmission Assembly"
+        },
+        {
+          "sku_id": "SKU-AUTO-STP118",
+          "name": "High-Tensile Stamped Door-In-White Frame"
+        },
+        {
+          "sku_id": "SKU-AUTO-BRK412",
+          "name": "Regenerative Ceramic Disc Brake Caliper Kit"
+        }
+      ],
+      "tier1_suppliers": [
+        "Apex Precision Forgings Ltd.",
+        "NovaSemi Automotive Silicon Corp.",
+        "Meridian Wire & Harness Systems",
+        "Kinetix EV Cell Technologies",
+        "Summit Tier-1 Chassis Stampings",
+        "Vanguard Thermal Management Co."
+      ],
+      "customer_channels": [
+        "Cymbal Flagship Metro Dealership Group",
+        "Cymbal Core Regional Auto Dealers (North)",
+        "Cymbal Commercial Fleet Leasing Network",
+        "Cymbal Certified Genuine Spares Distributors"
+      ],
+      "logistics_carriers": [
+        "RailAuto In-Plant Rake Express",
+        "Veloce Multi-Deck Car Carrier Fleet",
+        "SyncJIT Tier-1 Milk-Run Logistics",
+        "AeroCharter Emergency Line-Stop Freight"
+      ]
+    },
+    {
+      "division_code": "MFG",
+      "industry_vertical": "Industrial & Heavy Manufacturing",
+      "organization_name": "Cymbal Industrial Materials",
+      "key_facilities": [
+        "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+        "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+        "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+        "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)"
+      ],
+      "flagship_materials": [
+        {
+          "sku_id": "SKU-MFG-OPC53",
+          "name": "High-Strength Structural Grade Cement Bulk (MT)"
+        },
+        {
+          "sku_id": "SKU-MFG-ALC6061",
+          "name": "Cold-Rolled Aerospace Aluminium Coil (6061-T6)"
+        },
+        {
+          "sku_id": "SKU-MFG-STL420",
+          "name": "Galvanized High-Tensile Structural Steel Sheet"
+        },
+        {
+          "sku_id": "SKU-MFG-TRB880",
+          "name": "CNC Precision Hydraulic Valve Manifold"
+        },
+        {
+          "sku_id": "SKU-MFG-PET105",
+          "name": "Low-Sulfur Industrial Petcoke & AFR Fuel Blend"
+        },
+        {
+          "sku_id": "SKU-MFG-COP999",
+          "name": "Electrolytic Grade Copper Busbar Rod (8mm)"
+        }
+      ],
+      "tier1_suppliers": [
+        "TerraMine Raw Ore & Limestone Corp.",
+        "Pacific Energy & Petcoke Trading",
+        "AlloyCore Refractory & Smelter Supplies",
+        "PrecisionCast Heavy Foundry Group",
+        "GridPower Thermal Fly-Ash Linkages",
+        "Nordic Heavy Bearings & Hydraulics"
+      ],
+      "customer_channels": [
+        "National Highway & Metro Infra Contractors",
+        "Regional Industrial Dealer & Stockist Network",
+        "Global Heavy Equipment OEMs",
+        "Ready-Mix Concrete (RMC) Commercial Plants"
+      ],
+      "logistics_carriers": [
+        "HeavyHaul Dedicated Rail Rake Operations",
+        "Coastal Bulk Barge & Port Shuttle",
+        "Titan Multi-Axle Bulk Bulker Fleet",
+        "Flatbed Coil & Heavy Machinery Transport"
+      ]
+    },
+    {
+      "division_code": "PHARMA",
+      "industry_vertical": "Pharmaceuticals & Life Sciences",
+      "organization_name": "Cymbal BioPharma",
+      "key_facilities": [
+        "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+        "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+        "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+        "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)"
+      ],
+      "flagship_materials": [
+        {
+          "sku_id": "SKU-BIO-MAB200",
+          "name": "Monoclonal Antibody Biologic Vial (2-8C Sterile)"
+        },
+        {
+          "sku_id": "SKU-BIO-VAC450",
+          "name": "Multi-Dose Recombinant Vaccine Cold-Pack"
+        },
+        {
+          "sku_id": "SKU-BIO-API710",
+          "name": "High-Purity Oncology Active Pharmaceutical Ingredient"
+        },
+        {
+          "sku_id": "SKU-BIO-INS320",
+          "name": "Temperature-Controlled Pre-Filled Insulin Pen"
+        },
+        {
+          "sku_id": "SKU-BIO-OSD515",
+          "name": "Cardiovascular Extended-Release Blister Pack"
+        },
+        {
+          "sku_id": "SKU-BIO-DIAG88",
+          "name": "Diagnostic Cold-Reagent Assay Cartridge Kit"
+        }
+      ],
+      "tier1_suppliers": [
+        "Helix Fine Chemicals & API Synthesis",
+        "CryoGlass Type-I Borosilicate Vial Co.",
+        "ThermoGuard Validated Passive Shipper Systems",
+        "PureExcipients GMP Certified Materials",
+        "BioFilter Single-Use Bioreactor Media",
+        "MediLabel Serialization & Foil Packaging"
+      ],
+      "customer_channels": [
+        "National Tertiary Hospital Consortium",
+        "Regional Specialty Pharmacy & Infusion Chains",
+        "Government Public Health Immunization Tenders",
+        "Global Clinical Trial Investigator Sites"
+      ],
+      "logistics_carriers": [
+        "SkyCold Validated Pharma Air Freight (2-8C)",
+        "MedLine Dual-Redundant Reefer Fleet",
+        "CryoCourier Hospital Direct Cold Express",
+        "GDP Certified Customs & Tarmac Cold Handling"
+      ]
+    },
+    {
+      "division_code": "TECH",
+      "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+      "organization_name": "Cymbal Cloud Hardware & Logistics",
+      "key_facilities": [
+        "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+        "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+        "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+        "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)"
+      ],
+      "flagship_materials": [
+        {
+          "sku_id": "SKU-TECH-GPU800",
+          "name": "Liquid-Cooled AI Compute Server Node (8x Accelerator)"
+        },
+        {
+          "sku_id": "SKU-TECH-OPT400",
+          "name": "400G Optical Transceiver & Fiber Switch Module"
+        },
+        {
+          "sku_id": "SKU-TECH-SSD15T",
+          "name": "Enterprise NVMe Gen5 Storage Drive (15.36 TB)"
+        },
+        {
+          "sku_id": "SKU-TECH-PSU3K",
+          "name": "Redundant 3000W Data Center Power Supply Unit"
+        },
+        {
+          "sku_id": "SKU-ECOM-FAST1",
+          "name": "High-Velocity Omnichannel Consumer Electronics Bundle"
+        },
+        {
+          "sku_id": "SKU-QCOM-FRESH",
+          "name": "10-Minute Hyperlocal Fresh & Daily Essentials Pack"
+        }
+      ],
+      "tier1_suppliers": [
+        "SiliconFoundry Advanced Packaging Corp.",
+        "PacificODM Server Chassis & Board Assembly",
+        "OptiLink High-Speed Photonic Modules",
+        "CryoLoop Direct-to-Chip Cooling Systems",
+        "OmniPack Automated Corrugated & Mailers",
+        "FreshDirect Farm-to-Dark-Store Aggregator"
+      ],
+      "customer_channels": [
+        "Hyperscale Regional Data Center Campuses",
+        "Global Enterprise IT Infrastructure Accounts",
+        "Same-Day Omnichannel Marketplace Shoppers",
+        "10-Minute Hyperlocal Urban Micro-Fulfillment Zones"
+      ],
+      "logistics_carriers": [
+        "AirCargo Priority Belly & ULD Express",
+        "Intermodal Rail-Drayage Container Corridor",
+        "Urban Electric Parcel & Hyperlocal Dispatch Fleet",
+        "White-Glove Data Center Rack Delivery Carriers"
+      ]
+    }
   ]
 }

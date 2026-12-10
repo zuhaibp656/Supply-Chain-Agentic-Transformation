@@ -4,223 +4,687 @@
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 23.2,
     "expected_salvage_usd": 0.0,
-    "net_savings_from_keep_it_usd": 23.2
+    "net_savings_from_keep_it_usd": 23.2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3002",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 21.7,
     "expected_salvage_usd": 4.5,
-    "net_savings_from_keep_it_usd": 17.2
+    "net_savings_from_keep_it_usd": 17.2,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3003",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 24.7,
     "expected_salvage_usd": 582.0,
-    "net_savings_from_keep_it_usd": 0.0
+    "net_savings_from_keep_it_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3004",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 26.7,
     "expected_salvage_usd": 0.0,
-    "net_savings_from_keep_it_usd": 26.7
+    "net_savings_from_keep_it_usd": 26.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3005",
     "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
     "physical_return_cost_usd": 18.0,
     "expected_salvage_usd": 12.1,
-    "net_savings_from_keep_it_usd": 5.9
+    "net_savings_from_keep_it_usd": 5.9,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3006",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 29.9,
     "expected_salvage_usd": 0.0,
-    "net_savings_from_keep_it_usd": 0.0
+    "net_savings_from_keep_it_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3007",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 29.4,
     "expected_salvage_usd": 358.0,
-    "net_savings_from_keep_it_usd": 0.0
+    "net_savings_from_keep_it_usd": 0.0,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3008",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 24.7,
     "expected_salvage_usd": 5.2,
-    "net_savings_from_keep_it_usd": 19.5
+    "net_savings_from_keep_it_usd": 19.5,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3067",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 20.5,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 25.06
+    "net_savings_from_keep_it_usd": 25.06,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3075",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 16.2,
     "expected_salvage_usd": 3.45,
-    "net_savings_from_keep_it_usd": 15.48
+    "net_savings_from_keep_it_usd": 15.48,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3083",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 37.02,
     "expected_salvage_usd": 907.03,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3091",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 25.25,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 33.02
+    "net_savings_from_keep_it_usd": 33.02,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3099",
     "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
     "physical_return_cost_usd": 16.48,
     "expected_salvage_usd": 11.61,
-    "net_savings_from_keep_it_usd": 6.04
+    "net_savings_from_keep_it_usd": 6.04,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3107",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 36.52,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3115",
     "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
     "physical_return_cost_usd": 21.29,
     "expected_salvage_usd": 220.52,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3123",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 29.73,
     "expected_salvage_usd": 5.64,
-    "net_savings_from_keep_it_usd": 28.35
+    "net_savings_from_keep_it_usd": 28.35,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3123",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 12.06,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 10.54
+    "net_savings_from_keep_it_usd": 10.54,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3131",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 15.38,
     "expected_salvage_usd": 2.79,
-    "net_savings_from_keep_it_usd": 11.37
+    "net_savings_from_keep_it_usd": 11.37,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3139",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 20.1,
     "expected_salvage_usd": 467.41,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3147",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 35.25,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 36.37
+    "net_savings_from_keep_it_usd": 36.37,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3155",
     "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
     "physical_return_cost_usd": 17.1,
     "expected_salvage_usd": 11.43,
-    "net_savings_from_keep_it_usd": 5.3
+    "net_savings_from_keep_it_usd": 5.3,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3163",
     "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
     "physical_return_cost_usd": 28.73,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3171",
     "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
     "physical_return_cost_usd": 27.75,
     "expected_salvage_usd": 443.35,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3179",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 23.17,
     "expected_salvage_usd": 5.25,
-    "net_savings_from_keep_it_usd": 18.84
+    "net_savings_from_keep_it_usd": 18.84,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3179",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 11.11,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 11.7
+    "net_savings_from_keep_it_usd": 11.7,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3187",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 19.36,
     "expected_salvage_usd": 4.43,
-    "net_savings_from_keep_it_usd": 13.79
+    "net_savings_from_keep_it_usd": 13.79,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3195",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 33.64,
     "expected_salvage_usd": 847.39,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3203",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 31.53,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 32.65
+    "net_savings_from_keep_it_usd": 32.65,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3211",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 15.06,
     "expected_salvage_usd": 9.98,
-    "net_savings_from_keep_it_usd": 3.86
+    "net_savings_from_keep_it_usd": 3.86,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3219",
     "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
     "physical_return_cost_usd": 29.48,
     "expected_salvage_usd": 0.1,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3227",
     "routing_decision": "KEEP_IT_INSTANT_REFUND",
     "physical_return_cost_usd": 35.4,
     "expected_salvage_usd": 458.97,
-    "net_savings_from_keep_it_usd": 0.1
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "rma_req_id": "KPR-3235",
     "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
     "physical_return_cost_usd": 40.62,
     "expected_salvage_usd": 8.11,
-    "net_savings_from_keep_it_usd": 23.58
+    "net_savings_from_keep_it_usd": 23.58,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-101",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 27.18,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 25.11,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-102",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 22.04,
+    "expected_salvage_usd": 4.37,
+    "net_savings_from_keep_it_usd": 14.46,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-103",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 21.8,
+    "expected_salvage_usd": 612.38,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-104",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 30.93,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 27.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-105",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 19.68,
+    "expected_salvage_usd": 10.95,
+    "net_savings_from_keep_it_usd": 5.07,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-106",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 28.54,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-107",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 33.63,
+    "expected_salvage_usd": 383.26,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-108",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 24.58,
+    "expected_salvage_usd": 4.61,
+    "net_savings_from_keep_it_usd": 18.66,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-109",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 16.85,
+    "expected_salvage_usd": 0.09,
+    "net_savings_from_keep_it_usd": 21.88,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-110",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 15.15,
+    "expected_salvage_usd": 3.04,
+    "net_savings_from_keep_it_usd": 13.91,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-111",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 39.53,
+    "expected_salvage_usd": 893.32,
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-AUTO-112",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 29.19,
+    "expected_salvage_usd": 0.1,
+    "net_savings_from_keep_it_usd": 28.7,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "rma_req_id": "KPR-MFG-101",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 18.3,
+    "expected_salvage_usd": 11.58,
+    "net_savings_from_keep_it_usd": 6.43,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-102",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 31.08,
+    "expected_salvage_usd": 0.08,
+    "net_savings_from_keep_it_usd": 0.11,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-103",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 19.12,
+    "expected_salvage_usd": 202.5,
+    "net_savings_from_keep_it_usd": 0.09,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-104",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 25.65,
+    "expected_salvage_usd": 5.49,
+    "net_savings_from_keep_it_usd": 24.65,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-105",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 10.41,
+    "expected_salvage_usd": 0.09,
+    "net_savings_from_keep_it_usd": 9.14,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-106",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 16.71,
+    "expected_salvage_usd": 2.38,
+    "net_savings_from_keep_it_usd": 9.89,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-107",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 22.84,
+    "expected_salvage_usd": 550.87,
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-108",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 37.52,
+    "expected_salvage_usd": 0.09,
+    "net_savings_from_keep_it_usd": 31.26,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-109",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 16.97,
+    "expected_salvage_usd": 13.23,
+    "net_savings_from_keep_it_usd": 5.43,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-110",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 32.9,
+    "expected_salvage_usd": 0.09,
+    "net_savings_from_keep_it_usd": 0.09,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-111",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 23.49,
+    "expected_salvage_usd": 447.66,
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-MFG-112",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 22.66,
+    "expected_salvage_usd": 4.71,
+    "net_savings_from_keep_it_usd": 22.01,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-101",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 9.99,
+    "expected_salvage_usd": 0.1,
+    "net_savings_from_keep_it_usd": 10.09,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-102",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 20.04,
+    "expected_salvage_usd": 4.96,
+    "net_savings_from_keep_it_usd": 13.55,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-103",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 28.2,
+    "expected_salvage_usd": 718.65,
+    "net_savings_from_keep_it_usd": 0.11,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-104",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 31.21,
+    "expected_salvage_usd": 0.1,
+    "net_savings_from_keep_it_usd": 37.09,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-105",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 15.57,
+    "expected_salvage_usd": 11.61,
+    "net_savings_from_keep_it_usd": 3.2,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-106",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 30.04,
+    "expected_salvage_usd": 0.1,
+    "net_savings_from_keep_it_usd": 0.11,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-107",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 32.15,
+    "expected_salvage_usd": 388.09,
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-108",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 40.49,
+    "expected_salvage_usd": 8.33,
+    "net_savings_from_keep_it_usd": 23.88,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-109",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 19.78,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 27.07,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-110",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 21.47,
+    "expected_salvage_usd": 4.47,
+    "net_savings_from_keep_it_usd": 19.97,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-111",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 24.11,
+    "expected_salvage_usd": 660.36,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-PHARMA-112",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 30.31,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 28.13,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "rma_req_id": "KPR-TECH-101",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 15.15,
+    "expected_salvage_usd": 11.53,
+    "net_savings_from_keep_it_usd": 6.69,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-102",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 29.17,
+    "expected_salvage_usd": 0.01,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-103",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 26.98,
+    "expected_salvage_usd": 362.77,
+    "net_savings_from_keep_it_usd": 0.01,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-104",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 26.51,
+    "expected_salvage_usd": 4.52,
+    "net_savings_from_keep_it_usd": 17.81,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-105",
+    "routing_decision": "KEEP_IT_INSTANT_REFUND",
+    "physical_return_cost_usd": 20.9,
+    "expected_salvage_usd": 0.09,
+    "net_savings_from_keep_it_usd": 22.51,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-106",
+    "routing_decision": "ISSUE_PREPAID_RMA_LABEL",
+    "physical_return_cost_usd": 18.08,
+    "expected_salvage_usd": 3.61,
+    "net_savings_from_keep_it_usd": 15.39,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-107",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 41.87,
+    "expected_salvage_usd": 785.89,
+    "net_savings_from_keep_it_usd": 0.1,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-108",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 23.52,
+    "expected_salvage_usd": 0.11,
+    "net_savings_from_keep_it_usd": 36.49,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-109",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 18.8,
+    "expected_salvage_usd": 11.4,
+    "net_savings_from_keep_it_usd": 5.99,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-110",
+    "routing_decision": "KEEP_IT_DISPOSE_COLD_PACK",
+    "physical_return_cost_usd": 38.15,
+    "expected_salvage_usd": 0.08,
+    "net_savings_from_keep_it_usd": 0.11,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-111",
+    "routing_decision": "KEEP_IT_CHARITY_QR_DONATE",
+    "physical_return_cost_usd": 20.23,
+    "expected_salvage_usd": 181.22,
+    "net_savings_from_keep_it_usd": 0.09,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "rma_req_id": "KPR-TECH-112",
+    "routing_decision": "REQUIRE_COUNTER_PHOTO_AND_DROP",
+    "physical_return_cost_usd": 27.62,
+    "expected_salvage_usd": 5.89,
+    "net_savings_from_keep_it_usd": 28.06,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

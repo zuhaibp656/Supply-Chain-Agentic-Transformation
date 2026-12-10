@@ -6,7 +6,8 @@
     "fwd_6m_usd": 2515.0,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 18.4,
-    "buy_signal": "DELAY_SPOT_COLLAR_6M"
+    "buy_signal": "DELAY_SPOT_COLLAR_6M",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "ICIS-RPET-FOODGRADE-US",
@@ -15,7 +16,8 @@
     "fwd_6m_usd": 1575.0,
     "curve_structure": "CONTANGO_DIP",
     "volatility_30d_pct": 14.2,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "FAST-LITHIUM-CARB-BG",
@@ -24,7 +26,8 @@
     "fwd_6m_usd": 14100.0,
     "curve_structure": "CONTANGO_TROUGH",
     "volatility_30d_pct": 26.5,
-    "buy_signal": "LOCK_FORWARD_80PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_80PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CBOT-MILLING-OATS",
@@ -33,7 +36,8 @@
     "fwd_6m_usd": 360.0,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 16.9,
-    "buy_signal": "STAGGERED_TRANCHE_BUY"
+    "buy_signal": "STAGGERED_TRANCHE_BUY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "SGX-TSR20-NAT-RUBBER",
@@ -42,7 +46,8 @@
     "fwd_6m_usd": 1825.0,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 19.1,
-    "buy_signal": "ZERO_COST_COLLAR"
+    "buy_signal": "ZERO_COST_COLLAR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-COPPER-GRADE-A",
@@ -51,7 +56,8 @@
     "fwd_6m_usd": 9710.0,
     "curve_structure": "CONTANGO",
     "volatility_30d_pct": 17.8,
-    "buy_signal": "CAP_COLLAR_75PCT"
+    "buy_signal": "CAP_COLLAR_75PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CME-WHEY-ISOLATE-80",
@@ -60,7 +66,8 @@
     "fwd_6m_usd": 4590.0,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 21.0,
-    "buy_signal": "URGENT_HEDGE_ADD_40PCT"
+    "buy_signal": "URGENT_HEDGE_ADD_40PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "EU-NAT-GAS-TTF-GLASS",
@@ -69,7 +76,8 @@
     "fwd_6m_usd": 3020.0,
     "curve_structure": "SEASONAL_CONTANGO",
     "volatility_30d_pct": 24.0,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-ALUMINUM-P1086",
@@ -78,7 +86,8 @@
     "fwd_6m_usd": 2691.69,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 18.7251,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "ICIS-RPET-FOODGRADE-US-19",
@@ -87,7 +96,8 @@
     "fwd_6m_usd": 1011.77,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 14.1999,
-    "buy_signal": "URGENT_HEDGE_ADD_40PCT"
+    "buy_signal": "URGENT_HEDGE_ADD_40PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "FAST-LITHIUM-CARB-BG-20",
@@ -96,7 +106,8 @@
     "fwd_6m_usd": 11185.79,
     "curve_structure": "SEASONAL_CONTANGO",
     "volatility_30d_pct": 26.6586,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CBOT-MILLING-OATS-21",
@@ -105,7 +116,8 @@
     "fwd_6m_usd": 187.65,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 16.7975,
-    "buy_signal": "DELAY_SPOT_COLLAR_6M"
+    "buy_signal": "DELAY_SPOT_COLLAR_6M",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "SGX-TSR20-NAT-RUBBER-22",
@@ -114,7 +126,8 @@
     "fwd_6m_usd": 1769.52,
     "curve_structure": "SEASONAL_CONTANGO",
     "volatility_30d_pct": 19.1575,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-COPPER-GRADE-A-23",
@@ -123,7 +136,8 @@
     "fwd_6m_usd": 10252.87,
     "curve_structure": "CONTANGO_TROUGH",
     "volatility_30d_pct": 17.6691,
-    "buy_signal": "ZERO_COST_COLLAR"
+    "buy_signal": "ZERO_COST_COLLAR",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CME-WHEY-ISOLATE-188",
@@ -132,7 +146,8 @@
     "fwd_6m_usd": 2108.85,
     "curve_structure": "CONTANGO_TROUGH",
     "volatility_30d_pct": 21.0065,
-    "buy_signal": "URGENT_HEDGE_ADD_40PCT"
+    "buy_signal": "URGENT_HEDGE_ADD_40PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "EU-NAT-GAS-TTF-GLASS-25",
@@ -141,7 +156,8 @@
     "fwd_6m_usd": 2102.92,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 23.7614,
-    "buy_signal": "STAGGERED_TRANCHE_BUY"
+    "buy_signal": "STAGGERED_TRANCHE_BUY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-ALUMINUM-P1142",
@@ -150,7 +166,8 @@
     "fwd_6m_usd": 3337.2,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 18.2294,
-    "buy_signal": "LOCK_FORWARD_80PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_80PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "ICIS-RPET-FOODGRADE-US-27",
@@ -159,7 +176,8 @@
     "fwd_6m_usd": 1551.85,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 13.8855,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "FAST-LITHIUM-CARB-BG-28",
@@ -168,7 +186,8 @@
     "fwd_6m_usd": 21427.83,
     "curve_structure": "CONTANGO",
     "volatility_30d_pct": 26.3643,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CBOT-MILLING-OATS-29",
@@ -177,7 +196,8 @@
     "fwd_6m_usd": 368.46,
     "curve_structure": "CONTANGO",
     "volatility_30d_pct": 16.8329,
-    "buy_signal": "LOCK_FORWARD_80PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_80PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "SGX-TSR20-NAT-RUBBER-30",
@@ -186,7 +206,8 @@
     "fwd_6m_usd": 1279.28,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 18.8388,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-COPPER-GRADE-A-31",
@@ -195,7 +216,8 @@
     "fwd_6m_usd": 6449.47,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 17.9723,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CME-WHEY-ISOLATE-244",
@@ -204,7 +226,8 @@
     "fwd_6m_usd": 4645.45,
     "curve_structure": "SEASONAL_CONTANGO",
     "volatility_30d_pct": 21.0144,
-    "buy_signal": "DELAY_SPOT_COLLAR_6M"
+    "buy_signal": "DELAY_SPOT_COLLAR_6M",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "EU-NAT-GAS-TTF-GLASS-33",
@@ -213,7 +236,8 @@
     "fwd_6m_usd": 1609.73,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 23.8425,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-ALUMINUM-P1198",
@@ -222,7 +246,8 @@
     "fwd_6m_usd": 3025.01,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 18.5915,
-    "buy_signal": "DELAY_SPOT_COLLAR_6M"
+    "buy_signal": "DELAY_SPOT_COLLAR_6M",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "ICIS-RPET-FOODGRADE-US-35",
@@ -231,7 +256,8 @@
     "fwd_6m_usd": 1503.38,
     "curve_structure": "BACKWARDATION",
     "volatility_30d_pct": 13.9958,
-    "buy_signal": "LOCK_FORWARD_75PCT_NOW"
+    "buy_signal": "LOCK_FORWARD_75PCT_NOW",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "FAST-LITHIUM-CARB-BG-36",
@@ -240,7 +266,8 @@
     "fwd_6m_usd": 19604.83,
     "curve_structure": "SEASONAL_CONTANGO",
     "volatility_30d_pct": 26.2484,
-    "buy_signal": "URGENT_HEDGE_ADD_40PCT"
+    "buy_signal": "URGENT_HEDGE_ADD_40PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CBOT-MILLING-OATS-37",
@@ -249,7 +276,8 @@
     "fwd_6m_usd": 610.72,
     "curve_structure": "CONTANGO_RALLY",
     "volatility_30d_pct": 16.6052,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "SGX-TSR20-NAT-RUBBER-38",
@@ -258,7 +286,8 @@
     "fwd_6m_usd": 1284.8,
     "curve_structure": "CONTANGO_DIP",
     "volatility_30d_pct": 18.8872,
-    "buy_signal": "CAP_COLLAR_75PCT"
+    "buy_signal": "CAP_COLLAR_75PCT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "LME-COPPER-GRADE-A-39",
@@ -267,7 +296,8 @@
     "fwd_6m_usd": 11962.65,
     "curve_structure": "CONTANGO",
     "volatility_30d_pct": 17.8619,
-    "buy_signal": "STAGGERED_TRANCHE_BUY"
+    "buy_signal": "STAGGERED_TRANCHE_BUY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "CME-WHEY-ISOLATE-300",
@@ -276,7 +306,8 @@
     "fwd_6m_usd": 6337.17,
     "curve_structure": "CONTANGO_TROUGH",
     "volatility_30d_pct": 20.8406,
-    "buy_signal": "DELAY_SPOT_COLLAR_6M"
+    "buy_signal": "DELAY_SPOT_COLLAR_6M",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "index_code": "EU-NAT-GAS-TTF-GLASS-41",
@@ -285,6 +316,535 @@
     "fwd_6m_usd": 2780.57,
     "curve_structure": "CONTANGO_DIP",
     "volatility_30d_pct": 24.0579,
-    "buy_signal": "HOLD_EXISTING_65PCT"
+    "buy_signal": "HOLD_EXISTING_65PCT",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1020",
+    "spot_usd": 2293.04,
+    "fwd_3m_usd": 2803.3,
+    "fwd_6m_usd": 2717.81,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 18.7,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US",
+    "spot_usd": 1264.06,
+    "fwd_3m_usd": 1415.41,
+    "fwd_6m_usd": 1777.42,
+    "curve_structure": "CONTANGO_DIP",
+    "volatility_30d_pct": 13.64,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG",
+    "spot_usd": 11190.12,
+    "fwd_3m_usd": 15274.43,
+    "fwd_6m_usd": 15770.0,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 27.75,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS",
+    "spot_usd": 319.42,
+    "fwd_3m_usd": 398.11,
+    "fwd_6m_usd": 296.63,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 14.58,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER",
+    "spot_usd": 2116.72,
+    "fwd_3m_usd": 1678.54,
+    "fwd_6m_usd": 1909.1,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 19.29,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A",
+    "spot_usd": 8655.72,
+    "fwd_3m_usd": 8814.04,
+    "fwd_6m_usd": 9231.1,
+    "curve_structure": "CONTANGO",
+    "volatility_30d_pct": 16.81,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-80",
+    "spot_usd": 4735.69,
+    "fwd_3m_usd": 4840.73,
+    "fwd_6m_usd": 4145.5,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 19.28,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — EV High-Voltage Lithium Battery Pack (72 kWh) operational telemetry at Northern Smart Factory.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS",
+    "spot_usd": 2550.83,
+    "fwd_3m_usd": 2760.07,
+    "fwd_6m_usd": 3290.71,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 23.33,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — ADAS Radar & Electronic Control Unit (ECU) operational telemetry at Central Assembly Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1086",
+    "spot_usd": 2502.17,
+    "fwd_3m_usd": 2501.16,
+    "fwd_6m_usd": 2660.68,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 17.17,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Multi-Zone Cockpit Wiring Harness Assembly operational telemetry at Western EV Plant.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US-19",
+    "spot_usd": 725.56,
+    "fwd_3m_usd": 1029.51,
+    "fwd_6m_usd": 1059.85,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 12.73,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Hybrid Dual-Clutch Transmission Assembly operational telemetry at Metro Dealership Hub.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG-20",
+    "spot_usd": 12855.36,
+    "fwd_3m_usd": 15126.74,
+    "fwd_6m_usd": 12039.49,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 29.05,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — High-Tensile Stamped Door-In-White Frame operational telemetry at Southern Spares Depot.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS-21",
+    "spot_usd": 158.73,
+    "fwd_3m_usd": 151.36,
+    "fwd_6m_usd": 196.7,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 14.12,
+    "buy_signal": "[Automotive & Mobility Manufacturing] Cymbal Automotive — Regenerative Ceramic Disc Brake Caliper Kit operational telemetry at Port Rail Siding Terminal.",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER-22",
+    "spot_usd": 1357.69,
+    "fwd_3m_usd": 1163.08,
+    "fwd_6m_usd": 1541.46,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 19.97,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A-23",
+    "spot_usd": 10434.86,
+    "fwd_3m_usd": 8258.5,
+    "fwd_6m_usd": 11190.39,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 16.73,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-188",
+    "spot_usd": 2034.0,
+    "fwd_3m_usd": 2721.93,
+    "fwd_6m_usd": 2467.19,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 18.46,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS-25",
+    "spot_usd": 2739.82,
+    "fwd_3m_usd": 2749.01,
+    "fwd_6m_usd": 1791.01,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 21.45,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1142",
+    "spot_usd": 4443.06,
+    "fwd_3m_usd": 3795.79,
+    "fwd_6m_usd": 2871.06,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 16.47,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US-27",
+    "spot_usd": 1456.56,
+    "fwd_3m_usd": 1365.27,
+    "fwd_6m_usd": 1416.65,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 14.56,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG-28",
+    "spot_usd": 24905.09,
+    "fwd_3m_usd": 17775.56,
+    "fwd_6m_usd": 20563.86,
+    "curve_structure": "CONTANGO",
+    "volatility_30d_pct": 25.15,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — High-Strength Structural Grade Cement Bulk (MT) operational telemetry at Integrated Kiln Plant 01.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS-29",
+    "spot_usd": 298.64,
+    "fwd_3m_usd": 364.94,
+    "fwd_6m_usd": 391.94,
+    "curve_structure": "CONTANGO",
+    "volatility_30d_pct": 15.03,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Cold-Rolled Aerospace Aluminium Coil (6061-T6) operational telemetry at Coastal Bulk Terminal 02.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER-30",
+    "spot_usd": 1148.53,
+    "fwd_3m_usd": 1469.24,
+    "fwd_6m_usd": 1378.3,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 21.51,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Galvanized High-Tensile Structural Steel Sheet operational telemetry at Primary Rolling Mill 03.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A-31",
+    "spot_usd": 7832.32,
+    "fwd_3m_usd": 6280.48,
+    "fwd_6m_usd": 5785.43,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 19.17,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — CNC Precision Hydraulic Valve Manifold operational telemetry at Regional Rail Siding Hub.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-244",
+    "spot_usd": 4544.71,
+    "fwd_3m_usd": 4438.82,
+    "fwd_6m_usd": 4752.48,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 21.51,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Low-Sulfur Industrial Petcoke & AFR Fuel Blend operational telemetry at Inland Steel & Alloy Depot.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS-33",
+    "spot_usd": 1428.96,
+    "fwd_3m_usd": 1566.04,
+    "fwd_6m_usd": 1390.68,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 25.97,
+    "buy_signal": "[Industrial & Heavy Manufacturing] Cymbal Industrial Materials — Electrolytic Grade Copper Busbar Rod (8mm) operational telemetry at Industrial Project Site Yard.",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1198",
+    "spot_usd": 3775.96,
+    "fwd_3m_usd": 3345.04,
+    "fwd_6m_usd": 2722.27,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 18.28,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US-35",
+    "spot_usd": 1524.87,
+    "fwd_3m_usd": 1523.44,
+    "fwd_6m_usd": 1682.52,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 13.75,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG-36",
+    "spot_usd": 13338.05,
+    "fwd_3m_usd": 19490.57,
+    "fwd_6m_usd": 17092.27,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 25.35,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS-37",
+    "spot_usd": 486.05,
+    "fwd_3m_usd": 418.23,
+    "fwd_6m_usd": 595.55,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 13.72,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER-38",
+    "spot_usd": 1349.53,
+    "fwd_3m_usd": 1186.28,
+    "fwd_6m_usd": 1216.81,
+    "curve_structure": "CONTANGO_DIP",
+    "volatility_30d_pct": 19.43,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A-39",
+    "spot_usd": 14700.85,
+    "fwd_3m_usd": 15098.87,
+    "fwd_6m_usd": 11290.83,
+    "curve_structure": "CONTANGO",
+    "volatility_30d_pct": 18.33,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-300",
+    "spot_usd": 5153.58,
+    "fwd_3m_usd": 6858.33,
+    "fwd_6m_usd": 7037.55,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 22.87,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Monoclonal Antibody Biologic Vial (2-8C Sterile) operational telemetry at Sterile Fill-Finish Suite 01.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS-41",
+    "spot_usd": 2270.51,
+    "fwd_3m_usd": 2195.14,
+    "fwd_6m_usd": 2952.74,
+    "curve_structure": "CONTANGO_DIP",
+    "volatility_30d_pct": 26.25,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Multi-Dose Recombinant Vaccine Cold-Pack operational telemetry at Validated 2-8C Central Vault.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1020",
+    "spot_usd": 3020.74,
+    "fwd_3m_usd": 2498.25,
+    "fwd_6m_usd": 2489.65,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 19.58,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — High-Purity Oncology Active Pharmaceutical Ingredient operational telemetry at Airport Pharma Cold Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US",
+    "spot_usd": 1494.01,
+    "fwd_3m_usd": 1411.61,
+    "fwd_6m_usd": 1600.52,
+    "curve_structure": "CONTANGO_DIP",
+    "volatility_30d_pct": 15.83,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Temperature-Controlled Pre-Filled Insulin Pen operational telemetry at Regional Hospital Distribution Center.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG",
+    "spot_usd": 13751.22,
+    "fwd_3m_usd": 12689.34,
+    "fwd_6m_usd": 14186.29,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 23.89,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Cardiovascular Extended-Release Blister Pack operational telemetry at API Synthesis Campus.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS",
+    "spot_usd": 357.69,
+    "fwd_3m_usd": 319.91,
+    "fwd_6m_usd": 336.41,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 17.19,
+    "buy_signal": "[Pharmaceuticals & Life Sciences] Cymbal BioPharma — Diagnostic Cold-Reagent Assay Cartridge Kit operational telemetry at Clinical Trial Packaging Hub.",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER",
+    "spot_usd": 2207.45,
+    "fwd_3m_usd": 2006.64,
+    "fwd_6m_usd": 1496.5,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 19.67,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A",
+    "spot_usd": 11156.1,
+    "fwd_3m_usd": 9678.17,
+    "fwd_6m_usd": 11136.2,
+    "curve_structure": "CONTANGO",
+    "volatility_30d_pct": 15.76,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-80",
+    "spot_usd": 5285.27,
+    "fwd_3m_usd": 4904.47,
+    "fwd_6m_usd": 4026.53,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 17.48,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS",
+    "spot_usd": 3345.7,
+    "fwd_3m_usd": 2840.51,
+    "fwd_6m_usd": 3015.65,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 23.47,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "LME-ALUMINUM-P1086",
+    "spot_usd": 2091.9,
+    "fwd_3m_usd": 2846.92,
+    "fwd_6m_usd": 3131.62,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 19.62,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "ICIS-RPET-FOODGRADE-US-19",
+    "spot_usd": 770.26,
+    "fwd_3m_usd": 988.54,
+    "fwd_6m_usd": 832.93,
+    "curve_structure": "BACKWARDATION",
+    "volatility_30d_pct": 13.48,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "FAST-LITHIUM-CARB-BG-20",
+    "spot_usd": 10643.47,
+    "fwd_3m_usd": 12714.05,
+    "fwd_6m_usd": 12736.14,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 26.42,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Liquid-Cooled AI Compute Server Node (8x Accelerator) operational telemetry at AI Server Integration Fab.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "CBOT-MILLING-OATS-21",
+    "spot_usd": 210.38,
+    "fwd_3m_usd": 168.68,
+    "fwd_6m_usd": 187.99,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 19.82,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 400G Optical Transceiver & Fiber Switch Module operational telemetry at Automated Robotics Fulfillment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "SGX-TSR20-NAT-RUBBER-22",
+    "spot_usd": 1594.01,
+    "fwd_3m_usd": 1223.32,
+    "fwd_6m_usd": 1532.55,
+    "curve_structure": "SEASONAL_CONTANGO",
+    "volatility_30d_pct": 16.14,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Enterprise NVMe Gen5 Storage Drive (15.36 TB) operational telemetry at 4-Hour SLA Forward Stocking Hub.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "LME-COPPER-GRADE-A-23",
+    "spot_usd": 11750.18,
+    "fwd_3m_usd": 9717.27,
+    "fwd_6m_usd": 9355.95,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 15.56,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — Redundant 3000W Data Center Power Supply Unit operational telemetry at Hyperlocal Dark-Store Cluster.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "CME-WHEY-ISOLATE-188",
+    "spot_usd": 2008.77,
+    "fwd_3m_usd": 2677.77,
+    "fwd_6m_usd": 2386.71,
+    "curve_structure": "CONTANGO_TROUGH",
+    "volatility_30d_pct": 24.49,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — High-Velocity Omnichannel Consumer Electronics Bundle operational telemetry at Cross-Border Air Cargo Gateway.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "index_code": "EU-NAT-GAS-TTF-GLASS-25",
+    "spot_usd": 2452.31,
+    "fwd_3m_usd": 2501.15,
+    "fwd_6m_usd": 1903.06,
+    "curve_structure": "CONTANGO_RALLY",
+    "volatility_30d_pct": 26.33,
+    "buy_signal": "[High-Tech Electronics, E-Commerce & Logistics] Cymbal Cloud Hardware & Logistics — 10-Minute Hyperlocal Fresh & Daily Essentials Pack operational telemetry at Certified RMA & Refurbishment Center.",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

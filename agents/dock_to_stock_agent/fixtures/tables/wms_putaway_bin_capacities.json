@@ -5,7 +5,8 @@
     "temp_zone": "AMBIENT",
     "open_pallet_slots": 42,
     "amr_travel_meters": 48.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-VAULT-1",
@@ -13,7 +14,8 @@
     "temp_zone": "CHILLED_2_8C",
     "open_pallet_slots": 38,
     "amr_travel_meters": 34.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-GDP-CELL-2",
@@ -21,7 +23,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 20,
     "amr_travel_meters": 26.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-HAZ-BUNKER-4",
@@ -29,7 +32,8 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 28,
     "amr_travel_meters": 82.0,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "ATL-XDOCK-LANE-3",
@@ -37,7 +41,8 @@
     "temp_zone": "AMBIENT",
     "open_pallet_slots": 50,
     "amr_travel_meters": 22.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "MUM-SEC-CAGE-1",
@@ -45,7 +50,8 @@
     "temp_zone": "LITHIUM_DRY",
     "open_pallet_slots": 24,
     "amr_travel_meters": 45.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-B-COOL",
@@ -53,7 +59,8 @@
     "temp_zone": "COOL_DRY",
     "open_pallet_slots": 36,
     "amr_travel_meters": 62.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-STRICT-2",
@@ -61,7 +68,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 22,
     "amr_travel_meters": 29.0,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-A-FAST-18",
@@ -69,7 +77,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 19,
     "amr_travel_meters": 17.84,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-VAULT-74",
@@ -77,7 +86,8 @@
     "temp_zone": "LITHIUM_DRY",
     "open_pallet_slots": 28,
     "amr_travel_meters": 23.64,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-GDP-CELL-82",
@@ -85,7 +95,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 31,
     "amr_travel_meters": 33.01,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-HAZ-BUNKER-91",
@@ -93,7 +104,8 @@
     "temp_zone": "LITHIUM_DRY",
     "open_pallet_slots": 35,
     "amr_travel_meters": 104.02,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "ATL-XDOCK-LANE-97",
@@ -101,7 +113,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 65,
     "amr_travel_meters": 27.44,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "MUM-SEC-CAGE-102",
@@ -109,7 +122,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 21,
     "amr_travel_meters": 43.1,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-B-COOL-24",
@@ -117,7 +131,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 17,
     "amr_travel_meters": 30.43,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-STRICT-117",
@@ -125,7 +140,8 @@
     "temp_zone": "COOL_DRY",
     "open_pallet_slots": 21,
     "amr_travel_meters": 30.25,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-A-FAST-26",
@@ -133,7 +149,8 @@
     "temp_zone": "AMBIENT",
     "open_pallet_slots": 34,
     "amr_travel_meters": 47.9,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-VAULT-130",
@@ -141,7 +158,8 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 24,
     "amr_travel_meters": 20.98,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-GDP-CELL-138",
@@ -149,7 +167,8 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 26,
     "amr_travel_meters": 44.08,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-HAZ-BUNKER-147",
@@ -157,7 +176,8 @@
     "temp_zone": "COOL_DRY",
     "open_pallet_slots": 13,
     "amr_travel_meters": 46.74,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "ATL-XDOCK-LANE-153",
@@ -165,7 +185,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 48,
     "amr_travel_meters": 17.33,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "MUM-SEC-CAGE-158",
@@ -173,7 +194,8 @@
     "temp_zone": "CHILLED_2_8C",
     "open_pallet_slots": 31,
     "amr_travel_meters": 64.59,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-B-COOL-32",
@@ -181,7 +203,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 50,
     "amr_travel_meters": 67.92,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-STRICT-173",
@@ -189,7 +212,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 16,
     "amr_travel_meters": 27.4,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-A-FAST-34",
@@ -197,7 +221,8 @@
     "temp_zone": "LITHIUM_DRY",
     "open_pallet_slots": 51,
     "amr_travel_meters": 61.2,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-VAULT-186",
@@ -205,7 +230,8 @@
     "temp_zone": "COOL_DRY",
     "open_pallet_slots": 23,
     "amr_travel_meters": 22.45,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-GDP-CELL-194",
@@ -213,7 +239,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 23,
     "amr_travel_meters": 28.23,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "FRA-HAZ-BUNKER-203",
@@ -221,7 +248,8 @@
     "temp_zone": "VALIDATED_2_8C",
     "open_pallet_slots": 27,
     "amr_travel_meters": 91.96,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "ATL-XDOCK-LANE-209",
@@ -229,7 +257,8 @@
     "temp_zone": "CHILLED_2_6C",
     "open_pallet_slots": 24,
     "amr_travel_meters": 11.22,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "MUM-SEC-CAGE-214",
@@ -237,7 +266,8 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 12,
     "amr_travel_meters": 24.4,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "CHI-ZONE-B-COOL-40",
@@ -245,7 +275,8 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 45,
     "amr_travel_meters": 86.45,
-    "fefo_pick_face": false
+    "fefo_pick_face": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "bin_zone_id": "DAL-CHILL-STRICT-229",
@@ -253,6 +284,487 @@
     "temp_zone": "HAZMAT_UN3480",
     "open_pallet_slots": 12,
     "amr_travel_meters": 18.53,
-    "fefo_pick_face": true
+    "fefo_pick_face": true,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "bin_zone_id": "CHI-AUTO-101",
+    "facility_id": "AUTO-NODE-01",
+    "temp_zone": "AMBIENT",
+    "open_pallet_slots": 50,
+    "amr_travel_meters": 47.57,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "DAL-AUTO-102",
+    "facility_id": "AUTO-NODE-02",
+    "temp_zone": "CHILLED_2_8C",
+    "open_pallet_slots": 31,
+    "amr_travel_meters": 29.56,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "FRA-AUTO-103",
+    "facility_id": "AUTO-NODE-03",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 24,
+    "amr_travel_meters": 25.58,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "FRA-AUTO-104",
+    "facility_id": "AUTO-NODE-04",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 34,
+    "amr_travel_meters": 67.92,
+    "fefo_pick_face": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "ATL-AUTO-105",
+    "facility_id": "AUTO-NODE-05",
+    "temp_zone": "AMBIENT",
+    "open_pallet_slots": 58,
+    "amr_travel_meters": 18.56,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "MUM-AUTO-106",
+    "facility_id": "AUTO-NODE-06",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 20,
+    "amr_travel_meters": 50.17,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "CHI-AUTO-107",
+    "facility_id": "AUTO-NODE-07",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 35,
+    "amr_travel_meters": 55.53,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "DAL-AUTO-108",
+    "facility_id": "AUTO-NODE-08",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 17,
+    "amr_travel_meters": 29.91,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "CHI-AUTO-109",
+    "facility_id": "AUTO-NODE-09",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 19,
+    "amr_travel_meters": 18.56,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "DAL-AUTO-110",
+    "facility_id": "AUTO-NODE-10",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 22,
+    "amr_travel_meters": 23.92,
+    "fefo_pick_face": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "FRA-AUTO-111",
+    "facility_id": "AUTO-NODE-11",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 26,
+    "amr_travel_meters": 27.19,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "FRA-AUTO-112",
+    "facility_id": "AUTO-NODE-12",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 37,
+    "amr_travel_meters": 96.61,
+    "fefo_pick_face": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "bin_zone_id": "ATL-MFG-101",
+    "facility_id": "MFG-NODE-01",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 66,
+    "amr_travel_meters": 30.48,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "MUM-MFG-102",
+    "facility_id": "MFG-NODE-02",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 25,
+    "amr_travel_meters": 42.76,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "CHI-MFG-103",
+    "facility_id": "MFG-NODE-03",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 19,
+    "amr_travel_meters": 34.02,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "DAL-MFG-104",
+    "facility_id": "MFG-NODE-04",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 20,
+    "amr_travel_meters": 33.06,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "CHI-MFG-105",
+    "facility_id": "MFG-NODE-05",
+    "temp_zone": "AMBIENT",
+    "open_pallet_slots": 38,
+    "amr_travel_meters": 53.88,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "DAL-MFG-106",
+    "facility_id": "MFG-NODE-06",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 26,
+    "amr_travel_meters": 23.93,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "FRA-MFG-107",
+    "facility_id": "MFG-NODE-07",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 30,
+    "amr_travel_meters": 45.65,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "FRA-MFG-108",
+    "facility_id": "MFG-NODE-08",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 15,
+    "amr_travel_meters": 49.53,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "ATL-MFG-109",
+    "facility_id": "MFG-NODE-09",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 51,
+    "amr_travel_meters": 16.39,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "MUM-MFG-110",
+    "facility_id": "MFG-NODE-10",
+    "temp_zone": "CHILLED_2_8C",
+    "open_pallet_slots": 35,
+    "amr_travel_meters": 71.61,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "CHI-MFG-111",
+    "facility_id": "MFG-NODE-11",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 56,
+    "amr_travel_meters": 70.85,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "DAL-MFG-112",
+    "facility_id": "MFG-NODE-12",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 16,
+    "amr_travel_meters": 25.28,
+    "fefo_pick_face": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "bin_zone_id": "CHI-PHARMA-101",
+    "facility_id": "PHARMA-NODE-01",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 52,
+    "amr_travel_meters": 50.67,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "DAL-PHARMA-102",
+    "facility_id": "PHARMA-NODE-02",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 23,
+    "amr_travel_meters": 19.61,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "FRA-PHARMA-103",
+    "facility_id": "PHARMA-NODE-03",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 24,
+    "amr_travel_meters": 24.77,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "FRA-PHARMA-104",
+    "facility_id": "PHARMA-NODE-04",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 27,
+    "amr_travel_meters": 103.25,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "ATL-PHARMA-105",
+    "facility_id": "PHARMA-NODE-05",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 20,
+    "amr_travel_meters": 12.38,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "MUM-PHARMA-106",
+    "facility_id": "PHARMA-NODE-06",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 13,
+    "amr_travel_meters": 22.35,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "CHI-PHARMA-107",
+    "facility_id": "PHARMA-NODE-07",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 36,
+    "amr_travel_meters": 90.62,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "DAL-PHARMA-108",
+    "facility_id": "PHARMA-NODE-08",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 9,
+    "amr_travel_meters": 16.21,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "CHI-PHARMA-109",
+    "facility_id": "PHARMA-NODE-09",
+    "temp_zone": "AMBIENT",
+    "open_pallet_slots": 34,
+    "amr_travel_meters": 55.38,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "DAL-PHARMA-110",
+    "facility_id": "PHARMA-NODE-10",
+    "temp_zone": "CHILLED_2_8C",
+    "open_pallet_slots": 46,
+    "amr_travel_meters": 31.07,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "FRA-PHARMA-111",
+    "facility_id": "PHARMA-NODE-11",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 16,
+    "amr_travel_meters": 26.29,
+    "fefo_pick_face": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "FRA-PHARMA-112",
+    "facility_id": "PHARMA-NODE-12",
+    "temp_zone": "HAZMAT_UN3480",
+    "open_pallet_slots": 22,
+    "amr_travel_meters": 82.68,
+    "fefo_pick_face": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "bin_zone_id": "ATL-TECH-101",
+    "facility_id": "TECH-NODE-01",
+    "temp_zone": "AMBIENT",
+    "open_pallet_slots": 58,
+    "amr_travel_meters": 23.65,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "MUM-TECH-102",
+    "facility_id": "TECH-NODE-02",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 21,
+    "amr_travel_meters": 43.09,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "CHI-TECH-103",
+    "facility_id": "TECH-NODE-03",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 44,
+    "amr_travel_meters": 59.46,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "DAL-TECH-104",
+    "facility_id": "TECH-NODE-04",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 26,
+    "amr_travel_meters": 31.39,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "CHI-TECH-105",
+    "facility_id": "TECH-NODE-05",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 21,
+    "amr_travel_meters": 19.02,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "DAL-TECH-106",
+    "facility_id": "TECH-NODE-06",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 25,
+    "amr_travel_meters": 23.8,
+    "fefo_pick_face": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "FRA-TECH-107",
+    "facility_id": "TECH-NODE-07",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 31,
+    "amr_travel_meters": 32.3,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "FRA-TECH-108",
+    "facility_id": "TECH-NODE-08",
+    "temp_zone": "LITHIUM_DRY",
+    "open_pallet_slots": 35,
+    "amr_travel_meters": 107.09,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "ATL-TECH-109",
+    "facility_id": "TECH-NODE-09",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 77,
+    "amr_travel_meters": 23.68,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "MUM-TECH-110",
+    "facility_id": "TECH-NODE-10",
+    "temp_zone": "CHILLED_2_6C",
+    "open_pallet_slots": 24,
+    "amr_travel_meters": 44.5,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "CHI-TECH-111",
+    "facility_id": "TECH-NODE-11",
+    "temp_zone": "VALIDATED_2_8C",
+    "open_pallet_slots": 13,
+    "amr_travel_meters": 26.37,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "bin_zone_id": "DAL-TECH-112",
+    "facility_id": "TECH-NODE-12",
+    "temp_zone": "COOL_DRY",
+    "open_pallet_slots": 22,
+    "amr_travel_meters": 30.1,
+    "fefo_pick_face": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

@@ -9,7 +9,8 @@
     "available_to_promise_units": 54200,
     "safety_stock_threshold_units": 32000,
     "days_of_supply": 28.5,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-02",
@@ -21,7 +22,8 @@
     "available_to_promise_units": 1800,
     "safety_stock_threshold_units": 14200,
     "days_of_supply": 3.8,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-03",
@@ -33,7 +35,8 @@
     "available_to_promise_units": 20400,
     "safety_stock_threshold_units": 11000,
     "days_of_supply": 18.2,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-23",
@@ -45,7 +48,8 @@
     "available_to_promise_units": 64498,
     "safety_stock_threshold_units": 40000,
     "days_of_supply": 30.5,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-31",
@@ -57,7 +61,8 @@
     "available_to_promise_units": 1494,
     "safety_stock_threshold_units": 15194,
     "days_of_supply": 4.52,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-39",
@@ -69,7 +74,8 @@
     "available_to_promise_units": 15912,
     "safety_stock_threshold_units": 9130,
     "days_of_supply": 21.66,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-44",
@@ -81,7 +87,8 @@
     "available_to_promise_units": 46612,
     "safety_stock_threshold_units": 27520,
     "days_of_supply": 32.2,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-52",
@@ -93,7 +100,8 @@
     "available_to_promise_units": 1656,
     "safety_stock_threshold_units": 11076,
     "days_of_supply": 3.15,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-67",
@@ -105,7 +113,8 @@
     "available_to_promise_units": 78016,
     "safety_stock_threshold_units": 52967,
     "days_of_supply": 38.64,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-75",
@@ -117,7 +126,8 @@
     "available_to_promise_units": 881,
     "safety_stock_threshold_units": 6639,
     "days_of_supply": 1.45,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-83",
@@ -129,7 +139,8 @@
     "available_to_promise_units": 13717,
     "safety_stock_threshold_units": 6092,
     "days_of_supply": 9.88,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-110",
@@ -141,7 +152,8 @@
     "available_to_promise_units": 69997,
     "safety_stock_threshold_units": 39827,
     "days_of_supply": 29.98,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-125",
@@ -153,7 +165,8 @@
     "available_to_promise_units": 1329,
     "safety_stock_threshold_units": 12665,
     "days_of_supply": 4.48,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-140",
@@ -165,7 +178,8 @@
     "available_to_promise_units": 22590,
     "safety_stock_threshold_units": 15309,
     "days_of_supply": 28.94,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-152",
@@ -177,7 +191,8 @@
     "available_to_promise_units": 24150,
     "safety_stock_threshold_units": 13295,
     "days_of_supply": 12.34,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-167",
@@ -189,7 +204,8 @@
     "available_to_promise_units": 1068,
     "safety_stock_threshold_units": 7886,
     "days_of_supply": 1.99,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-123",
@@ -201,7 +217,8 @@
     "available_to_promise_units": 43842,
     "safety_stock_threshold_units": 27451,
     "days_of_supply": 24.14,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-131",
@@ -213,7 +230,8 @@
     "available_to_promise_units": 1475,
     "safety_stock_threshold_units": 9805,
     "days_of_supply": 3.03,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-139",
@@ -225,7 +243,8 @@
     "available_to_promise_units": 19197,
     "safety_stock_threshold_units": 10595,
     "days_of_supply": 15.68,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-166",
@@ -237,7 +256,8 @@
     "available_to_promise_units": 25669,
     "safety_stock_threshold_units": 17635,
     "days_of_supply": 13.82,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-181",
@@ -249,7 +269,8 @@
     "available_to_promise_units": 1126,
     "safety_stock_threshold_units": 14424,
     "days_of_supply": 3.29,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-196",
@@ -261,7 +282,8 @@
     "available_to_promise_units": 7823,
     "safety_stock_threshold_units": 5634,
     "days_of_supply": 12.5,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-208",
@@ -273,7 +295,8 @@
     "available_to_promise_units": 32165,
     "safety_stock_threshold_units": 18114,
     "days_of_supply": 21.96,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-223",
@@ -285,7 +308,8 @@
     "available_to_promise_units": 1319,
     "safety_stock_threshold_units": 7830,
     "days_of_supply": 2.18,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-179",
@@ -297,7 +321,8 @@
     "available_to_promise_units": 56602,
     "safety_stock_threshold_units": 29613,
     "days_of_supply": 27.67,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-187",
@@ -309,7 +334,8 @@
     "available_to_promise_units": 1419,
     "safety_stock_threshold_units": 12652,
     "days_of_supply": 3.75,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-195",
@@ -321,7 +347,8 @@
     "available_to_promise_units": 22654,
     "safety_stock_threshold_units": 13017,
     "days_of_supply": 15.82,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-222",
@@ -333,7 +360,8 @@
     "available_to_promise_units": 29156,
     "safety_stock_threshold_units": 17142,
     "days_of_supply": 14.68,
-    "inventory_status": "STOCKOUT_ALERT_IMMINENT"
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-237",
@@ -345,7 +373,8 @@
     "available_to_promise_units": 912,
     "safety_stock_threshold_units": 9799,
     "days_of_supply": 3.01,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-BENGALURU-252",
@@ -357,7 +386,8 @@
     "available_to_promise_units": 11346,
     "safety_stock_threshold_units": 5546,
     "days_of_supply": 13.85,
-    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE"
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "CDC-MUMBAI-264",
@@ -369,7 +399,8 @@
     "available_to_promise_units": 18302,
     "safety_stock_threshold_units": 13596,
     "days_of_supply": 14.47,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "dc_id": "RDC-DELHI-279",
@@ -381,6 +412,679 @@
     "available_to_promise_units": 1058,
     "safety_stock_threshold_units": 6636,
     "days_of_supply": 2.08,
-    "inventory_status": "BALANCED_HEALTHY"
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "dc_id": "AUTO-NODE-01",
+    "dc_name": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-EVB400-01",
+    "on_hand_inventory_units": 75864,
+    "allocated_inventory_units": 14987,
+    "available_to_promise_units": 65814,
+    "safety_stock_threshold_units": 25664,
+    "days_of_supply": 24.94,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-02",
+    "dc_name": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-ECU910-02",
+    "on_hand_inventory_units": 7263,
+    "allocated_inventory_units": 6198,
+    "available_to_promise_units": 2145,
+    "safety_stock_threshold_units": 17193,
+    "days_of_supply": 4.15,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-03",
+    "dc_name": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-WHR205-03",
+    "on_hand_inventory_units": 22139,
+    "allocated_inventory_units": 4452,
+    "available_to_promise_units": 23990,
+    "safety_stock_threshold_units": 10584,
+    "days_of_supply": 18.51,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-04",
+    "dc_name": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-PWT330-04",
+    "on_hand_inventory_units": 77743,
+    "allocated_inventory_units": 19129,
+    "available_to_promise_units": 74998,
+    "safety_stock_threshold_units": 39138,
+    "days_of_supply": 32.47,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-05",
+    "dc_name": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-STP118-05",
+    "on_hand_inventory_units": 6636,
+    "allocated_inventory_units": 4837,
+    "available_to_promise_units": 1378,
+    "safety_stock_threshold_units": 12460,
+    "days_of_supply": 5.24,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-06",
+    "dc_name": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-BRK412-06",
+    "on_hand_inventory_units": 24554,
+    "allocated_inventory_units": 3878,
+    "available_to_promise_units": 12866,
+    "safety_stock_threshold_units": 10203,
+    "days_of_supply": 24.83,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-07",
+    "dc_name": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-EVB400-07",
+    "on_hand_inventory_units": 58271,
+    "allocated_inventory_units": 9975,
+    "available_to_promise_units": 40726,
+    "safety_stock_threshold_units": 28319,
+    "days_of_supply": 32.78,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-08",
+    "dc_name": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-ECU910-08",
+    "on_hand_inventory_units": 7839,
+    "allocated_inventory_units": 3754,
+    "available_to_promise_units": 1347,
+    "safety_stock_threshold_units": 12821,
+    "days_of_supply": 3.71,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-09",
+    "dc_name": "PLT-AUTO-NORTH-01 (Northern Smart Assembly Factory)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-AUTO-WHR205-09",
+    "on_hand_inventory_units": 82401,
+    "allocated_inventory_units": 24048,
+    "available_to_promise_units": 61058,
+    "safety_stock_threshold_units": 48539,
+    "days_of_supply": 33.13,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-10",
+    "dc_name": "PLT-AUTO-CENT-02 (Central Powertrain & Rail Siding Plant)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-PWT330-10",
+    "on_hand_inventory_units": 3895,
+    "allocated_inventory_units": 1655,
+    "available_to_promise_units": 799,
+    "safety_stock_threshold_units": 7886,
+    "days_of_supply": 1.25,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-11",
+    "dc_name": "PLT-AUTO-WEST-03 (Western EV Battery & Stamping Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-STP118-11",
+    "on_hand_inventory_units": 12039,
+    "allocated_inventory_units": 2342,
+    "available_to_promise_units": 12866,
+    "safety_stock_threshold_units": 7253,
+    "days_of_supply": 10.68,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "AUTO-NODE-12",
+    "dc_name": "DC-AUTO-VOR-04 (National Vehicle-Off-Road Spares Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-AUTO-BRK412-12",
+    "on_hand_inventory_units": 79786,
+    "allocated_inventory_units": 15291,
+    "available_to_promise_units": 54628,
+    "safety_stock_threshold_units": 44208,
+    "days_of_supply": 32.37,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "dc_id": "MFG-NODE-01",
+    "dc_name": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-OPC53-01",
+    "on_hand_inventory_units": 5574,
+    "allocated_inventory_units": 3681,
+    "available_to_promise_units": 1382,
+    "safety_stock_threshold_units": 11484,
+    "days_of_supply": 4.15,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-02",
+    "dc_name": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-ALC6061-02",
+    "on_hand_inventory_units": 47255,
+    "allocated_inventory_units": 4284,
+    "available_to_promise_units": 21397,
+    "safety_stock_threshold_units": 18664,
+    "days_of_supply": 24.94,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-03",
+    "dc_name": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-STL420-03",
+    "on_hand_inventory_units": 29420,
+    "allocated_inventory_units": 4414,
+    "available_to_promise_units": 28028,
+    "safety_stock_threshold_units": 14459,
+    "days_of_supply": 10.89,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-04",
+    "dc_name": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-TRB880-04",
+    "on_hand_inventory_units": 5641,
+    "allocated_inventory_units": 2758,
+    "available_to_promise_units": 1248,
+    "safety_stock_threshold_units": 9194,
+    "days_of_supply": 1.7,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-05",
+    "dc_name": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-PET105-05",
+    "on_hand_inventory_units": 61918,
+    "allocated_inventory_units": 9939,
+    "available_to_promise_units": 43900,
+    "safety_stock_threshold_units": 29251,
+    "days_of_supply": 20.72,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-06",
+    "dc_name": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-COP999-06",
+    "on_hand_inventory_units": 5652,
+    "allocated_inventory_units": 4506,
+    "available_to_promise_units": 1751,
+    "safety_stock_threshold_units": 9072,
+    "days_of_supply": 2.9,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-07",
+    "dc_name": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-MFG-OPC53-07",
+    "on_hand_inventory_units": 32423,
+    "allocated_inventory_units": 4902,
+    "available_to_promise_units": 21275,
+    "safety_stock_threshold_units": 12049,
+    "days_of_supply": 18.42,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-08",
+    "dc_name": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-ALC6061-08",
+    "on_hand_inventory_units": 43319,
+    "allocated_inventory_units": 7522,
+    "available_to_promise_units": 21140,
+    "safety_stock_threshold_units": 20343,
+    "days_of_supply": 13.28,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-09",
+    "dc_name": "PLT-MFG-KILN-01 (Integrated Clinker & Kiln Complex)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-STL420-09",
+    "on_hand_inventory_units": 5624,
+    "allocated_inventory_units": 4709,
+    "available_to_promise_units": 1295,
+    "safety_stock_threshold_units": 17432,
+    "days_of_supply": 3.13,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-10",
+    "dc_name": "PLT-MFG-MILL-02 (Split Grinding & Bulk Packing Unit)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-MFG-TRB880-10",
+    "on_hand_inventory_units": 19853,
+    "allocated_inventory_units": 1666,
+    "available_to_promise_units": 7431,
+    "safety_stock_threshold_units": 5242,
+    "days_of_supply": 12.82,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-11",
+    "dc_name": "PLT-MFG-SMELT-03 (Primary Aluminium Smelter & Rolling Mill)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-MFG-PET105-11",
+    "on_hand_inventory_units": 48594,
+    "allocated_inventory_units": 10005,
+    "available_to_promise_units": 32434,
+    "safety_stock_threshold_units": 19302,
+    "days_of_supply": 22.17,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "MFG-NODE-12",
+    "dc_name": "PLT-MFG-CNC-04 (Precision Turbine & Industrial Machinery Plant)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-MFG-COP999-12",
+    "on_hand_inventory_units": 3697,
+    "allocated_inventory_units": 3858,
+    "available_to_promise_units": 1098,
+    "safety_stock_threshold_units": 7882,
+    "days_of_supply": 1.98,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "dc_id": "PHARMA-NODE-01",
+    "dc_name": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-MAB200-01",
+    "on_hand_inventory_units": 76607,
+    "allocated_inventory_units": 15855,
+    "available_to_promise_units": 64123,
+    "safety_stock_threshold_units": 25782,
+    "days_of_supply": 23.84,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-02",
+    "dc_name": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-VAC450-02",
+    "on_hand_inventory_units": 6300,
+    "allocated_inventory_units": 6356,
+    "available_to_promise_units": 1488,
+    "safety_stock_threshold_units": 13721,
+    "days_of_supply": 3.38,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-03",
+    "dc_name": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-API710-03",
+    "on_hand_inventory_units": 31919,
+    "allocated_inventory_units": 5107,
+    "available_to_promise_units": 22873,
+    "safety_stock_threshold_units": 14861,
+    "days_of_supply": 16.55,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-04",
+    "dc_name": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-INS320-04",
+    "on_hand_inventory_units": 37260,
+    "allocated_inventory_units": 7800,
+    "available_to_promise_units": 32389,
+    "safety_stock_threshold_units": 18749,
+    "days_of_supply": 14.32,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-05",
+    "dc_name": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-OSD515-05",
+    "on_hand_inventory_units": 3570,
+    "allocated_inventory_units": 2870,
+    "available_to_promise_units": 739,
+    "safety_stock_threshold_units": 11864,
+    "days_of_supply": 2.55,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-06",
+    "dc_name": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-DIAG88-06",
+    "on_hand_inventory_units": 27328,
+    "allocated_inventory_units": 1918,
+    "available_to_promise_units": 10193,
+    "safety_stock_threshold_units": 4607,
+    "days_of_supply": 16.12,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-07",
+    "dc_name": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-MAB200-07",
+    "on_hand_inventory_units": 22507,
+    "allocated_inventory_units": 6456,
+    "available_to_promise_units": 17907,
+    "safety_stock_threshold_units": 15044,
+    "days_of_supply": 15.92,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-08",
+    "dc_name": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-VAC450-08",
+    "on_hand_inventory_units": 3028,
+    "allocated_inventory_units": 2191,
+    "available_to_promise_units": 924,
+    "safety_stock_threshold_units": 6037,
+    "days_of_supply": 2.02,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-09",
+    "dc_name": "PLT-BIO-STER-01 (Validated Sterile Fill-Finish Facility)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-API710-09",
+    "on_hand_inventory_units": 55037,
+    "allocated_inventory_units": 14206,
+    "available_to_promise_units": 52197,
+    "safety_stock_threshold_units": 29677,
+    "days_of_supply": 24.9,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-10",
+    "dc_name": "PLT-BIO-API-02 (Active Pharmaceutical Ingredient Synthesis Site)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-INS320-10",
+    "on_hand_inventory_units": 5721,
+    "allocated_inventory_units": 5469,
+    "available_to_promise_units": 1728,
+    "safety_stock_threshold_units": 11944,
+    "days_of_supply": 4.16,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-11",
+    "dc_name": "DC-BIO-GDP-03 (2-8C Validated Cold-Chain Central Vault)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-BIO-OSD515-11",
+    "on_hand_inventory_units": 19347,
+    "allocated_inventory_units": 4859,
+    "available_to_promise_units": 15993,
+    "safety_stock_threshold_units": 13057,
+    "days_of_supply": 17.92,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "PHARMA-NODE-12",
+    "dc_name": "DC-BIO-HOSP-04 (Regional Hospital & Clinical Trial Depot)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-BIO-DIAG88-12",
+    "on_hand_inventory_units": 86303,
+    "allocated_inventory_units": 17188,
+    "available_to_promise_units": 71252,
+    "safety_stock_threshold_units": 46424,
+    "days_of_supply": 34.18,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "dc_id": "TECH-NODE-01",
+    "dc_name": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-TECH-GPU800-01",
+    "on_hand_inventory_units": 6394,
+    "allocated_inventory_units": 4612,
+    "available_to_promise_units": 1602,
+    "safety_stock_threshold_units": 17347,
+    "days_of_supply": 4.55,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-02",
+    "dc_name": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-TECH-OPT400-02",
+    "on_hand_inventory_units": 31388,
+    "allocated_inventory_units": 3309,
+    "available_to_promise_units": 12558,
+    "safety_stock_threshold_units": 9552,
+    "days_of_supply": 24.39,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-03",
+    "dc_name": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-TECH-SSD15T-03",
+    "on_hand_inventory_units": 45781,
+    "allocated_inventory_units": 12718,
+    "available_to_promise_units": 46838,
+    "safety_stock_threshold_units": 24347,
+    "days_of_supply": 36.05,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-04",
+    "dc_name": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-TECH-PSU3K-04",
+    "on_hand_inventory_units": 7790,
+    "allocated_inventory_units": 3928,
+    "available_to_promise_units": 1700,
+    "safety_stock_threshold_units": 10077,
+    "days_of_supply": 2.63,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-05",
+    "dc_name": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-ECOM-FAST1-05",
+    "on_hand_inventory_units": 82033,
+    "allocated_inventory_units": 21330,
+    "available_to_promise_units": 70670,
+    "safety_stock_threshold_units": 58630,
+    "days_of_supply": 43.93,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-06",
+    "dc_name": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-QCOM-FRESH-06",
+    "on_hand_inventory_units": 3328,
+    "allocated_inventory_units": 1955,
+    "available_to_promise_units": 1054,
+    "safety_stock_threshold_units": 6087,
+    "days_of_supply": 1.57,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-07",
+    "dc_name": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-TECH-GPU800-07",
+    "on_hand_inventory_units": 12865,
+    "allocated_inventory_units": 2589,
+    "available_to_promise_units": 12715,
+    "safety_stock_threshold_units": 6808,
+    "days_of_supply": 10.72,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-08",
+    "dc_name": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "echelon_tier": "TIER_1_CENTRAL_DC",
+    "sku_id": "SKU-TECH-OPT400-08",
+    "on_hand_inventory_units": 68863,
+    "allocated_inventory_units": 19445,
+    "available_to_promise_units": 65932,
+    "safety_stock_threshold_units": 35148,
+    "days_of_supply": 29.81,
+    "inventory_status": "SURPLUS_AVAILABLE_FOR_REBALANCE",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-09",
+    "dc_name": "PLT-TECH-ODM-01 (Server Rack & AI Accelerator Integration Fab)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-TECH-SSD15T-09",
+    "on_hand_inventory_units": 6700,
+    "allocated_inventory_units": 3883,
+    "available_to_promise_units": 1433,
+    "safety_stock_threshold_units": 12208,
+    "days_of_supply": 3.68,
+    "inventory_status": "BALANCED_HEALTHY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-10",
+    "dc_name": "FC-ECOM-MEGA-02 (Automated Sortation & Robotics Fulfillment Center)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-TECH-PSU3K-10",
+    "on_hand_inventory_units": 52280,
+    "allocated_inventory_units": 3781,
+    "available_to_promise_units": 25005,
+    "safety_stock_threshold_units": 14730,
+    "days_of_supply": 30.15,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-11",
+    "dc_name": "FSL-TECH-SLA-03 (4-Hour SLA Forward Stocking Spares Hub)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-ECOM-FAST1-11",
+    "on_hand_inventory_units": 22040,
+    "allocated_inventory_units": 5382,
+    "available_to_promise_units": 19050,
+    "safety_stock_threshold_units": 11868,
+    "days_of_supply": 10.66,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "dc_id": "TECH-NODE-12",
+    "dc_name": "HUB-QCOM-POD-04 (Hyperlocal Micro-Fulfillment Dark Store Cluster)",
+    "echelon_tier": "TIER_2_REGIONAL_DC",
+    "sku_id": "SKU-QCOM-FRESH-12",
+    "on_hand_inventory_units": 4534,
+    "allocated_inventory_units": 2701,
+    "available_to_promise_units": 1195,
+    "safety_stock_threshold_units": 6651,
+    "days_of_supply": 1.7,
+    "inventory_status": "STOCKOUT_ALERT_IMMINENT",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

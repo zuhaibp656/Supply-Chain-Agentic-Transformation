@@ -7,7 +7,8 @@
     "expected_pallets": 24,
     "expected_cases": 1440,
     "temp_requirement": "AMBIENT",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8802",
@@ -17,7 +18,8 @@
     "expected_pallets": 20,
     "expected_cases": 1200,
     "temp_requirement": "CHILLED_2_8C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8803",
@@ -27,7 +29,8 @@
     "expected_pallets": 8,
     "expected_cases": 256,
     "temp_requirement": "VALIDATED_2_8C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8804",
@@ -37,7 +40,8 @@
     "expected_pallets": 16,
     "expected_cases": 192,
     "temp_requirement": "HAZMAT_UN3480",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8805",
@@ -47,7 +51,8 @@
     "expected_pallets": 26,
     "expected_cases": 1300,
     "temp_requirement": "AMBIENT",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8806",
@@ -57,7 +62,8 @@
     "expected_pallets": 10,
     "expected_cases": 600,
     "temp_requirement": "LITHIUM_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8807",
@@ -67,7 +73,8 @@
     "expected_pallets": 18,
     "expected_cases": 1728,
     "temp_requirement": "COOL_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8808",
@@ -77,7 +84,8 @@
     "expected_pallets": 14,
     "expected_cases": 1176,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8867",
@@ -87,7 +95,8 @@
     "expected_pallets": 33,
     "expected_cases": 1803,
     "temp_requirement": "HAZMAT_UN3480",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8875",
@@ -97,7 +106,8 @@
     "expected_pallets": 12,
     "expected_cases": 687,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8883",
@@ -107,7 +117,8 @@
     "expected_pallets": 11,
     "expected_cases": 353,
     "temp_requirement": "VALIDATED_2_8C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8891",
@@ -117,7 +128,8 @@
     "expected_pallets": 12,
     "expected_cases": 148,
     "temp_requirement": "COOL_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8899",
@@ -127,7 +139,8 @@
     "expected_pallets": 13,
     "expected_cases": 674,
     "temp_requirement": "VALIDATED_2_8C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8907",
@@ -137,7 +150,8 @@
     "expected_pallets": 7,
     "expected_cases": 581,
     "temp_requirement": "AMBIENT",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8915",
@@ -147,7 +161,8 @@
     "expected_pallets": 21,
     "expected_cases": 2102,
     "temp_requirement": "CHILLED_2_8C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8923",
@@ -157,7 +172,8 @@
     "expected_pallets": 7,
     "expected_cases": 496,
     "temp_requirement": "COOL_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8923",
@@ -167,7 +183,8 @@
     "expected_pallets": 14,
     "expected_cases": 706,
     "temp_requirement": "CHILLED_2_8C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8931",
@@ -177,7 +194,8 @@
     "expected_pallets": 17,
     "expected_cases": 1013,
     "temp_requirement": "VALIDATED_2_8C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8939",
@@ -187,7 +205,8 @@
     "expected_pallets": 6,
     "expected_cases": 198,
     "temp_requirement": "AMBIENT",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8947",
@@ -197,7 +216,8 @@
     "expected_pallets": 9,
     "expected_cases": 120,
     "temp_requirement": "LITHIUM_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8955",
@@ -207,7 +227,8 @@
     "expected_pallets": 13,
     "expected_cases": 488,
     "temp_requirement": "VALIDATED_2_8C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8963",
@@ -217,7 +238,8 @@
     "expected_pallets": 8,
     "expected_cases": 453,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8971",
@@ -227,7 +249,8 @@
     "expected_pallets": 17,
     "expected_cases": 1665,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8979",
@@ -237,7 +260,8 @@
     "expected_pallets": 15,
     "expected_cases": 1239,
     "temp_requirement": "CHILLED_2_8C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8979",
@@ -247,7 +271,8 @@
     "expected_pallets": 15,
     "expected_cases": 1149,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8987",
@@ -257,7 +282,8 @@
     "expected_pallets": 10,
     "expected_cases": 631,
     "temp_requirement": "CHILLED_2_6C",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-8995",
@@ -267,7 +293,8 @@
     "expected_pallets": 4,
     "expected_cases": 164,
     "temp_requirement": "HAZMAT_UN3480",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-9003",
@@ -277,7 +304,8 @@
     "expected_pallets": 7,
     "expected_cases": 98,
     "temp_requirement": "LITHIUM_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-9011",
@@ -287,7 +315,8 @@
     "expected_pallets": 43,
     "expected_cases": 1687,
     "temp_requirement": "LITHIUM_DRY",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-9019",
@@ -297,7 +326,8 @@
     "expected_pallets": 11,
     "expected_cases": 465,
     "temp_requirement": "AMBIENT",
-    "urgent_backorder_flag": true
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-9027",
@@ -307,7 +337,8 @@
     "expected_pallets": 24,
     "expected_cases": 2251,
     "temp_requirement": "COOL_DRY",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
   },
   {
     "asn_id": "ASN-2026-9035",
@@ -317,6 +348,583 @@
     "expected_pallets": 20,
     "expected_cases": 1659,
     "temp_requirement": "HAZMAT_UN3480",
-    "urgent_backorder_flag": false
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "asn_id": "ASN-AUTO-101",
+    "po_number": "PO-XYZ-880219",
+    "facility_id": "AUTO-NODE-01",
+    "sku_id": "SKU-AUTO-EVB400-01",
+    "expected_pallets": 28,
+    "expected_cases": 1355,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-102",
+    "po_number": "PO-XYZ-880492",
+    "facility_id": "AUTO-NODE-02",
+    "sku_id": "SKU-AUTO-ECU910-02",
+    "expected_pallets": 18,
+    "expected_cases": 1324,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-103",
+    "po_number": "PO-XYZ-880530",
+    "facility_id": "AUTO-NODE-03",
+    "sku_id": "SKU-AUTO-WHR205-03",
+    "expected_pallets": 7,
+    "expected_cases": 275,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-104",
+    "po_number": "PO-XYZ-880142",
+    "facility_id": "AUTO-NODE-04",
+    "sku_id": "SKU-AUTO-PWT330-04",
+    "expected_pallets": 14,
+    "expected_cases": 164,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-105",
+    "po_number": "PO-XYZ-880688",
+    "facility_id": "AUTO-NODE-05",
+    "sku_id": "SKU-AUTO-STP118-05",
+    "expected_pallets": 24,
+    "expected_cases": 1432,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-106",
+    "po_number": "PO-XYZ-880355",
+    "facility_id": "AUTO-NODE-06",
+    "sku_id": "SKU-AUTO-BRK412-06",
+    "expected_pallets": 11,
+    "expected_cases": 709,
+    "temp_requirement": "LITHIUM_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-107",
+    "po_number": "PO-XYZ-880410",
+    "facility_id": "AUTO-NODE-07",
+    "sku_id": "SKU-AUTO-EVB400-07",
+    "expected_pallets": 18,
+    "expected_cases": 1950,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-108",
+    "po_number": "PO-XYZ-880612",
+    "facility_id": "AUTO-NODE-08",
+    "sku_id": "SKU-AUTO-ECU910-08",
+    "expected_pallets": 14,
+    "expected_cases": 956,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-109",
+    "po_number": "PO-XYZ-880285",
+    "facility_id": "AUTO-NODE-09",
+    "sku_id": "SKU-AUTO-WHR205-09",
+    "expected_pallets": 31,
+    "expected_cases": 1801,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-110",
+    "po_number": "PO-XYZ-880565",
+    "facility_id": "AUTO-NODE-10",
+    "sku_id": "SKU-AUTO-PWT330-10",
+    "expected_pallets": 12,
+    "expected_cases": 586,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-111",
+    "po_number": "PO-XYZ-880610",
+    "facility_id": "AUTO-NODE-11",
+    "sku_id": "SKU-AUTO-STP118-11",
+    "expected_pallets": 11,
+    "expected_cases": 420,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-AUTO-112",
+    "po_number": "PO-XYZ-880229",
+    "facility_id": "AUTO-NODE-12",
+    "sku_id": "SKU-AUTO-BRK412-12",
+    "expected_pallets": 11,
+    "expected_cases": 156,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "asn_id": "ASN-MFG-101",
+    "po_number": "PO-XYZ-880782",
+    "facility_id": "MFG-NODE-01",
+    "sku_id": "SKU-MFG-OPC53-01",
+    "expected_pallets": 15,
+    "expected_cases": 723,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-102",
+    "po_number": "PO-XYZ-880456",
+    "facility_id": "MFG-NODE-02",
+    "sku_id": "SKU-MFG-ALC6061-02",
+    "expected_pallets": 7,
+    "expected_cases": 620,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-103",
+    "po_number": "PO-XYZ-880518",
+    "facility_id": "MFG-NODE-03",
+    "sku_id": "SKU-MFG-STL420-03",
+    "expected_pallets": 20,
+    "expected_cases": 1892,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-104",
+    "po_number": "PO-XYZ-880727",
+    "facility_id": "MFG-NODE-04",
+    "sku_id": "SKU-MFG-TRB880-04",
+    "expected_pallets": 7,
+    "expected_cases": 505,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-105",
+    "po_number": "PO-XYZ-880341",
+    "facility_id": "MFG-NODE-05",
+    "sku_id": "SKU-MFG-PET105-05",
+    "expected_pallets": 13,
+    "expected_cases": 832,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-106",
+    "po_number": "PO-XYZ-880621",
+    "facility_id": "MFG-NODE-06",
+    "sku_id": "SKU-MFG-COP999-06",
+    "expected_pallets": 16,
+    "expected_cases": 1055,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-107",
+    "po_number": "PO-XYZ-880666",
+    "facility_id": "MFG-NODE-07",
+    "sku_id": "SKU-MFG-OPC53-07",
+    "expected_pallets": 6,
+    "expected_cases": 172,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-108",
+    "po_number": "PO-XYZ-880285",
+    "facility_id": "MFG-NODE-08",
+    "sku_id": "SKU-MFG-ALC6061-08",
+    "expected_pallets": 9,
+    "expected_cases": 134,
+    "temp_requirement": "LITHIUM_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-109",
+    "po_number": "PO-XYZ-880838",
+    "facility_id": "MFG-NODE-09",
+    "sku_id": "SKU-MFG-STL420-09",
+    "expected_pallets": 10,
+    "expected_cases": 466,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-110",
+    "po_number": "PO-XYZ-880512",
+    "facility_id": "MFG-NODE-10",
+    "sku_id": "SKU-MFG-TRB880-10",
+    "expected_pallets": 6,
+    "expected_cases": 482,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-111",
+    "po_number": "PO-XYZ-880574",
+    "facility_id": "MFG-NODE-11",
+    "sku_id": "SKU-MFG-PET105-11",
+    "expected_pallets": 18,
+    "expected_cases": 1866,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-MFG-112",
+    "po_number": "PO-XYZ-880783",
+    "facility_id": "MFG-NODE-12",
+    "sku_id": "SKU-MFG-COP999-12",
+    "expected_pallets": 15,
+    "expected_cases": 1424,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "asn_id": "ASN-PHARMA-101",
+    "po_number": "PO-XYZ-880397",
+    "facility_id": "PHARMA-NODE-01",
+    "sku_id": "SKU-BIO-MAB200-01",
+    "expected_pallets": 17,
+    "expected_cases": 1317,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-102",
+    "po_number": "PO-XYZ-880677",
+    "facility_id": "PHARMA-NODE-02",
+    "sku_id": "SKU-BIO-VAC450-02",
+    "expected_pallets": 8,
+    "expected_cases": 605,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-103",
+    "po_number": "PO-XYZ-880722",
+    "facility_id": "PHARMA-NODE-03",
+    "sku_id": "SKU-BIO-API710-03",
+    "expected_pallets": 5,
+    "expected_cases": 163,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-104",
+    "po_number": "PO-XYZ-880341",
+    "facility_id": "PHARMA-NODE-04",
+    "sku_id": "SKU-BIO-INS320-04",
+    "expected_pallets": 6,
+    "expected_cases": 105,
+    "temp_requirement": "LITHIUM_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-105",
+    "po_number": "PO-XYZ-880894",
+    "facility_id": "PHARMA-NODE-05",
+    "sku_id": "SKU-BIO-OSD515-05",
+    "expected_pallets": 49,
+    "expected_cases": 1996,
+    "temp_requirement": "LITHIUM_DRY",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-106",
+    "po_number": "PO-XYZ-880568",
+    "facility_id": "PHARMA-NODE-06",
+    "sku_id": "SKU-BIO-DIAG88-06",
+    "expected_pallets": 12,
+    "expected_cases": 532,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-107",
+    "po_number": "PO-XYZ-880630",
+    "facility_id": "PHARMA-NODE-07",
+    "sku_id": "SKU-BIO-MAB200-07",
+    "expected_pallets": 29,
+    "expected_cases": 2598,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-108",
+    "po_number": "PO-XYZ-880839",
+    "facility_id": "PHARMA-NODE-08",
+    "sku_id": "SKU-BIO-VAC450-08",
+    "expected_pallets": 22,
+    "expected_cases": 1409,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-109",
+    "po_number": "PO-XYZ-880219",
+    "facility_id": "PHARMA-NODE-09",
+    "sku_id": "SKU-BIO-API710-09",
+    "expected_pallets": 19,
+    "expected_cases": 1574,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-110",
+    "po_number": "PO-XYZ-880492",
+    "facility_id": "PHARMA-NODE-10",
+    "sku_id": "SKU-BIO-INS320-10",
+    "expected_pallets": 17,
+    "expected_cases": 1357,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-111",
+    "po_number": "PO-XYZ-880530",
+    "facility_id": "PHARMA-NODE-11",
+    "sku_id": "SKU-BIO-OSD515-11",
+    "expected_pallets": 8,
+    "expected_cases": 253,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-PHARMA-112",
+    "po_number": "PO-XYZ-880142",
+    "facility_id": "PHARMA-NODE-12",
+    "sku_id": "SKU-BIO-DIAG88-12",
+    "expected_pallets": 14,
+    "expected_cases": 218,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "asn_id": "ASN-TECH-101",
+    "po_number": "PO-XYZ-880688",
+    "facility_id": "TECH-NODE-01",
+    "sku_id": "SKU-TECH-GPU800-01",
+    "expected_pallets": 26,
+    "expected_cases": 1475,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-102",
+    "po_number": "PO-XYZ-880355",
+    "facility_id": "TECH-NODE-02",
+    "sku_id": "SKU-TECH-OPT400-02",
+    "expected_pallets": 9,
+    "expected_cases": 710,
+    "temp_requirement": "LITHIUM_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-103",
+    "po_number": "PO-XYZ-880410",
+    "facility_id": "TECH-NODE-03",
+    "sku_id": "SKU-TECH-SSD15T-03",
+    "expected_pallets": 15,
+    "expected_cases": 1898,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-104",
+    "po_number": "PO-XYZ-880612",
+    "facility_id": "TECH-NODE-04",
+    "sku_id": "SKU-TECH-PSU3K-04",
+    "expected_pallets": 12,
+    "expected_cases": 990,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": true,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-105",
+    "po_number": "PO-XYZ-880285",
+    "facility_id": "TECH-NODE-05",
+    "sku_id": "SKU-ECOM-FAST1-05",
+    "expected_pallets": 37,
+    "expected_cases": 1991,
+    "temp_requirement": "HAZMAT_UN3480",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-106",
+    "po_number": "PO-XYZ-880565",
+    "facility_id": "TECH-NODE-06",
+    "sku_id": "SKU-QCOM-FRESH-06",
+    "expected_pallets": 11,
+    "expected_cases": 837,
+    "temp_requirement": "CHILLED_2_6C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-107",
+    "po_number": "PO-XYZ-880610",
+    "facility_id": "TECH-NODE-07",
+    "sku_id": "SKU-TECH-GPU800-07",
+    "expected_pallets": 10,
+    "expected_cases": 307,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-108",
+    "po_number": "PO-XYZ-880229",
+    "facility_id": "TECH-NODE-08",
+    "sku_id": "SKU-TECH-OPT400-08",
+    "expected_pallets": 9,
+    "expected_cases": 134,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-109",
+    "po_number": "PO-XYZ-880782",
+    "facility_id": "TECH-NODE-09",
+    "sku_id": "SKU-TECH-SSD15T-09",
+    "expected_pallets": 14,
+    "expected_cases": 813,
+    "temp_requirement": "VALIDATED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-110",
+    "po_number": "PO-XYZ-880456",
+    "facility_id": "TECH-NODE-10",
+    "sku_id": "SKU-TECH-PSU3K-10",
+    "expected_pallets": 8,
+    "expected_cases": 624,
+    "temp_requirement": "AMBIENT",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-111",
+    "po_number": "PO-XYZ-880518",
+    "facility_id": "TECH-NODE-11",
+    "sku_id": "SKU-ECOM-FAST1-11",
+    "expected_pallets": 20,
+    "expected_cases": 1901,
+    "temp_requirement": "CHILLED_2_8C",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "asn_id": "ASN-TECH-112",
+    "po_number": "PO-XYZ-880727",
+    "facility_id": "TECH-NODE-12",
+    "sku_id": "SKU-QCOM-FRESH-12",
+    "expected_pallets": 8,
+    "expected_cases": 435,
+    "temp_requirement": "COOL_DRY",
+    "urgent_backorder_flag": false,
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]

@@ -6,7 +6,8 @@
     "scanned_cases": 1440,
     "sscc_label_read_pct": 100.0,
     "variance_cases": 0,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-02",
@@ -15,7 +16,8 @@
     "scanned_cases": 1140,
     "sscc_label_read_pct": 100.0,
     "variance_cases": -60,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-03",
@@ -24,7 +26,8 @@
     "scanned_cases": 256,
     "sscc_label_read_pct": 100.0,
     "variance_cases": 0,
-    "scan_exception": "CLEAN_COLD_PRIORITY"
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-04",
@@ -33,7 +36,8 @@
     "scanned_cases": 192,
     "sscc_label_read_pct": 93.8,
     "variance_cases": 0,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-05",
@@ -42,7 +46,8 @@
     "scanned_cases": 1300,
     "sscc_label_read_pct": 100.0,
     "variance_cases": 0,
-    "scan_exception": "CROSSDOCK_FLOWTHROUGH"
+    "scan_exception": "CROSSDOCK_FLOWTHROUGH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-06",
@@ -51,7 +56,8 @@
     "scanned_cases": 592,
     "sscc_label_read_pct": 100.0,
     "variance_cases": -8,
-    "scan_exception": "SHORT_8_CASES_CARTON_OPEN"
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-07",
@@ -60,7 +66,8 @@
     "scanned_cases": 1728,
     "sscc_label_read_pct": 100.0,
     "variance_cases": 0,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-08",
@@ -69,7 +76,8 @@
     "scanned_cases": 1176,
     "sscc_label_read_pct": 100.0,
     "variance_cases": 0,
-    "scan_exception": "CLEAN_COLD_PRIORITY"
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-67",
@@ -78,7 +86,8 @@
     "scanned_cases": 1045,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "SHORT_8_CASES_CARTON_OPEN"
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-75",
@@ -87,7 +96,8 @@
     "scanned_cases": 738,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-83",
@@ -96,7 +106,8 @@
     "scanned_cases": 245,
     "sscc_label_read_pct": 98.31,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-91",
@@ -105,7 +116,8 @@
     "scanned_cases": 170,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-99",
@@ -114,7 +126,8 @@
     "scanned_cases": 1315,
     "sscc_label_read_pct": 91.86,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-107",
@@ -123,7 +136,8 @@
     "scanned_cases": 911,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-115",
@@ -132,7 +146,8 @@
     "scanned_cases": 1517,
     "sscc_label_read_pct": 87.24,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-123",
@@ -141,7 +156,8 @@
     "scanned_cases": 1017,
     "sscc_label_read_pct": 83.12,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-123",
@@ -150,7 +166,8 @@
     "scanned_cases": 943,
     "sscc_label_read_pct": 82.14,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-131",
@@ -159,7 +176,8 @@
     "scanned_cases": 564,
     "sscc_label_read_pct": 95.37,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-139",
@@ -168,7 +186,8 @@
     "scanned_cases": 266,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-147",
@@ -177,7 +196,8 @@
     "scanned_cases": 99,
     "sscc_label_read_pct": 99.59,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-155",
@@ -186,7 +206,8 @@
     "scanned_cases": 737,
     "sscc_label_read_pct": 82.93,
     "variance_cases": 1,
-    "scan_exception": "CROSSDOCK_FLOWTHROUGH"
+    "scan_exception": "CROSSDOCK_FLOWTHROUGH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-163",
@@ -195,7 +216,8 @@
     "scanned_cases": 573,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_COLD_PRIORITY"
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-171",
@@ -204,7 +226,8 @@
     "scanned_cases": 1829,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-179",
@@ -213,7 +236,8 @@
     "scanned_cases": 808,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-179",
@@ -222,7 +246,8 @@
     "scanned_cases": 599,
     "sscc_label_read_pct": 98.45,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-187",
@@ -231,7 +256,8 @@
     "scanned_cases": 924,
     "sscc_label_read_pct": 95.68,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-195",
@@ -240,7 +266,8 @@
     "scanned_cases": 274,
     "sscc_label_read_pct": 99.8,
     "variance_cases": 1,
-    "scan_exception": "SHORT_8_CASES_CARTON_OPEN"
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-203",
@@ -249,7 +276,8 @@
     "scanned_cases": 133,
     "sscc_label_read_pct": 87.53,
     "variance_cases": 1,
-    "scan_exception": "CLEAN_MATCH"
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-211",
@@ -258,7 +286,8 @@
     "scanned_cases": 1455,
     "sscc_label_read_pct": 93.13,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-219",
@@ -267,7 +296,8 @@
     "scanned_cases": 669,
     "sscc_label_read_pct": 83.1,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-227",
@@ -276,7 +306,8 @@
     "scanned_cases": 1078,
     "sscc_label_read_pct": 89.67,
     "variance_cases": 1,
-    "scan_exception": "SHORT_1_PALLET_60_CASES"
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Retail & CPG"
   },
   {
     "scan_id": "SCN-DOCK-235",
@@ -285,6 +316,535 @@
     "scanned_cases": 944,
     "sscc_label_read_pct": 90.58,
     "variance_cases": 1,
-    "scan_exception": "RELABLED_1_TORN_SSCC"
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Retail & CPG"
+  },
+  {
+    "scan_id": "SCN-AUTO-101",
+    "asn_id": "ASN-AUTO-101",
+    "scanned_pallets": 19,
+    "scanned_cases": 1704,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-102",
+    "asn_id": "ASN-AUTO-102",
+    "scanned_pallets": 21,
+    "scanned_cases": 1101,
+    "sscc_label_read_pct": 93.88,
+    "variance_cases": -62,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-103",
+    "asn_id": "ASN-AUTO-103",
+    "scanned_pallets": 10,
+    "scanned_cases": 307,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-104",
+    "asn_id": "ASN-AUTO-104",
+    "scanned_pallets": 14,
+    "scanned_cases": 192,
+    "sscc_label_read_pct": 95.86,
+    "variance_cases": 0,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-105",
+    "asn_id": "ASN-AUTO-105",
+    "scanned_pallets": 21,
+    "scanned_cases": 1285,
+    "sscc_label_read_pct": 99.5,
+    "variance_cases": 0,
+    "scan_exception": "CROSSDOCK_FLOWTHROUGH",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-106",
+    "asn_id": "ASN-AUTO-106",
+    "scanned_pallets": 11,
+    "scanned_cases": 475,
+    "sscc_label_read_pct": 95.86,
+    "variance_cases": -8,
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-107",
+    "asn_id": "ASN-AUTO-107",
+    "scanned_pallets": 18,
+    "scanned_cases": 1436,
+    "sscc_label_read_pct": 96.98,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-108",
+    "asn_id": "ASN-AUTO-108",
+    "scanned_pallets": 12,
+    "scanned_cases": 1220,
+    "sscc_label_read_pct": 87.94,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-109",
+    "asn_id": "ASN-AUTO-109",
+    "scanned_pallets": 22,
+    "scanned_cases": 1011,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-110",
+    "asn_id": "ASN-AUTO-110",
+    "scanned_pallets": 16,
+    "scanned_cases": 837,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-111",
+    "asn_id": "ASN-AUTO-111",
+    "scanned_pallets": 7,
+    "scanned_cases": 233,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-AUTO-112",
+    "asn_id": "ASN-AUTO-112",
+    "scanned_pallets": 17,
+    "scanned_cases": 156,
+    "sscc_label_read_pct": 92.36,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Automotive & Mobility Manufacturing",
+    "enterprise_org": "Cymbal Automotive"
+  },
+  {
+    "scan_id": "SCN-MFG-101",
+    "asn_id": "ASN-MFG-101",
+    "scanned_pallets": 26,
+    "scanned_cases": 1403,
+    "sscc_label_read_pct": 81.01,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-102",
+    "asn_id": "ASN-MFG-102",
+    "scanned_pallets": 13,
+    "scanned_cases": 1020,
+    "sscc_label_read_pct": 91.64,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-103",
+    "asn_id": "ASN-MFG-103",
+    "scanned_pallets": 21,
+    "scanned_cases": 1798,
+    "sscc_label_read_pct": 89.44,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-104",
+    "asn_id": "ASN-MFG-104",
+    "scanned_pallets": 16,
+    "scanned_cases": 804,
+    "sscc_label_read_pct": 84.77,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-105",
+    "asn_id": "ASN-MFG-105",
+    "scanned_pallets": 15,
+    "scanned_cases": 929,
+    "sscc_label_read_pct": 84.42,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-106",
+    "asn_id": "ASN-MFG-106",
+    "scanned_pallets": 7,
+    "scanned_cases": 592,
+    "sscc_label_read_pct": 84.59,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-107",
+    "asn_id": "ASN-MFG-107",
+    "scanned_pallets": 7,
+    "scanned_cases": 273,
+    "sscc_label_read_pct": 89.63,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-108",
+    "asn_id": "ASN-MFG-108",
+    "scanned_pallets": 6,
+    "scanned_cases": 110,
+    "sscc_label_read_pct": 89.34,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-109",
+    "asn_id": "ASN-MFG-109",
+    "scanned_pallets": 12,
+    "scanned_cases": 764,
+    "sscc_label_read_pct": 78.09,
+    "variance_cases": 1,
+    "scan_exception": "CROSSDOCK_FLOWTHROUGH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-110",
+    "asn_id": "ASN-MFG-110",
+    "scanned_pallets": 13,
+    "scanned_cases": 657,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-111",
+    "asn_id": "ASN-MFG-111",
+    "scanned_pallets": 13,
+    "scanned_cases": 1561,
+    "sscc_label_read_pct": 90.53,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-MFG-112",
+    "asn_id": "ASN-MFG-112",
+    "scanned_pallets": 10,
+    "scanned_cases": 808,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Industrial & Heavy Manufacturing",
+    "enterprise_org": "Cymbal Industrial Materials"
+  },
+  {
+    "scan_id": "SCN-PHARMA-101",
+    "asn_id": "ASN-PHARMA-101",
+    "scanned_pallets": 8,
+    "scanned_cases": 554,
+    "sscc_label_read_pct": 94.62,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-102",
+    "asn_id": "ASN-PHARMA-102",
+    "scanned_pallets": 16,
+    "scanned_cases": 754,
+    "sscc_label_read_pct": 79.56,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-103",
+    "asn_id": "ASN-PHARMA-103",
+    "scanned_pallets": 9,
+    "scanned_cases": 223,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-104",
+    "asn_id": "ASN-PHARMA-104",
+    "scanned_pallets": 10,
+    "scanned_cases": 154,
+    "sscc_label_read_pct": 98.34,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-105",
+    "asn_id": "ASN-PHARMA-105",
+    "scanned_pallets": 26,
+    "scanned_cases": 1691,
+    "sscc_label_read_pct": 82.97,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-106",
+    "asn_id": "ASN-PHARMA-106",
+    "scanned_pallets": 9,
+    "scanned_cases": 647,
+    "sscc_label_read_pct": 89.47,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-107",
+    "asn_id": "ASN-PHARMA-107",
+    "scanned_pallets": 12,
+    "scanned_cases": 863,
+    "sscc_label_read_pct": 77.66,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-108",
+    "asn_id": "ASN-PHARMA-108",
+    "scanned_pallets": 13,
+    "scanned_cases": 951,
+    "sscc_label_read_pct": 85.04,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-109",
+    "asn_id": "ASN-PHARMA-109",
+    "scanned_pallets": 24,
+    "scanned_cases": 1534,
+    "sscc_label_read_pct": 88.91,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-110",
+    "asn_id": "ASN-PHARMA-110",
+    "scanned_pallets": 15,
+    "scanned_cases": 1266,
+    "sscc_label_read_pct": 96.0,
+    "variance_cases": -61,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-111",
+    "asn_id": "ASN-PHARMA-111",
+    "scanned_pallets": 6,
+    "scanned_cases": 233,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-PHARMA-112",
+    "asn_id": "ASN-PHARMA-112",
+    "scanned_pallets": 13,
+    "scanned_cases": 181,
+    "sscc_label_read_pct": 84.45,
+    "variance_cases": 0,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "Pharmaceuticals & Life Sciences",
+    "enterprise_org": "Cymbal BioPharma"
+  },
+  {
+    "scan_id": "SCN-TECH-101",
+    "asn_id": "ASN-TECH-101",
+    "scanned_pallets": 31,
+    "scanned_cases": 1440,
+    "sscc_label_read_pct": 93.41,
+    "variance_cases": 0,
+    "scan_exception": "CROSSDOCK_FLOWTHROUGH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-102",
+    "asn_id": "ASN-TECH-102",
+    "scanned_pallets": 12,
+    "scanned_cases": 610,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": -7,
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-103",
+    "asn_id": "ASN-TECH-103",
+    "scanned_pallets": 20,
+    "scanned_cases": 1873,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-104",
+    "asn_id": "ASN-TECH-104",
+    "scanned_pallets": 12,
+    "scanned_cases": 1008,
+    "sscc_label_read_pct": 86.72,
+    "variance_cases": 0,
+    "scan_exception": "CLEAN_COLD_PRIORITY",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-105",
+    "asn_id": "ASN-TECH-105",
+    "scanned_pallets": 17,
+    "scanned_cases": 1065,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_8_CASES_CARTON_OPEN",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-106",
+    "asn_id": "ASN-TECH-106",
+    "scanned_pallets": 14,
+    "scanned_cases": 662,
+    "sscc_label_read_pct": 93.73,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-107",
+    "asn_id": "ASN-TECH-107",
+    "scanned_pallets": 7,
+    "scanned_cases": 244,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-108",
+    "asn_id": "ASN-TECH-108",
+    "scanned_pallets": 14,
+    "scanned_cases": 135,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-109",
+    "asn_id": "ASN-TECH-109",
+    "scanned_pallets": 28,
+    "scanned_cases": 1545,
+    "sscc_label_read_pct": 82.93,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-110",
+    "asn_id": "ASN-TECH-110",
+    "scanned_pallets": 12,
+    "scanned_cases": 839,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "SHORT_1_PALLET_60_CASES",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-111",
+    "asn_id": "ASN-TECH-111",
+    "scanned_pallets": 24,
+    "scanned_cases": 1673,
+    "sscc_label_read_pct": 99.9,
+    "variance_cases": 1,
+    "scan_exception": "RELABLED_1_TORN_SSCC",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
+  },
+  {
+    "scan_id": "SCN-TECH-112",
+    "asn_id": "ASN-TECH-112",
+    "scanned_pallets": 11,
+    "scanned_cases": 872,
+    "sscc_label_read_pct": 80.49,
+    "variance_cases": 1,
+    "scan_exception": "CLEAN_MATCH",
+    "industry_vertical": "High-Tech Electronics, E-Commerce & Logistics",
+    "enterprise_org": "Cymbal Cloud Hardware & Logistics"
   }
 ]
