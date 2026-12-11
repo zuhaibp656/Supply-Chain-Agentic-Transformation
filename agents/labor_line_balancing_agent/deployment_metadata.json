@@ -1,0 +1,15 @@
+{
+  "agent_id": "labor_line_balancing_agent",
+  "website_name": "Labor & Line Balancing",
+  "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling",
+  "category": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+  "display_name": "Labor & Line Balancing (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+  "ge_display_name": "Labor & Line Balancing (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+  "section": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/6645853723190886400",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:03:33Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/17588050450238453719"
+}

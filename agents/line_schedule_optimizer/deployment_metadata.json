@@ -1,0 +1,15 @@
+{
+  "agent_id": "line_schedule_optimizer",
+  "website_name": "Disruption Re-sequencer",
+  "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling",
+  "category": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+  "display_name": "Disruption Re-sequencer (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+  "ge_display_name": "Disruption Re-sequencer (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+  "section": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/2302131882592043008",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:03:49Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/9817921187620517534"
+}

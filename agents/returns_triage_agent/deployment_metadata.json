@@ -1,0 +1,15 @@
+{
+  "agent_id": "returns_triage_agent",
+  "website_name": "Returns Triage Agent",
+  "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility",
+  "category": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+  "display_name": "Returns Triage Agent (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+  "ge_display_name": "Returns Triage Agent (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+  "section": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/1025361388232507392",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:07:30Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/12994792059379084974"
+}

@@ -421,7 +421,8 @@ def generate_playbook() -> None:
         md_out.parent.mkdir(parents=True, exist_ok=True)
         md_out.write_text(md_content, encoding="utf-8")
 
-    html_content = build_master_detail_html(agent_data_list)
+    from modern_playbook_template import build_modern_playbook_html  # type: ignore
+    html_content = build_modern_playbook_html(agent_data_list)
     validate_inline_js(html_content)
 
     for html_out in [

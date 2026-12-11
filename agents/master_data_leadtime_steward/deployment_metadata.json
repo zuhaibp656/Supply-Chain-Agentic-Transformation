@@ -1,0 +1,15 @@
+{
+  "agent_id": "master_data_leadtime_steward",
+  "website_name": "PO Expediting Agent",
+  "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt",
+  "category": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+  "display_name": "PO Expediting Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+  "ge_display_name": "PO Expediting Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+  "section": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/5506443017466150912",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:03:16Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/8736641496458876860"
+}

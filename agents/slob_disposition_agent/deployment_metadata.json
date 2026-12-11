@@ -1,0 +1,15 @@
+{
+  "agent_id": "slob_disposition_agent",
+  "website_name": "SLOB Disposition Agent",
+  "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization",
+  "category": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+  "display_name": "SLOB Disposition Agent (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+  "ge_display_name": "SLOB Disposition Agent (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+  "section": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/1899059715942383616",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:07:16Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/2514168326836467265"
+}

@@ -1,0 +1,15 @@
+{
+  "agent_id": "copacker_allocation_agent",
+  "website_name": "Co-Packer Allocation",
+  "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning",
+  "category": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+  "display_name": "Co-Packer Allocation (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+  "ge_display_name": "Co-Packer Allocation (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+  "section": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/8163566797614743552",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:03:36Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/9599276596180099978"
+}

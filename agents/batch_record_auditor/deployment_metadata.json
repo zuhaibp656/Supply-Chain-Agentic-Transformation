@@ -1,0 +1,15 @@
+{
+  "agent_id": "batch_record_auditor",
+  "website_name": "Batch Record Auditor",
+  "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance",
+  "category": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+  "display_name": "Batch Record Auditor (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+  "ge_display_name": "Batch Record Auditor (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+  "section": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/746138211335536640",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T08:03:39Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/16144521235520821036"
+}

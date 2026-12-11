@@ -1,0 +1,15 @@
+{
+  "agent_id": "commodity_index_advisor",
+  "website_name": "Commodity Index Advisor",
+  "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging",
+  "category": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+  "display_name": "Commodity Index Advisor (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+  "ge_display_name": "Commodity Index Advisor (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+  "section": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/3959456545464385536",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T07:59:40Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/4146175393454135510"
+}

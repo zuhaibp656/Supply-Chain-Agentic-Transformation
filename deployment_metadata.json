@@ -2,7 +2,7 @@
   "project_id": "zuhaibp-ai",
   "region": "us-central1",
   "gemini_app_id": "gemini-enterprise-zuhaibp_1784012666241",
-  "deployed_count": 37,
+  "deployed_count": 60,
   "agents_deployed": [
     {
       "agent_id": "demand_sensing_agent",
@@ -16,7 +16,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6872242617594150912",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:50:24Z"
+      "deployed_at": "2026-12-10T11:17:56Z"
+    },
+    {
+      "agent_id": "cpfr_sync_agent",
+      "website_name": "Forecast Reconciliation",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting",
+      "category": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+      "section": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+      "display_name": "Forecast Reconciliation (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+      "ge_display_name": "Forecast Reconciliation (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting] Forecast Reconciliation \u2014 Identifies unmodeled drivers across eCommerce and retail channels. Outcome: Reconciles retailer EDI 830 forecasts against commercial & supply baselines, eliminating systematic bias and cutting stockout/overstock swings.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1457706952460075008",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/2484575087360320018",
+      "deployed_at": "2026-12-11T07:59:45Z"
+    },
+    {
+      "agent_id": "npi_demand_profiler",
+      "website_name": "NPI Demand Profiler",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting",
+      "category": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+      "section": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+      "display_name": "NPI Demand Profiler (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+      "ge_display_name": "NPI Demand Profiler (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting] NPI Demand Profiler \u2014 Matches launch packaging and attributes to historical lookalikes. Outcome: Clusters new SKU attributes against historical lookalikes and updates early Point-of-Sale (POS) velocity curves in week 1\u20134 to prevent launch stockouts or dead stock.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6337357148716007424",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/4720666794051798835",
+      "deployed_at": "2026-12-11T07:59:44Z"
     },
     {
       "agent_id": "promo_lift_simulator",
@@ -29,8 +57,36 @@
       "description": "[01 \u00b7 Planning & Strategy \u00b7 Trade Promotion] Campaign & Price Elasticity Optimizer \u2014 Simulates price elasticity, shelf lift, and incremental spend return. Outcome: Simulates baseline cannibalization, post-promo dip, and incremental gross margin before trade funds are committed\u2014blocking unprofitable events.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2077472519979270144",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/7230495950759747643",
-      "deployed_at": "2026-12-10T10:50:28Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:22:06Z"
+    },
+    {
+      "agent_id": "field_beat_distributor_sync_agent",
+      "website_name": "JBP Negotiation Agent",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Trade Promotion",
+      "category": "01 \u00b7 Planning & Strategy | Trade Promotion",
+      "section": "01 \u00b7 Planning & Strategy | Trade Promotion",
+      "display_name": "JBP Negotiation Agent (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+      "ge_display_name": "JBP Negotiation Agent (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Trade Promotion] JBP Negotiation Agent \u2014 Creates customized sell-in story decks and joint promotional calendars. Outcome: Optimizes joint retailer-manufacturer volume, funding tiers, and display slotting simultaneously so trade investment grows net contribution.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4605723091992051712",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/14783468693780952367",
+      "deployed_at": "2026-12-11T07:59:29Z"
+    },
+    {
+      "agent_id": "trade_scheme_claims_reconciler",
+      "website_name": "Deduction Audit Agent",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Trade Promotion",
+      "category": "01 \u00b7 Planning & Strategy | Trade Promotion",
+      "section": "01 \u00b7 Planning & Strategy | Trade Promotion",
+      "display_name": "Deduction Audit Agent (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+      "ge_display_name": "Deduction Audit Agent (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Trade Promotion] Deduction Audit Agent \u2014 Audits scanned proof-of-performance circulars and invoices via OCR. Outcome: Cross-matches retailer deduction claims against contracted scan dates, Point-of-Sale (POS) lift, and proof-of-performance\u2014recovering invalid chargebacks.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4911967866653245440",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/14391746181496664413",
+      "deployed_at": "2026-12-11T07:59:51Z"
     },
     {
       "agent_id": "sop_scenario_weaver",
@@ -44,7 +100,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8086384929635565568",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:50:20Z"
+      "deployed_at": "2026-12-10T11:22:24Z"
     },
     {
       "agent_id": "disruption_war_room_orchestrator",
@@ -58,7 +114,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1211217885989437440",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:50:14Z"
+      "deployed_at": "2026-12-10T11:22:00Z"
     },
     {
       "agent_id": "csco_control_tower_copilot",
@@ -72,7 +128,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2865587061606318080",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:50:15Z"
+      "deployed_at": "2026-12-10T11:22:14Z"
     },
     {
       "agent_id": "working_capital_cash_bridge",
@@ -86,7 +142,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5833474609206263808",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:49:53Z"
+      "deployed_at": "2026-12-10T11:22:19Z"
+    },
+    {
+      "agent_id": "eco_cutover_orchestrator",
+      "website_name": "PIPO Run-Out Agent",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU",
+      "category": "01 \u00b7 Planning & Strategy | Portfolio & SKU",
+      "section": "01 \u00b7 Planning & Strategy | Portfolio & SKU",
+      "display_name": "PIPO Run-Out Agent (01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU)",
+      "ge_display_name": "PIPO Run-Out Agent (01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU] PIPO Run-Out Agent \u2014 Orchestrates transition buffers to sync packaging and formulation cuts. Outcome: Synchronizes old-component run-out with new-artwork/BOM ramp-up across plants and DCs to eliminate stranded packaging and obsolete inventory.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8571142563891773440",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/12033037248536543190",
+      "deployed_at": "2026-12-11T07:59:50Z"
+    },
+    {
+      "agent_id": "network_twin_architect",
+      "website_name": "Cost-to-Serve Diagnostic",
+      "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU",
+      "category": "01 \u00b7 Planning & Strategy | Portfolio & SKU",
+      "section": "01 \u00b7 Planning & Strategy | Portfolio & SKU",
+      "display_name": "Cost-to-Serve Diagnostic (01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU)",
+      "ge_display_name": "Cost-to-Serve Diagnostic (01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU)",
+      "description": "[01 \u00b7 Planning & Strategy \u00b7 Portfolio & SKU] Cost-to-Serve Diagnostic \u2014 Calculates net-net margin across Club, Grocery, and eCommerce packs. Outcome: Computes granular SKU-customer-lane cost-to-serve and re-optimizes MOQs, pallet tiers, and DC sourcing assignments to restore pocket margin.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1653613536250691584",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/12889747342706317384",
+      "deployed_at": "2026-12-11T07:59:23Z"
     },
     {
       "agent_id": "tier_n_risk_sentinel",
@@ -100,7 +184,21 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5121890474918936576",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:52:31Z"
+      "deployed_at": "2026-12-10T11:22:34Z"
+    },
+    {
+      "agent_id": "supplier_quality_sentinel",
+      "website_name": "Onboarding & Qual. Agent",
+      "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Supplier Network",
+      "category": "02 \u00b7 Sourcing & Procurement | Supplier Network",
+      "section": "02 \u00b7 Sourcing & Procurement | Supplier Network",
+      "display_name": "Onboarding & Qual. Agent (02 \u00b7 Sourcing & Procurement \u00b7 Supplier Network)",
+      "ge_display_name": "Onboarding & Qual. Agent (02 \u00b7 Sourcing & Procurement \u00b7 Supplier Network)",
+      "description": "[02 \u00b7 Sourcing & Procurement \u00b7 Supplier Network] Onboarding & Qual. Agent \u2014 Parses BRC/ISO audits, food-safety filings, and tax registrations. Outcome: Automates ISO/HACCP certificate verification, financial health scoring, and sanctions screening\u2014cutting vendor qualification from weeks to hours.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/9163365914890993664",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/8438653713832652569",
+      "deployed_at": "2026-12-11T07:59:45Z"
     },
     {
       "agent_id": "carbon_scope3_ledger",
@@ -114,7 +212,21 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1067102697913581568",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:53:15Z"
+      "deployed_at": "2026-12-10T11:22:05Z"
+    },
+    {
+      "agent_id": "commodity_index_advisor",
+      "website_name": "Commodity Index Advisor",
+      "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging",
+      "category": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+      "section": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+      "display_name": "Commodity Index Advisor (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+      "ge_display_name": "Commodity Index Advisor (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+      "description": "[02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging] Commodity Index Advisor \u2014 Correlates CBOT/Platts feedstocks with depletion to advise hedging. Outcome: Tracks LME, resin, pulp, energy, and agri-commodity curves against BOM exposure to recommend optimal forward-contract split and index clauses.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/3959456545464385536",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/4146175393454135510",
+      "deployed_at": "2026-12-11T07:59:40Z"
     },
     {
       "agent_id": "rfq_should_cost_agent",
@@ -128,7 +240,49 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/7647283965966942208",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:53:20Z"
+      "deployed_at": "2026-12-10T11:22:01Z"
+    },
+    {
+      "agent_id": "sustainable_packaging_agent",
+      "website_name": "Sustainable Packaging Agent",
+      "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging",
+      "category": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+      "section": "02 \u00b7 Sourcing & Procurement | Material & Packaging",
+      "display_name": "Sustainable Packaging Agent (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+      "ge_display_name": "Sustainable Packaging Agent (02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging)",
+      "description": "[02 \u00b7 Sourcing & Procurement \u00b7 Material & Packaging] Sustainable Packaging Agent \u2014 Evaluates PCR resins and barrier materials against line runnability & taxes. Outcome: Balances resin/fiber cost, crush/barrier physics, and country-by-country EPR/PPWR eco-modulation fees to lower total packaging cost.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4619233890874163200",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/17120929516664362577",
+      "deployed_at": "2026-12-11T08:03:35Z"
+    },
+    {
+      "agent_id": "tariff_esg_agent",
+      "website_name": "Contract Leakage Agent",
+      "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt",
+      "category": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+      "section": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+      "display_name": "Contract Leakage Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+      "ge_display_name": "Contract Leakage Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+      "description": "[02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt] Contract Leakage Agent \u2014 Reconciles live spend against negotiated rebate tiers and volume discount scales. Outcome: Audits live POs and invoices against master PDF contract tiers, volume rebates, and de-escalation clauses to stop off-contract value leakage.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6456702538841325568",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/3826148805157814868",
+      "deployed_at": "2026-12-11T08:04:05Z"
+    },
+    {
+      "agent_id": "master_data_leadtime_steward",
+      "website_name": "PO Expediting Agent",
+      "bracket_label": "02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt",
+      "category": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+      "section": "02 \u00b7 Sourcing & Procurement | Contract & PO Mgmt",
+      "display_name": "PO Expediting Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+      "ge_display_name": "PO Expediting Agent (02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt)",
+      "description": "[02 \u00b7 Sourcing & Procurement \u00b7 Contract & PO Mgmt] PO Expediting Agent \u2014 Monitors EDI 855/856 delay feeds and orchestrates supplier split-shipments. Outcome: Continuously recalibrates ERP vendor lead times and autonomously resolves ~70% of routine PO acknowledgments and date slips before expedite crises.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5506443017466150912",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/8736641496458876860",
+      "deployed_at": "2026-12-11T08:03:16Z"
     },
     {
       "agent_id": "three_way_match_dispute",
@@ -142,7 +296,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/994356809596665856",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:53:30Z"
+      "deployed_at": "2026-12-10T11:25:15Z"
     },
     {
       "agent_id": "finite_production_scheduler",
@@ -156,7 +310,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8139317618419957760",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:53:35Z"
+      "deployed_at": "2026-12-10T11:25:11Z"
+    },
+    {
+      "agent_id": "line_schedule_optimizer",
+      "website_name": "Disruption Re-sequencer",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling",
+      "category": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+      "section": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+      "display_name": "Disruption Re-sequencer (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+      "ge_display_name": "Disruption Re-sequencer (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling] Disruption Re-sequencer \u2014 Detects machine halts and re-routes perishable WIP to alternate lines. Outcome: Re-optimizes shift schedules in under 3 minutes when a filler trips or raw material arrives late\u2014minimizing lost cases and missed dispatch waves.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2302131882592043008",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/9817921187620517534",
+      "deployed_at": "2026-12-11T08:03:49Z"
+    },
+    {
+      "agent_id": "labor_line_balancing_agent",
+      "website_name": "Labor & Line Balancing",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling",
+      "category": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+      "section": "03 \u00b7 Manufacturing & Production | Production Scheduling",
+      "display_name": "Labor & Line Balancing (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+      "ge_display_name": "Labor & Line Balancing (03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Production Scheduling] Labor & Line Balancing \u2014 Maps shift skill certifications and fatigue constraints to line speeds. Outcome: Matches certified operator skills, absenteeism signals, and ergonomic rotation rules to live line schedules\u2014cutting overtime and micro-stoppages.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6645853723190886400",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/17588050450238453719",
+      "deployed_at": "2026-12-11T08:03:33Z"
     },
     {
       "agent_id": "predictive_oee_sentinel",
@@ -170,7 +352,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4659145613206618112",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:53:36Z"
+      "deployed_at": "2026-12-10T11:25:36Z"
+    },
+    {
+      "agent_id": "copacker_allocation_agent",
+      "website_name": "Co-Packer Allocation",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning",
+      "category": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+      "section": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+      "display_name": "Co-Packer Allocation (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+      "ge_display_name": "Co-Packer Allocation (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning] Co-Packer Allocation \u2014 Models internal conversion costs against co-packer tolling agreements. Outcome: Allocates SKUs across internal plants and external CMOs by optimizing conversion fees, component freight, MOQ tiers, and delivered gross margin.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8163566797614743552",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/9599276596180099978",
+      "deployed_at": "2026-12-11T08:03:36Z"
+    },
+    {
+      "agent_id": "capex_simulator_agent",
+      "website_name": "CapEx Simulator",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning",
+      "category": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+      "section": "03 \u00b7 Manufacturing & Production | Capacity Planning",
+      "display_name": "CapEx Simulator (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+      "ge_display_name": "CapEx Simulator (03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Capacity Planning] CapEx Simulator \u2014 Simulates multi-year volume trends to test high-speed line expansions. Outcome: Stress-tests new line, automation, and plant investments across stochastic demand, tariff, and Overall Equipment Effectiveness (OEE) scenarios before committing board capital.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5141651447649140736",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/13966068635134717199",
+      "deployed_at": "2026-12-11T08:03:54Z"
     },
     {
       "agent_id": "inline_yield_guardian",
@@ -184,7 +394,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2816047465705242624",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:55:15Z"
+      "deployed_at": "2026-12-10T11:25:35Z"
+    },
+    {
+      "agent_id": "batch_record_auditor",
+      "website_name": "Batch Record Auditor",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance",
+      "category": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+      "section": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+      "display_name": "Batch Record Auditor (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+      "ge_display_name": "Batch Record Auditor (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance] Batch Record Auditor \u2014 Parses BPR and COA documents to flag pasteurization & CCP deviations. Outcome: Audits electronic/scanned batch records, LIMS lab results, and sterilization logs automatically\u2014freeing millions in quarantined finished goods.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/746138211335536640",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/16144521235520821036",
+      "deployed_at": "2026-12-11T08:03:39Z"
+    },
+    {
+      "agent_id": "scrap_defect_root_cause_agent",
+      "website_name": "RCA & CAPA Copilot",
+      "bracket_label": "03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance",
+      "category": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+      "section": "03 \u00b7 Manufacturing & Production | Quality & Compliance",
+      "display_name": "RCA & CAPA Copilot (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+      "ge_display_name": "RCA & CAPA Copilot (03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance)",
+      "description": "[03 \u00b7 Manufacturing & Production \u00b7 Quality & Compliance] RCA & CAPA Copilot \u2014 Correlates consumer complaints with ingredient lots and machine telemetry. Outcome: Correlates supplier raw-material lots, ambient humidity, operator shifts, and machine parameters to isolate true root causes and prevent repeat scrap.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/475922233693306880",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/6738555534582520845",
+      "deployed_at": "2026-12-11T08:06:58Z"
     },
     {
       "agent_id": "meio_safety_stock_agent",
@@ -198,7 +436,35 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/9178085626807844864",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:56:27Z"
+      "deployed_at": "2026-12-10T11:25:21Z"
+    },
+    {
+      "agent_id": "slob_disposition_agent",
+      "website_name": "SLOB Disposition Agent",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization",
+      "category": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+      "section": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+      "display_name": "SLOB Disposition Agent (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+      "ge_display_name": "SLOB Disposition Agent (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization] SLOB Disposition Agent \u2014 Analyzes shelf-life risk and triggers promotional bundles or liquidations. Outcome: Flags slow-moving and aging lots 60\u201390 days earlier and ranks inter-DC transfer, promo bundling, or secondary channels to avoid write-offs.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1899059715942383616",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/2514168326836467265",
+      "deployed_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "agent_id": "crossdock_transfer_orchestrator",
+      "website_name": "Inter-Facility Rebalancer",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization",
+      "category": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+      "section": "04 \u00b7 Inventory & Warehousing | Positioning & Optimization",
+      "display_name": "Inter-Facility Rebalancer (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+      "ge_display_name": "Inter-Facility Rebalancer (04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Positioning & Optimization] Inter-Facility Rebalancer \u2014 Generates automated inter-DC and store transfers to balance localized gluts. Outcome: Balances inventory imbalances across regional DCs before stockouts hit\u2014weighing transfer freight cost against saved gross margin and On-Time In-Full (OTIF) penalties.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/174181058659483648",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/3958060700958870535",
+      "deployed_at": "2026-12-11T08:06:57Z"
     },
     {
       "agent_id": "warehouse_slotting_agent",
@@ -212,7 +478,49 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6594019996278456320",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:56:32Z"
+      "deployed_at": "2026-12-10T11:25:38Z"
+    },
+    {
+      "agent_id": "dock_to_stock_agent",
+      "website_name": "Dock-to-Stock Agent",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations",
+      "category": "04 \u00b7 Inventory & Warehousing | Warehouse Operations",
+      "section": "04 \u00b7 Inventory & Warehousing | Warehouse Operations",
+      "display_name": "Dock-to-Stock Agent (04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations)",
+      "ge_display_name": "Dock-to-Stock Agent (04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations] Dock-to-Stock Agent \u2014 Parses scanned BOLs and pallet photos to reconcile open ASN variances. Outcome: Prioritizes inbound trailers holding stockout/backorder SKUs and directs instant putaway or cross-docking\u2014clearing receiving bottlenecks.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4607974891805736960",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/13041704963318748116",
+      "deployed_at": "2026-12-11T08:07:22Z"
+    },
+    {
+      "agent_id": "wave_fulfillment_copilot",
+      "website_name": "Wave Fulfillment Copilot",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations",
+      "category": "04 \u00b7 Inventory & Warehousing | Warehouse Operations",
+      "section": "04 \u00b7 Inventory & Warehousing | Warehouse Operations",
+      "display_name": "Wave Fulfillment Copilot (04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations)",
+      "ge_display_name": "Wave Fulfillment Copilot (04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Warehouse Operations] Wave Fulfillment Copilot \u2014 Balances picker lines dynamically to protect carrier pickup cutoff times. Outcome: Monitors pick, sort, and pack-wall queues in real time\u2014re-prioritizing waves and labor zones so every carrier trailer departs on time in full.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4884946268889022464",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/13363288749855721082",
+      "deployed_at": "2026-12-11T08:07:21Z"
+    },
+    {
+      "agent_id": "planogram_merchandising_vision_auditor",
+      "website_name": "Phantom Inventory Sensor",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility",
+      "category": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+      "section": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+      "display_name": "Phantom Inventory Sensor (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+      "ge_display_name": "Phantom Inventory Sensor (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility] Phantom Inventory Sensor \u2014 Identifies shrinkage anomalies when on-hand stock stops scanning at Point-of-Sale (POS). Outcome: Detects zero-scan POS velocity anomalies and shelf gaps to eliminate phantom inventory\u2014lifting on-shelf availability and stopping Buy Online, Pick Up In Store (BOPIS) cancels.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1309088164756848640",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/3359570066544920469",
+      "deployed_at": "2026-12-11T08:07:20Z"
     },
     {
       "agent_id": "atp_order_promising_agent",
@@ -225,8 +533,22 @@
       "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility] Omnichannel Order Promising (ATP) Agent \u2014 Selects lowest-cost fulfillment nodes based on store labor and parcel zones. Outcome: Routes every e-commerce and Buy Online, Pick Up In Store (BOPIS) order to the DC or store that maximizes net order margin across parcel zone cost, split risk, and markdown avoidance.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8558136990602625024",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/6469216377587188453",
-      "deployed_at": "2026-12-10T10:56:43Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:25:55Z"
+    },
+    {
+      "agent_id": "returns_triage_agent",
+      "website_name": "Returns Triage Agent",
+      "bracket_label": "04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility",
+      "category": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+      "section": "04 \u00b7 Inventory & Warehousing | Omnichannel Visibility",
+      "display_name": "Returns Triage Agent (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+      "ge_display_name": "Returns Triage Agent (04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility)",
+      "description": "[04 \u00b7 Inventory & Warehousing \u00b7 Omnichannel Visibility] Returns Triage Agent \u2014 Evaluates item condition scans to triage restock, vendor return, or liquidation. Outcome: Grades returned items at first touch and immediately restores Grade-A stock to sellable ATP\u2014capturing full-price resale before seasonal markdowns.",
+      "model": "gemini-3.8-flash",
+      "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1025361388232507392",
+      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/12994792059379084974",
+      "deployed_at": "2026-12-11T08:07:30Z"
     },
     {
       "agent_id": "load_consolidation_agent",
@@ -240,7 +562,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/3771936486614630400",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:56:28Z"
+      "deployed_at": "2026-12-10T11:25:58Z"
     },
     {
       "agent_id": "yard_dock_sequencer",
@@ -254,7 +576,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2295192314953334784",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:56:52Z"
+      "deployed_at": "2026-12-10T11:28:18Z"
     },
     {
       "agent_id": "cold_chain_auditor",
@@ -268,7 +590,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8706771171468640256",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:58:43Z"
+      "deployed_at": "2026-12-10T11:28:25Z"
     },
     {
       "agent_id": "aisle_aligned_pallet_agent",
@@ -281,8 +603,8 @@
       "description": "[05 \u00b7 Distribution & Logistics \u00b7 Store Replenishment] Load & Pallet Sequence Optimizer \u2014 Sequences DC pick waves to match individual store planograms and shelf layouts. Outcome: Builds DC pallets sequenced to each store's exact planogram aisle layout and case crush physics\u2014slashing in-store restocking labor by 20%\u201335%.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/942986526835343360",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/4425840194449317295",
-      "deployed_at": "2026-12-10T10:59:32Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:28:12Z"
     },
     {
       "agent_id": "store_capacity_agent",
@@ -295,8 +617,8 @@
       "description": "[05 \u00b7 Distribution & Logistics \u00b7 Store Replenishment] Node & Receiving Capacity Agent \u2014 Throttles push replenishment based on store backroom limits and live Point-of-Sale (POS) velocity. Outcome: Caps and paces DC replenishment dispatches against each store's live backroom cubic capacity and receiving labor\u2014preventing overflow and damage.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/7365119595465670656",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/9877222810170171439",
-      "deployed_at": "2026-12-10T10:59:25Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:28:38Z"
     },
     {
       "agent_id": "port_drayage_orchestrator",
@@ -310,7 +632,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8652727975940194304",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:59:32Z"
+      "deployed_at": "2026-12-10T11:28:43Z"
     },
     {
       "agent_id": "geocoding_intelligence_agent",
@@ -324,7 +646,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/9127857736627781632",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:59:55Z"
+      "deployed_at": "2026-12-10T11:28:39Z"
     },
     {
       "agent_id": "multimodal_mode_shift_agent",
@@ -338,7 +660,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6545464463284240384",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T10:59:51Z"
+      "deployed_at": "2026-12-10T11:28:58Z"
     },
     {
       "agent_id": "otif_penalty_shield",
@@ -352,7 +674,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/3448113819560181760",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:01:48Z"
+      "deployed_at": "2026-12-10T11:28:42Z"
     },
     {
       "agent_id": "fleetflow_dispatch",
@@ -366,7 +688,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1064147210658119680",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:02:36Z"
+      "deployed_at": "2026-12-10T11:31:40Z"
     },
     {
       "agent_id": "freight_control_tower",
@@ -380,7 +702,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1933778444856852480",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:02:23Z"
+      "deployed_at": "2026-12-10T11:31:30Z"
     },
     {
       "agent_id": "freight_bill_audit_agent",
@@ -394,7 +716,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8272173807427387392",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:02:46Z"
+      "deployed_at": "2026-12-10T11:32:03Z"
     },
     {
       "agent_id": "reverse_rma_optimizer",
@@ -408,7 +730,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5468667646226464768",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:06:12Z"
+      "deployed_at": "2026-12-10T11:32:06Z"
     },
     {
       "agent_id": "keep_it_routing_advisor",
@@ -422,7 +744,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1240224102241796096",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:03:43Z"
+      "deployed_at": "2026-12-10T11:31:56Z"
     },
     {
       "agent_id": "osd_freight_claims_agent",
@@ -436,7 +758,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5496125750106914816",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:05:20Z"
+      "deployed_at": "2026-12-10T11:31:27Z"
     },
     {
       "agent_id": "dynamic_markdown_agent",
@@ -449,8 +771,8 @@
       "description": "[06 \u00b7 Returns & Reverse Logistics \u00b7 Expiry & Markdowns] Shelf-Life & Dynamic Pricing Agent \u2014 Correlates days-to-expiry (DTE) with sales velocity to trigger ESL shelf price cuts. Outcome: Triggers shallow, early price-elasticity markdowns synced to lot sell-by dates and local store velocity\u2014clearing stock at higher margin with less waste.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/1501011767675846656",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/11982871860095077801",
-      "deployed_at": "2026-12-10T11:06:07Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:31:39Z"
     },
     {
       "agent_id": "short_dated_redistributor",
@@ -464,7 +786,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/2262541217654898688",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:05:45Z"
+      "deployed_at": "2026-12-10T11:31:48Z"
     },
     {
       "agent_id": "food_waste_esg_copilot",
@@ -477,8 +799,8 @@
       "description": "[06 \u00b7 Returns & Reverse Logistics \u00b7 Expiry & Markdowns] Spoilage, Scrap & ESG Recovery Copilot \u2014 Aggregates store shrink and organic haul logs to generate audited GHG diversion filings. Outcome: Routes unsellable organics to highest circular tier (donation tax credits, upcycling, feed, digester) and automates Scope 3 waste reporting.",
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/8563077096346222592",
-      "gemini_enterprise_agent": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/10037702925741270884",
-      "deployed_at": "2026-12-10T11:05:35Z"
+      "gemini_enterprise_agent": "",
+      "deployed_at": "2026-12-10T11:34:39Z"
     },
     {
       "agent_id": "rti_balance_reconciler",
@@ -492,7 +814,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/6794993129649864704",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:06:54Z"
+      "deployed_at": "2026-12-10T11:34:36Z"
     },
     {
       "agent_id": "intermodal_rail_linehaul_agent",
@@ -506,7 +828,7 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/5851910120669184000",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:08:23Z"
+      "deployed_at": "2026-12-10T11:35:04Z"
     },
     {
       "agent_id": "sanitation_health_agent",
@@ -520,8 +842,8 @@
       "model": "gemini-3.8-flash",
       "reasoning_engine": "projects/632239123109/locations/us-central1/reasoningEngines/4401751040655884288",
       "gemini_enterprise_agent": "",
-      "deployed_at": "2026-12-10T11:08:46Z"
+      "deployed_at": "2026-12-10T11:34:49Z"
     }
   ],
-  "updated_at": "2026-12-10T11:08:46Z"
+  "updated_at": "2026-12-11T08:07:33Z"
 }

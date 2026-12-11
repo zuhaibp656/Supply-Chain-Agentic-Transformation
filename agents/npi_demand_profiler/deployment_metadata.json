@@ -1,0 +1,15 @@
+{
+  "agent_id": "npi_demand_profiler",
+  "website_name": "NPI Demand Profiler",
+  "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting",
+  "category": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+  "display_name": "NPI Demand Profiler (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+  "ge_display_name": "NPI Demand Profiler (01 \u00b7 Planning & Strategy \u00b7 Demand Forecasting)",
+  "section": "01 \u00b7 Planning & Strategy | Demand Forecasting",
+  "project_id": "zuhaibp-ai",
+  "region": "us-central1",
+  "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/6337357148716007424",
+  "model": "gemini-3.8-flash",
+  "deployed_at": "2026-12-11T07:59:44Z",
+  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/4720666794051798835"
+}

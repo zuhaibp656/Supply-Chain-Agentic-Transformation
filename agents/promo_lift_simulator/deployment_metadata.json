@@ -1,15 +1,14 @@
 {
   "agent_id": "promo_lift_simulator",
-  "website_name": "Promo ROI Simulator",
+  "website_name": "Campaign & Price Elasticity Optimizer",
   "bracket_label": "01 \u00b7 Planning & Strategy \u00b7 Trade Promotion",
   "category": "01 \u00b7 Planning & Strategy | Trade Promotion",
-  "display_name": "Promo ROI Simulator (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
-  "ge_display_name": "Promo ROI Simulator (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+  "display_name": "Campaign & Price Elasticity Optimizer (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
+  "ge_display_name": "Campaign & Price Elasticity Optimizer (01 \u00b7 Planning & Strategy \u00b7 Trade Promotion)",
   "section": "01 \u00b7 Planning & Strategy | Trade Promotion",
   "project_id": "zuhaibp-ai",
   "region": "us-central1",
   "reasoning_engine_resource_name": "projects/632239123109/locations/us-central1/reasoningEngines/2077472519979270144",
   "model": "gemini-3.8-flash",
-  "deployed_at": "2026-11-16T05:22:49Z",
-  "gemini_enterprise_agent_name": "projects/632239123109/locations/global/collections/default_collection/engines/gemini-enterprise-zuhaibp_1784012666241/assistants/default_assistant/agents/7230495950759747643"
+  "deployed_at": "2026-12-10T11:22:06Z"
 }
