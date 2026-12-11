@@ -13,7 +13,7 @@
 *Demand Forecasting, Trade Promotion, Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP), Portfolio & Stock Keeping Unit (SKU) Strategy*
 
 ### #01 · Demand Sensing Agent (`demand_sensing_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`4275760174019143309`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Demand Forecasting | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Demand Forecasting | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: Demand Planner / Forecaster · **Impact Benchmark**: `-20%–35% Short-Term WAPE`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -151,7 +151,7 @@
 ---
 
 ### #04 · Campaign & Price Elasticity Optimizer (`promo_lift_simulator`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`7230495950759747643`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Trade Promotion | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Trade Promotion | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: Trade Marketing Manager · **Impact Benchmark**: `+15%–25% Promo Net ROI`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -289,7 +289,7 @@
 ---
 
 ### #07 · Consensus & Gap Agent (`sop_scenario_weaver`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`9189674696747625515`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: S&OP / Supply Planning Dir. · **Impact Benchmark**: `+1.5–3 pts EBITDA Protection`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -335,7 +335,7 @@
 ---
 
 ### #08 · Digital War-Room Agent (`disruption_war_room_orchestrator`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`4685464268735078343`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: Supply Chain VP / COO · **Impact Benchmark**: `Protects 97%+ Strategic OTIF`
 - **Multi-Industry Demo Data**: 5 fixture tables · 400 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -381,7 +381,7 @@
 ---
 
 ### #09 · Executive Copilot (`csco_control_tower_copilot`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`4015823380636158533`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Sales & Operations Planning (S&OP) / Integrated Business Planning (IBP) | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: IBP Lead / Chief Planning Off. · **Impact Benchmark**: `-85% Executive Latency`
 - **Multi-Industry Demo Data**: 5 fixture tables · 400 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -427,7 +427,7 @@
 ---
 
 ### #10 · SKU Pruning Agent (`working_capital_cash_bridge`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`14094336958774128849`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Portfolio & SKU | **Pillar**: 01 · Planning & Strategy
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Portfolio & SKU | **Pillar**: 01 · Planning & Strategy
 - **Primary Business Persona**: Category Manager · **Impact Benchmark**: `Frees 12%–20% Tail Capital`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -567,7 +567,7 @@
 *Supplier Network Resilience, Material & Packaging Should-Costing, Contract & Purchase Order (PO) Management*
 
 ### #13 · Disruption Sensing Agent (`tier_n_risk_sentinel`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`6167693086894539620`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Supplier Network | **Pillar**: 02 · Sourcing & Procurement
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Supplier Network | **Pillar**: 02 · Sourcing & Procurement
 - **Primary Business Persona**: Procurement Dir. / Risk Mgr · **Impact Benchmark**: `-55% Disruption Downtime`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -659,7 +659,7 @@
 ---
 
 ### #15 · ESG & Scope 3 Auditor (`carbon_scope3_ledger`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`12043431535905541673`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Supplier Network | **Pillar**: 02 · Sourcing & Procurement
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Supplier Network | **Pillar**: 02 · Sourcing & Procurement
 - **Primary Business Persona**: Chief Sustainability Officer · **Impact Benchmark**: `100% Audit-Ready Scope 3`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -751,7 +751,7 @@
 ---
 
 ### #17 · Dynamic Should-Cost Agent (`rfq_should_cost_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`18006815538360774894`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Material & Packaging | **Pillar**: 02 · Sourcing & Procurement
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Material & Packaging | **Pillar**: 02 · Sourcing & Procurement
 - **Primary Business Persona**: Strategic Sourcing Lead · **Impact Benchmark**: `5%–10% RFP Spend Savings`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -934,7 +934,7 @@
 ---
 
 ### #21 · Three-Way Match Dispute (`three_way_match_dispute`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`3963067958567898860`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Contract & PO Mgmt | **Pillar**: 02 · Sourcing & Procurement
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Contract & PO Mgmt | **Pillar**: 02 · Sourcing & Procurement
 - **Primary Business Persona**: Accounts Payable Lead · **Impact Benchmark**: `-80% Invoice Exception Cost`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -983,7 +983,7 @@
 *Production Scheduling, Capacity & Overall Equipment Effectiveness (OEE) Planning, Inline Quality & Compliance*
 
 ### #22 · Changeover Optimizer (`finite_production_scheduler`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`16838162618721244143`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Production Scheduling | **Pillar**: 03 · Manufacturing & Production
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Production Scheduling | **Pillar**: 03 · Manufacturing & Production
 - **Primary Business Persona**: Master Production Scheduler · **Impact Benchmark**: `+4–7 pts Line OEE Lift`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1121,7 +1121,7 @@
 ---
 
 ### #25 · Bottleneck Diagnostic (`predictive_oee_sentinel`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`12855910931272362848`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Capacity Planning | **Pillar**: 03 · Manufacturing & Production
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Capacity Planning | **Pillar**: 03 · Manufacturing & Production
 - **Primary Business Persona**: Supply Chain Ops Director · **Impact Benchmark**: `-30%–45% Unplanned Stops`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1259,7 +1259,7 @@
 ---
 
 ### #28 · Visual Defect Triager (`inline_yield_guardian`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`14928798980920927172`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Quality & Compliance | **Pillar**: 03 · Manufacturing & Production
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Quality & Compliance | **Pillar**: 03 · Manufacturing & Production
 - **Primary Business Persona**: QA Manager / Line Inspector · **Impact Benchmark**: `-35%–50% Quality Scrap`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1400,7 +1400,7 @@
 *Multi-Echelon Inventory Optimization (MEIO), 3D Warehouse Operations, Omnichannel Available-to-Promise (ATP)*
 
 ### #31 · Safety Stock Agent (`meio_safety_stock_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`9879109757966221077`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Positioning & Optimization | **Pillar**: 04 · Inventory & Warehousing
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Positioning & Optimization | **Pillar**: 04 · Inventory & Warehousing
 - **Primary Business Persona**: Inventory Optimization Lead · **Impact Benchmark**: `-12%–22% Safety Stock Capital`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1538,7 +1538,7 @@
 ---
 
 ### #34 · Dynamic Slotting Agent (`warehouse_slotting_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`680853864033816982`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Warehouse Operations | **Pillar**: 04 · Inventory & Warehousing
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Warehouse Operations | **Pillar**: 04 · Inventory & Warehousing
 - **Primary Business Persona**: DC Operations Mgr / IE Lead · **Impact Benchmark**: `-15%–28% Picker Travel Time`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1722,7 +1722,7 @@
 ---
 
 ### #38 · Omnichannel Order Promising (ATP) Agent (`atp_order_promising_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`6469216377587188453`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Omnichannel Visibility | **Pillar**: 04 · Inventory & Warehousing
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Omnichannel Visibility | **Pillar**: 04 · Inventory & Warehousing
 - **Primary Business Persona**: Omnichannel Fulfillment Dir. · **Impact Benchmark**: `-15%–25% Parcel & Split Cost`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1817,7 +1817,7 @@
 *First & Mid-Mile Consolidation, Store Replenishment, Last-Mile Delivery, Route & Carrier Freight Audit*
 
 ### #40 · Load Consolidation (`load_consolidation_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`17846204712745878596`) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Transport Planner / Inbound Mgr · **Impact Benchmark**: `+12%–18% Cube · -10% Trucks`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1863,7 +1863,7 @@
 ---
 
 ### #41 · Yard Disruption Agent (`yard_dock_sequencer`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`13894952638038502510`) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Yard Master / Plant Logistics · **Impact Benchmark**: `-60%–75% Yard Demurrage`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1909,7 +1909,7 @@
 ---
 
 ### #42 · Cold-Chain Auditor (`cold_chain_auditor`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`5823400487531018226`) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: First & Mid-Mile | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Cold Chain QA / Logistics Dir. · **Impact Benchmark**: `-50%–70% Cold-Chain Claims`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -1955,7 +1955,7 @@
 ---
 
 ### #43 · Load & Pallet Sequence Optimizer (`aisle_aligned_pallet_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`4425840194449317295`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Outbound Lead / Industrial Eng. · **Impact Benchmark**: `-20%–35% Store Unload Labor`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2001,7 +2001,7 @@
 ---
 
 ### #44 · Node & Receiving Capacity Agent (`store_capacity_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`9877222810170171439`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Store Replenishment Lead · **Impact Benchmark**: `-25% Backroom Congestion`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2047,7 +2047,7 @@
 ---
 
 ### #45 · Curfew Orchestrator (`port_drayage_orchestrator`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`200992941311882772`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Store Replenishment | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Retail Logistics Dispatcher · **Impact Benchmark**: `-80% Curfew & Slot Penalties`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2093,7 +2093,7 @@
 ---
 
 ### #46 · Geocoding Intelligence (`geocoding_intelligence_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`7088606266716503770`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Last-Mile Operations Lead · **Impact Benchmark**: `-30%–45% Failed Deliveries`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2139,7 +2139,7 @@
 ---
 
 ### #47 · Courier Allocation (`multimodal_mode_shift_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`9650827414407796887`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: E-Commerce Logistics Dir. · **Impact Benchmark**: `-8%–14% Parcel & Courier Spend`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2185,7 +2185,7 @@
 ---
 
 ### #48 · Delivery Exception Copilot (`otif_penalty_shield`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`3661643723290218713`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Last-Mile Delivery | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Customer Support Ops Lead · **Impact Benchmark**: `-50%–65% WISMO & Chargebacks`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2231,7 +2231,7 @@
 ---
 
 ### #49 · Dynamic Rerouter (`fleetflow_dispatch`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`9502278280664039255`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Fleet Dispatcher / Central Ops · **Impact Benchmark**: `-6%–11% Fleet Miles & Fuel`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2277,7 +2277,7 @@
 ---
 
 ### #50 · Routing Guide Compliance (`freight_control_tower`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`10313484596104664959`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Transport Procurement Lead · **Impact Benchmark**: `-15%–22% Spot Freight Spend`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2323,7 +2323,7 @@
 ---
 
 ### #51 · Freight Bill Audit Agent (`freight_bill_audit_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`7289375159680767377`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Route & Carrier | **Pillar**: 05 · Distribution & Logistics
 - **Primary Business Persona**: Freight Controller / Claims · **Impact Benchmark**: `Recovers 3%–7% Freight Spend`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2372,7 +2372,7 @@
 *Return Merchandise Authorization (RMA) & Claims Management, Expiry & Markdowns, Returnable Transport Item (RTI) Reclamation*
 
 ### #52 · Return Fraud Sentinel (`reverse_rma_optimizer`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`2869479596817501852`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Reverse Logistics / Fraud Lead · **Impact Benchmark**: `-25%–40% Return Fraud Loss`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2418,7 +2418,7 @@
 ---
 
 ### #53 · Keep-It & Routing Advisor (`keep_it_routing_advisor`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`3851887269918555105`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Customer Experience (CX) Lead · **Impact Benchmark**: `+15%–22% Net Return Margin`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2464,7 +2464,7 @@
 ---
 
 ### #54 · OS&D Freight Claims (`osd_freight_claims_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`11604346230811147054`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Returns & Claims Mgmt | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Claims Specialist / Controller · **Impact Benchmark**: `2x Faster OS&D Cash Recovery`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2510,7 +2510,7 @@
 ---
 
 ### #55 · Shelf-Life & Dynamic Pricing Agent (`dynamic_markdown_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`11982871860095077801`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Merchandising / Store Ops Mgr · **Impact Benchmark**: `-22%–35% Expiry Shrink`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2556,7 +2556,7 @@
 ---
 
 ### #56 · Short-Dated Redistributor (`short_dated_redistributor`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`374272156355245468`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Inventory Disposition Lead · **Impact Benchmark**: `Diverts 30%–45% At-Risk Lots`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2602,7 +2602,7 @@
 ---
 
 ### #57 · Spoilage, Scrap & ESG Recovery Copilot (`food_waste_esg_copilot`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`10037702925741270884`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Expiry & Markdowns | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Chief Sustainability Officer · **Impact Benchmark**: `-75% ESG Reporting Cost`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2648,7 +2648,7 @@
 ---
 
 ### #58 · RTI Balance Reconciler (`rti_balance_reconciler`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`16699165381032264857`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Asset Recovery / RTI Manager · **Impact Benchmark**: `-25%–35% RTI Replacement Cost`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2694,7 +2694,7 @@
 ---
 
 ### #59 · Milk-Run Consolidation (`intermodal_rail_linehaul_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`13844457953454901577`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Reverse Transport Planner · **Impact Benchmark**: `-20%–30% Reverse Haul Cost`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 
@@ -2740,7 +2740,7 @@
 ---
 
 ### #60 · Sanitation & Health Agent (`sanitation_health_agent`) — Agent One-Pager
-- **Deployment Status**: 🟢 Live in Gemini Enterprise (`11114379190038719987`) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
+- **Deployment Status**: 🟢 Live in Gemini Enterprise (``) | **Build Tier**: `High-Code` | **Sub-Pillar**: Pallet & Tote Reclamation | **Pillar**: 06 · Returns & Reverse Logistics
 - **Primary Business Persona**: Packaging QA / Food Safety · **Impact Benchmark**: `Zero Sanitation Recall Breaches`
 - **Multi-Industry Demo Data**: 4 fixture tables · 320 records across **5 Industry Verticals** (Retail & CPG, Automotive OEM, Industrial Mfg, Pharma & Life Sciences, High-Tech & Logistics)
 

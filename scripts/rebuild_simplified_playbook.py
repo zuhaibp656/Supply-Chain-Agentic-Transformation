@@ -1181,37 +1181,27 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
     </div>
   </header>
 
-  <!-- Filter Toolbar -->
+  <!-- Filter Toolbar (Simple, Clean Navigation: Status + Pillar Tabs + Search) -->
   <div class="pb-toolbar">
     <div class="pb-filter-group" id="statusFilterGroup">
-      <span style="font-size:12px; font-weight:700; color:var(--text-muted); text-transform:uppercase; margin-right:4px;">Status:</span>
       <button class="pb-btn active" onclick="setStatusFilter('all', this)">All (__TOTAL_COUNT__)</button>
-      <button class="pb-btn live-filter" onclick="setStatusFilter('deployed', this)">🟢 Deployed in Gemini Enterprise (__DEPLOYED_COUNT__)</button>
-      <button class="pb-btn" onclick="setStatusFilter('catalog', this)">⚪ Catalog &amp; Local ADK (__CATALOG_ONLY_COUNT__)</button>
-    </div>
-
-    <div class="pb-filter-group" id="tierFilterGroup">
-      <span style="font-size:12px; font-weight:700; color:var(--text-muted); text-transform:uppercase; margin-right:4px;">Tier:</span>
-      <button class="pb-btn active" onclick="setTierFilter('all', this)">All Tiers</button>
-      <button class="pb-btn" onclick="setTierFilter('High-Code', this)">⚡ High-Code ADK</button>
-      <button class="pb-btn" onclick="setTierFilter('Hybrid', this)">🔗 Hybrid ADK + BQML</button>
-      <button class="pb-btn" onclick="setTierFilter('Low-Code', this)">🧩 Low-Code Designer</button>
+      <button class="pb-btn live-filter" onclick="setStatusFilter('deployed', this)">🟢 Live in Gemini Enterprise (__DEPLOYED_COUNT__)</button>
+      <button class="pb-btn" onclick="setStatusFilter('catalog', this)">⚪ Not Live Yet (__CATALOG_ONLY_COUNT__)</button>
     </div>
 
     <div class="pb-filter-group" id="pillarFilterGroup">
-      <span style="font-size:12px; font-weight:700; color:var(--text-muted); text-transform:uppercase; margin-right:4px;">Pillar:</span>
       <button class="pb-btn active" onclick="setPillarFilter('all', this)">All Pillars</button>
       <button class="pb-btn" onclick="setPillarFilter('demand_sop', this)">01 Plan</button>
       <button class="pb-btn" onclick="setPillarFilter('sourcing_procurement', this)">02 Source</button>
       <button class="pb-btn" onclick="setPillarFilter('manufacturing_prod', this)">03 Make</button>
-      <button class="pb-btn" onclick="setPillarFilter('inventory_warehouse', this)">04 Inventory &amp; WMS</button>
+      <button class="pb-btn" onclick="setPillarFilter('inventory_warehouse', this)">04 Inventory</button>
       <button class="pb-btn" onclick="setPillarFilter('logistics_fleet', this)">05 Logistics</button>
       <button class="pb-btn" onclick="setPillarFilter('circular_enable', this)">06 Returns &amp; ESG</button>
     </div>
 
     <div class="pb-search-box">
       <span class="pb-search-icon">🔍</span>
-      <input type="text" class="pb-search-input" id="searchBox" placeholder="Search agent, data-source tool, persona, or keyword..." oninput="handleSearch(this.value)">
+      <input type="text" class="pb-search-input" id="searchBox" placeholder="Search agent name, pillar, persona, or industry..." oninput="handleSearch(this.value)">
     </div>
   </div>
 
@@ -1622,58 +1612,56 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
           </div>
         </div>
 
-        <!-- 1. Business Use Case -->
+        <!-- 1. What This Agent Does (Simple, Uncluttered Overview) -->
         <div class="pb-content-card">
-          <div class="pb-section-title">🎯 1 · Real-World Business Problem, Agentic Solution &amp; Quantified Outcome</div>
+          <div class="pb-section-title">🎯 1 · What This Agent Does</div>
           <div class="pb-usecase-grid">
             <div class="pb-usecase-box">
-              <h4 style="color:var(--google-red);">✕ The Operational Problem</h4>
+              <h4 style="color:var(--google-red);">✕ The Problem</h4>
               <p>${escapeHtml(ag.problem)}</p>
             </div>
             <div class="pb-usecase-box">
-              <h4 style="color:var(--google-blue);">✦ What the AI Agent Solves</h4>
+              <h4 style="color:var(--google-blue);">✦ What the Agent Solves</h4>
               <p>${escapeHtml(ag.solution)}</p>
             </div>
             <div class="pb-usecase-box">
-              <h4 style="color:var(--google-green);">🚀 Quantified Enterprise Outcome</h4>
-              <p>${escapeHtml(ag.outcome)}${ag.baseline_vs_target ? `<br><strong style="display:inline-block; margin-top:6px;">Benchmark: ${escapeHtml(ag.baseline_vs_target)}</strong>` : ''}</p>
+              <h4 style="color:var(--google-green);">🚀 Expected Impact</h4>
+              <p>${escapeHtml(ag.outcome)}${ag.baseline_vs_target ? `<br><strong style="display:inline-block; margin-top:6px;">Target: ${escapeHtml(ag.baseline_vs_target)}</strong>` : ''}</p>
             </div>
           </div>
         </div>
 
-        <!-- 2. Connected Enterprise Systems & Data-Source Tools -->
-        <div class="pb-content-card">
-          <div class="pb-section-title">🔌 2 · Connected Enterprise Systems &amp; Data-Source-Named Tools</div>
-          <div class="pb-systems-grid">
-            ${connectorsHtml}
-          </div>
-          ${toolsHtml}
-        </div>
-
-        <!-- 3. Execution Architecture (Dual-View Toggle!) -->
+        <!-- 2. Multi-Industry Prompts (Front and Center for Demo Testing) -->
         <div class="pb-content-card" style="border-left: 4px solid ${ag.pillar_color};">
-          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
-            <div class="pb-section-title" style="margin-bottom:0;">🔄 3 · How This Agent Works — End-to-End Runtime Architecture</div>
-            <div class="pb-arch-toggle-group">
-              <button type="button" class="pb-arch-toggle-btn ${isDetailedArch ? 'active' : ''}" onclick="window.pbArchViewMode='detailed'; renderDetail();">📋 4-Stage Architecture</button>
-              <button type="button" class="pb-arch-toggle-btn ${!isDetailedArch ? 'active' : ''}" onclick="window.pbArchViewMode='stack'; renderDetail();">🔄 Tech Stack &amp; Sub-Agents</button>
-            </div>
-          </div>
-          ${fourStageHtml}
-          ${stackSummaryHtml}
-        </div>
-
-        <!-- 4. Multi-Industry Prompts -->
-        <div class="pb-content-card">
-          <div class="pb-section-title">💬 4 · Multi-Industry Plain-English Prompts &amp; Demo Flow (15 Ready-to-Paste Prompts)</div>
+          <div class="pb-section-title">💬 2 · Test Prompts by Industry (Copy &amp; Paste into Gemini Enterprise)</div>
           <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
-            Written in natural business English with zero internal table names or developer syntax. Switch industry verticals below, then click <strong>Copy Prompt</strong> and paste directly into Gemini Enterprise:
+            Choose any industry tab below, click <strong>Copy Prompt</strong>, and paste directly into Gemini Enterprise:
           </p>
           <div class="pb-ind-tabs">
             ${promptTabsHtml}
           </div>
           ${promptsHtml}
         </div>
+
+        <!-- 3. How It Works (Clean 4-Stage Flow) -->
+        <details class="pb-content-card" open>
+          <summary class="pb-section-title" style="cursor:pointer; margin-bottom:12px; list-style:none;">🔄 3 · How This Agent Works (4-Stage Flow) ▾</summary>
+          ${fourStageHtml}
+        </details>
+
+        <!-- 4. Connected Systems & Technical Details (Collapsed by Default to Keep Page Clean) -->
+        <details class="pb-content-card">
+          <summary class="pb-section-title" style="cursor:pointer; margin-bottom:0; list-style:none;">🔌 4 · Connected Enterprise Systems &amp; Technical Stack (Click to Expand) ▸</summary>
+          <div style="margin-top:14px;">
+            <div class="pb-systems-grid">
+              ${connectorsHtml}
+            </div>
+            ${toolsHtml}
+            <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border-subtle);">
+              ${stackSummaryHtml}
+            </div>
+          </div>
+        </details>
 
         <!-- 5. Quick Actions -->
         <div class="pb-action-bar">
@@ -1723,7 +1711,7 @@ def build_master_detail_html(agents_data: List[Dict[str, Any]]) -> str:
       } catch (e) {}
       applyTheme(savedTheme);
 
-      const hashId = (window.location.hash || '').replace(/^#/, '').trim();
+      const hashId = (window.location.hash || '').replace(/^#(?:agent-)?/, '').trim();
       if (hashId && AGENTS.some(a => a.id === hashId)) {
         currentSelectedId = hashId;
       }
