@@ -86226,23 +86226,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       // Priority 1: Server-hydrated twin injected on `/t/<twin_slug>`
       if (window.__INITIAL_TWIN__) {
         applyBrowserTwin(window.__INITIAL_TWIN__);
-        // When user explicitly hits Browser Reload (F5 / Cmd+R) on an existing `/t/<slug>` view,
-        // automatically re-process & rebuild in-place with active/last-6-months JDs & verified articles
-        // (with a 90s anti-loop cooldown so rapid double-reloads don't re-trigger!).
-        try {
-          const navEntries = (typeof performance !== 'undefined' && performance.getEntriesByType)
-            ? performance.getEntriesByType('navigation')
-            : [];
-          const isBrowserReload = Boolean(navEntries && navEntries[0] && navEntries[0].type === 'reload');
-          const slugNow = window.__INITIAL_TWIN__.twin_slug;
-          const lastTs = Number(sessionStorage.getItem(`SC_TWIN_LAST_REFRESH_${slugNow}`) || '0');
-          const refreshedIso = window.__INITIAL_TWIN__.research_refreshed_at || '';
-          const refreshedMs = refreshedIso ? Date.parse(refreshedIso) : 0;
-          const recentlyRefreshed = (Date.now() - Math.max(lastTs, refreshedMs || 0)) < 90_000;
-          if (isBrowserReload && !recentlyRefreshed && params.get('refresh') !== '1' && window.__ENTERPRISE_STUDIO_SERVER__) {
-            setTimeout(() => refreshActiveTwinLive({ fromBrowserReload: true }), 180);
-          }
-        } catch (e) {}
+        // Browser reload (F5 / Cmd+R) only reloads the page; live re-research runs exclusively from the Saved Portals Refresh button.
         return;
       }
 
