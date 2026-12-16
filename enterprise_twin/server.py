@@ -74,6 +74,9 @@ _PRECOMPRESSED_HTML_CACHE: "OrderedDict[Tuple[str, str, bool, float, str], Tuple
 _PRECOMPRESSED_CACHE_MAX = 40
 _PRECOMPRESSED_LOCK = threading.Lock()
 _EMBEDDED_TWINS_RE = re.compile(r"const EMBEDDED_TWINS_V2 = \{[^\n]*\};")
+_OFFLINE_TWINS_SCRIPT_RE = re.compile(
+    r'<script\s+[^>]*id=["\']offlineTwinsV2Script["\'][^>]*></script>'
+)
 _STATIC_CACHE_HEADER = "public, max-age=86400, stale-while-revalidate=604800"
 _HTML_CACHE_HEADER = "public, max-age=30, stale-while-revalidate=300"
 
@@ -89,8 +92,13 @@ def _read_cached_html(path: Path, strip_offline_twins: bool = False) -> Tuple[fl
     text = path.read_text(encoding="utf-8")
     if strip_offline_twins and path.name == "index.html":
         # Server hydrates live twins via `window.__INITIAL_TWIN__` and `/api/v1/twins`;
-        # dropping the 2.23 MB offline GitHub Pages fallback blob cuts wire size by ~35% & speeds JS parse!
-        text = _EMBEDDED_TWINS_RE.sub("const EMBEDDED_TWINS_V2 = {};", text, count=1)
+        # skipping the 2.2 MB offline GitHub Pages fallback cuts wire size & speeds JS parse!
+        if _OFFLINE_TWINS_SCRIPT_RE.search(text):
+            text = _OFFLINE_TWINS_SCRIPT_RE.sub(
+                "<script>const EMBEDDED_TWINS_V2 = {};</script>", text, count=1
+            )
+        else:
+            text = _EMBEDDED_TWINS_RE.sub("const EMBEDDED_TWINS_V2 = {};", text, count=1)
     _HTML_TEMPLATE_CACHE[key] = (mtime, text)
     return mtime, text
 

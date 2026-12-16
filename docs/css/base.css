@@ -1,0 +1,285 @@
+/* Base Readability, Core Animations, Top Navbar & Page Isolation */
+
+/* =========================================================================
+   CLEAN, CALM READABILITY SYSTEM (NO NOISY BOXES OR UNDERLINES IN TEXT)
+   ========================================================================= */
+.sc-hl-metric {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.sc-hl-underline {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sc-hl-bold {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sc-rich-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.sc-rich-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.65;
+  color: #e2e8f0;
+  font-size: inherit;
+}
+
+.sc-rich-points li .sc-pt-bullet {
+  color: var(--pt-color, var(--pitch-accent, var(--dept-accent, #38bdf8)));
+  font-weight: 700;
+  font-size: 1em;
+  line-height: 1.5;
+  flex-shrink: 0;
+}
+
+/* =========================================================================
+   3-PART PURPOSE-BUILT ANIMATION SYSTEM:
+   1) GENIE EFFECT — For Expanding Cards / Verticals (animateGenieOutOfBox)
+   2) DROPDOWN EFFECT — For Dropdown Menus & Accordions (smooth unroll)
+   3) SLIDE EFFECT — For Page & Tab Switching (page-slide-right / left)
+   ========================================================================= */
+#genieSvgOverlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.22s var(--ease-fluid);
+}
+
+#genieSvgOverlay.active {
+  opacity: 1;
+}
+
+.genie-target, .genie-enter, .page-slide-right, .page-slide-left {
+  will-change: transform, opacity, clip-path, filter;
+}
+
+@keyframes fluidicGenieEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pageSlideFromRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(44px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pageSlideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-44px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes dropdownUnroll {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scaleY(0.95);
+    transform-origin: top center;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+    transform-origin: top center;
+  }
+}
+
+@keyframes staggerCardRise {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cadStageReveal {
+  0% {
+    opacity: 0.45;
+    transform: translateX(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.genie-enter {
+  animation: fluidicGenieEnter 0.52s var(--ease-spring) both;
+}
+
+.page-slide-right, .slide-down-enter {
+  animation: pageSlideFromRight 0.46s var(--ease-spring) both;
+}
+
+.page-slide-left {
+  animation: pageSlideFromLeft 0.46s var(--ease-spring) both;
+}
+
+.cad-stage-anim {
+  animation: cadStageReveal 0.34s var(--ease-spring) both;
+}
+
+/* Staggered Fluidic Cascade for Cards & Schedule Rows */
+.dept-node,
+.universal-agent-card,
+.vc-entry-card,
+.showcase-panel,
+.persona-link-card,
+.agent-roi-card,
+.exec-pitch-card,
+.detail-card,
+.schedule-row-human,
+.schedule-row-toil,
+.catalog-card,
+.dir-persona-card,
+.vc-stage-row,
+.subagent-card,
+.arch-layer-card {
+  animation: staggerCardRise 0.48s var(--ease-spring) both;
+}
+
+.dept-row > :nth-child(1), .universal-agents-grid > :nth-child(1), .agent-roi-grid > :nth-child(1), .exec-pitch-grid > :nth-child(1), .catalog-grid > :nth-child(1), .dir-persona-grid > :nth-child(1), .day-schedule > :nth-child(1), .showcase-grid > :nth-child(1), .agent-details-grid > :nth-child(1) { animation-delay: 0.02s; }
+.dept-row > :nth-child(2), .universal-agents-grid > :nth-child(2), .agent-roi-grid > :nth-child(2), .exec-pitch-grid > :nth-child(2), .catalog-grid > :nth-child(2), .dir-persona-grid > :nth-child(2), .day-schedule > :nth-child(2), .showcase-grid > :nth-child(2), .agent-details-grid > :nth-child(2) { animation-delay: 0.06s; }
+.dept-row > :nth-child(3), .universal-agents-grid > :nth-child(3), .agent-roi-grid > :nth-child(3), .exec-pitch-grid > :nth-child(3), .catalog-grid > :nth-child(3), .dir-persona-grid > :nth-child(3), .day-schedule > :nth-child(3), .showcase-grid > :nth-child(3), .agent-details-grid > :nth-child(3) { animation-delay: 0.10s; }
+.dept-row > :nth-child(4), .universal-agents-grid > :nth-child(4), .agent-roi-grid > :nth-child(4), .catalog-grid > :nth-child(4), .dir-persona-grid > :nth-child(4), .day-schedule > :nth-child(4) { animation-delay: 0.14s; }
+.dept-row > :nth-child(5), .catalog-grid > :nth-child(5), .dir-persona-grid > :nth-child(5), .day-schedule > :nth-child(5) { animation-delay: 0.18s; }
+.dept-row > :nth-child(6), .catalog-grid > :nth-child(6), .dir-persona-grid > :nth-child(6), .day-schedule > :nth-child(6) { animation-delay: 0.22s; }
+.dept-row > :nth-child(7) { animation-delay: 0.25s; }
+.dept-row > :nth-child(8) { animation-delay: 0.28s; }
+
+/* =========================================================================
+   TOP NAVIGATION BAR (ZERO OVERFLOW, RESPONSIVE WRAP)
+   ========================================================================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  min-height: 72px;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 10px 36px;
+  background: rgba(4, 6, 10, 0.86);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 10px 20px;
+  }
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.nav-brand img.gemini-logo {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+
+.nav-divider {
+  width: 1px;
+  height: 20px;
+  background: var(--border-strong);
+}
+
+.nav-brand img.gcloud-logo {
+  height: 20px;
+  width: auto;
+  display: block;
+  opacity: 0.92;
+}
+
+.nav-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-pill-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: all 0.28s var(--ease-spring);
+}
+
+.nav-pill-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.07);
+  transform: translateY(-1px);
+}
+
+.nav-pill-btn.primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, #4285f4, #2563eb);
+  box-shadow: 0 6px 20px rgba(66, 133, 244, 0.32);
+}
+
+.nav-pill-btn.primary:hover {
+  background: linear-gradient(135deg, #5a95f5, #3b82f6);
+  box-shadow: 0 10px 26px rgba(66, 133, 244, 0.48);
+}
+
+/* =========================================================================
+   PAGE VIEWS (STRICT MULTI-PAGE ISOLATION — ONE BY ONE, ZERO CLUTTER)
+   ========================================================================= */
+.page-view {
+  display: none;
+  min-height: 100vh;
+}
+
+.page-view.active {
+  display: block;
+}

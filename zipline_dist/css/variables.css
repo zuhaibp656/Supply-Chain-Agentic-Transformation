@@ -1,0 +1,156 @@
+/* Design Tokens & Theme Variables (:root dark & light) */
+
+:root, html[data-theme="dark"] {
+  --bg-page: #080b12;
+  --bg-surface: #0f1522;
+  --bg-card: #131b2b;
+  --bg-card-hover: #192338;
+  --bg-elevated: #172236;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* Theme-Aware SVG, Process Diagram & CAD Simulator Tokens */
+  --svg-node-fill: #081122;
+  --svg-node-alt: #0f172a;
+  --svg-node-text: #f8fafc;
+  --svg-guide-stroke: rgba(255, 255, 255, 0.48);
+  --svg-track-bg: #1e293b;
+  --svg-packet-fill: #ffffff;
+  --vc-node-fill: #0f172a;
+  --vc-node-active: #172542;
+  --vc-node-active-stroke: #ffffff;
+  --vc-pill-bg: #090d16;
+  --vc-pill-text: #a5b4fc;
+  --vc-sys-bg: rgba(255, 255, 255, 0.04);
+  --vc-sys-border: rgba(255, 255, 255, 0.12);
+  --vc-sys-text: #e2e8f0;
+  --vc-grid-stroke: rgba(255, 255, 255, 0.04);
+  --cad-svg-bg: #04070f;
+  --cad-panel-bg: rgba(15, 23, 42, 0.88);
+  --cad-node-bg: #081020;
+  --cad-hud-bg: rgba(11, 15, 24, 0.94);
+  --cad-hud-border: rgba(255, 255, 255, 0.15);
+  --cad-text-main: #f8fafc;
+  --cad-text-muted: #9aa0a6;
+  --cad-text-blue: #8ab4f8;
+  --cad-text-green: #81c995;
+  --cad-text-amber: #fde293;
+  --cad-text-red: #ff8a80;
+
+  /* Official Google Brand Language Palette (Toned-Down, No Harsh Neon) */
+  --g-blue: #4285f4;
+  --g-green: #34a853;
+  --g-yellow: #fbbc04;
+  --g-red: #ea4335;
+  --sc-cyan: #4285f4;
+  --sc-emerald: #2e8b57;
+  --sc-amber: #d97706;
+  --sc-violet: #7e57c2;
+
+  --font-sans: 'Google Sans Text', 'Google Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Google Sans Display', 'Google Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Roboto Mono', 'SF Mono', Menlo, Consolas, monospace;
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-fluid: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-theme="light"] {
+  --bg-page: #f4f7fc;
+  --bg-surface: #eef3fa;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f0f6ff;
+  --bg-elevated: #f3f7fd;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #5f6368;
+  --border-subtle: #dbe3ee;
+  --border-strong: #cbd5e1;
+
+  /* Theme-Aware SVG, Process Diagram & CAD Simulator Tokens (Light Mode) */
+  --svg-node-fill: #ffffff;
+  --svg-node-alt: #e8f0fe;
+  --svg-node-text: #0f172a;
+  --svg-guide-stroke: rgba(26, 115, 232, 0.45);
+  --svg-track-bg: #dbe7f6;
+  --svg-packet-fill: #1a73e8;
+  --vc-node-fill: #ffffff;
+  --vc-node-active: #eff6ff;
+  --vc-node-active-stroke: #1a73e8;
+  --vc-pill-bg: #eef4ff;
+  --vc-pill-text: #1e40af;
+  --vc-sys-bg: #f8fafc;
+  --vc-sys-border: #cbd5e1;
+  --vc-sys-text: #334155;
+  --vc-grid-stroke: rgba(26, 115, 232, 0.08);
+  --cad-svg-bg: #f4f8ff;
+  --cad-panel-bg: #ffffff;
+  --cad-node-bg: #ffffff;
+  --cad-hud-bg: #ffffff;
+  --cad-hud-border: #cbd5e1;
+  --cad-text-main: #0f172a;
+  --cad-text-muted: #475569;
+  --cad-text-blue: #1d4ed8;
+  --cad-text-green: #15803d;
+  --cad-text-amber: #b45309;
+  --cad-text-red: #dc2626;
+
+  /* Dimmed Google Brand Palette for White Website */
+  --g-blue: #1a73e8;
+  --g-green: #1e8e3e;
+  --g-yellow: #b06000;
+  --g-red: #c5221f;
+  --sc-cyan: #1a73e8;
+  --sc-emerald: #1e8e3e;
+  --sc-amber: #b06000;
+  --sc-violet: #681da8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.66;
+  letter-spacing: -0.006em;
+}
+
+h1, h2, h3, h4, .hero-title, .section-title, .persona-page-title, .agent-title, .block-title {
+  text-wrap: balance;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+p, li, .hero-subtitle, .section-subtitle, .persona-page-summary, .agent-subtitle, .detail-card-text, .exec-pitch-text, .exec-pitch-body {
+  text-wrap: pretty;
+}
+
+button, input, a {
+  font-family: var(--font-sans);
+  color: inherit;
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
