@@ -11245,6 +11245,234 @@
     .dept-node:active, .human-persona-card:active, .ai-agent-chip-card:active {
       transform: scale(0.975) !important;
     }
+
+    /* =========================================================================
+       GM3 EXPRESSIVE CLEAN 3-COLUMN MIND MAP (PILLAR -> SUB-PILLAR -> PERSONA / AGENT)
+       ========================================================================= */
+    .sc-mm-wrap {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 8px 4px 56px;
+      animation: scSmoothEnter 260ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .sc-mm-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .sc-mm-legend {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .sc-mm-leg-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--leg-bdr);
+      background: var(--leg-bg);
+      color: var(--leg-fg);
+    }
+    .sc-mm-board {
+      display: grid;
+      grid-template-columns: 245px 28px 255px 28px minmax(0, 1fr);
+      gap: 0;
+      align-items: start;
+    }
+    @media (max-width: 1080px) {
+      .sc-mm-board { grid-template-columns: 1fr; gap: 16px; }
+      .sc-mm-arrow { display: none !important; }
+    }
+    .sc-mm-col {
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 3px 14px rgba(20, 30, 60, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    html[data-theme="dark"] .sc-mm-col {
+      background: #111622;
+      border-color: rgba(255, 255, 255, 0.09);
+    }
+    .sc-mm-col-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 2px 4px 10px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+      margin-bottom: 4px;
+    }
+    html[data-theme="dark"] .sc-mm-col-head { border-bottom-color: rgba(255, 255, 255, 0.08); }
+    .sc-mm-col-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sc-mm-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 76px;
+      color: #94a3b8;
+    }
+    /* Column 1: Pillar Node (Blue) */
+    .sc-mm-pillar-btn {
+      text-align: left;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(37, 99, 235, 0.14);
+      background: #f8faff;
+      color: #0f172a;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    html[data-theme="dark"] .sc-mm-pillar-btn {
+      background: #161d2c;
+      border-color: rgba(96, 165, 250, 0.16);
+      color: #f1f5f9;
+    }
+    .sc-mm-pillar-btn:hover {
+      transform: translate3d(2px, 0, 0);
+      border-color: #2563eb;
+    }
+    .sc-mm-pillar-btn.active {
+      background: #2563eb;
+      border-color: #1d4ed8;
+      color: #ffffff !important;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.28);
+    }
+    .sc-mm-pillar-btn.active * { color: #ffffff !important; }
+
+    /* Column 2: Sub-Pillar Node (Teal) */
+    .sc-mm-sp-btn {
+      text-align: left;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(8, 145, 178, 0.16);
+      background: #f4fbfd;
+      color: #0f172a;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    html[data-theme="dark"] .sc-mm-sp-btn {
+      background: #12202b;
+      border-color: rgba(34, 211, 238, 0.18);
+      color: #f1f5f9;
+    }
+    .sc-mm-sp-btn:hover {
+      transform: translate3d(2px, 0, 0);
+      border-color: #0891b2;
+    }
+    .sc-mm-sp-btn.active {
+      background: #0891b2;
+      border-color: #0e7490;
+      color: #ffffff !important;
+      box-shadow: 0 6px 18px rgba(8, 145, 178, 0.26);
+    }
+    .sc-mm-sp-btn.active * { color: #ffffff !important; }
+
+    /* Column 3A: Human Persona Cards (Distinct Warm Amber) */
+    .sc-mm-group-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 4px 0 8px;
+    }
+    .sc-mm-personas-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .sc-mm-persona-card {
+      text-align: left;
+      padding: 13px 15px;
+      border-radius: 13px;
+      border: 1.5px solid rgba(217, 119, 6, 0.30);
+      border-left: 4px solid #d97706;
+      background: #fffbeb;
+      color: #0f172a;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), box-shadow 180ms ease;
+    }
+    html[data-theme="dark"] .sc-mm-persona-card {
+      background: rgba(217, 119, 6, 0.12);
+      border-color: rgba(251, 191, 36, 0.32);
+      border-left-color: #fbbf24;
+      color: #f8fafc;
+    }
+    .sc-mm-persona-card:hover {
+      transform: translate3d(0, -3px, 0);
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.16);
+    }
+
+    /* Column 3B: Live AI Agent Cards (Distinct Emerald / Indigo) */
+    .sc-mm-agents-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 12px;
+    }
+    .sc-mm-agent-card {
+      padding: 15px 16px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(5, 150, 105, 0.26);
+      border-left: 4px solid #059669;
+      background: #f0fdf8;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), box-shadow 180ms ease, border-color 180ms ease;
+    }
+    html[data-theme="dark"] .sc-mm-agent-card {
+      background: rgba(5, 150, 105, 0.10);
+      border-color: rgba(52, 211, 153, 0.28);
+      border-left-color: #34d399;
+      color: #f8fafc;
+    }
+    .sc-mm-agent-card:hover {
+      transform: translate3d(0, -3px, 0);
+      border-color: #059669;
+      box-shadow: 0 10px 24px rgba(5, 150, 105, 0.16);
+    }
   </style>
 </head>
 <body>
@@ -81190,450 +81418,181 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
         pushState = subPillarOrPersonaId;
         subPillarOrPersonaId = null;
       }
-      if (mode === 'mindmap' || mode === 'flowchart') {
-        currentMindMapMode = mode;
-      }
-
       const deptList = Object.values(DEPARTMENTS);
-      if (!DEPARTMENTS[currentMindMapDeptId] && deptList.length > 0) {
-        currentMindMapDeptId = deptList[0].id;
-      }
-
-      if (deptId && DEPARTMENTS[deptId]) {
-        currentMindMapDeptId = deptId;
-        const d = DEPARTMENTS[deptId];
-        if (d.subPillars && d.subPillars.length > 0 && !d.subPillars.some(s => s.id === currentMindMapSubPillarId)) {
-          currentMindMapSubPillarId = d.subPillars[0].id;
-          if (d.subPillars[0].items && d.subPillars[0].items.length > 0) {
-            currentMindMapAgentId = d.subPillars[0].items[0].agentId;
-          }
-        }
-      }
-      if (subPillarOrPersonaId) {
-        if (PERSONAS[subPillarOrPersonaId]) {
-          const p = PERSONAS[subPillarOrPersonaId];
-          currentMindMapDeptId = p.deptId;
-          currentMindMapSubPillarId = p.subPillarId;
-          currentMindMapAgentId = p.primaryAgentId;
-        } else {
-          for (const d of deptList) {
-            const sp = (d.subPillars || []).find(s => s.id === subPillarOrPersonaId);
-            if (sp) {
-              currentMindMapDeptId = d.id;
-              currentMindMapSubPillarId = sp.id;
-              if (sp.items && sp.items.length > 0) currentMindMapAgentId = sp.items[0].agentId;
-              break;
-            }
-          }
-        }
-      }
-      if (pushState) {
-        history.pushState({ page: 'mindmap', mode: currentMindMapMode }, '', '#mindmap');
-      }
+      if (!deptList.length) return;
+      if (!DEPARTMENTS[currentMindMapDeptId]) currentMindMapDeptId = deptList[0].id;
+      if (deptId && DEPARTMENTS[deptId]) currentMindMapDeptId = deptId;
 
       const activeDept = DEPARTMENTS[currentMindMapDeptId] || deptList[0];
       const deptSubPillars = activeDept.subPillars || [];
-      const activeSubPillar = deptSubPillars.find(s => s.id === currentMindMapSubPillarId) || deptSubPillars[0];
-      const rawItems = ((activeSubPillar && activeSubPillar.items) || []).filter(it => AGENTS[it.agentId] && PERSONAS[it.personaId]);
-      if (currentMindMapAgentId && !rawItems.some(it => it.agentId === currentMindMapAgentId) && rawItems.length > 0) {
-        currentMindMapAgentId = rawItems[0].agentId;
-      }
-      // Pin the active/expanded Agent card to the very TOP of Column 3 so important details are immediately visible on top!
-      const subPillarItems = [...rawItems].sort((a, b) => {
-        if (a.agentId === currentMindMapAgentId) return -1;
-        if (b.agentId === currentMindMapAgentId) return 1;
-        return 0;
-      });
-
-      const spAccent = (activeSubPillar && activeSubPillar.color) || activeDept.color || '#2563eb';
-      const topItem = subPillarItems[0] || null;
-      const topAg = topItem ? AGENTS[topItem.agentId] : Object.values(AGENTS)[0];
-      const topPer = topItem ? PERSONAS[topItem.personaId] : Object.values(PERSONAS)[0];
-
-      const totalPillarsCount = deptList.length;
-      const totalSubPillarsCount = deptList.reduce((acc, d) => acc + ((d.subPillars || []).length), 0);
-      const totalAgentsCount = Object.keys(AGENTS).length;
-
-      const flowSteps = [
-        {
-          num: '01',
-          title: 'Full-Screen Hero Landing (#)',
-          sub: '60fps Supply Chain Canvas & Thesis',
-          color: '#2563eb',
-          whatOpens: '60fps kinetic supply chain canvas introducing the CSCO executive transformation thesis.',
-          actionLabel: 'Open Hero Landing &rarr;',
-          actionFn: "goHome()"
-        },
-        {
-          num: '02',
-          title: `${totalPillarsCount} Operating Pillars (#orgChart)`,
-          sub: 'Click Any Pillar to Reveal Its Clean Sub-Pillar Boxes',
-          color: '#e11d48',
-          whatOpens: `Interactive ${totalPillarsCount}-Pillar board where clicking a Pillar cleanly reveals its functional Sub-Pillar boxes.`,
-          actionLabel: `Open ${totalPillarsCount} Pillars &rarr;`,
-          actionFn: "goToOrgChart()"
-        },
-        {
-          num: '03',
-          title: 'Sub-Pillar Persona Dropdown',
-          sub: 'Click a Sub-Pillar Box to Reveal Its Human Personas',
-          color: '#7c3aed',
-          whatOpens: 'Smoothly animates open the Human Personas for that Sub-Pillar without cluttering the screen.',
-          actionLabel: 'Try on Front Page &rarr;',
-          actionFn: "goToOrgChart()"
-        },
-        {
-          num: '04',
-          title: 'Dedicated Persona Page (#persona/id)',
-          sub: `${Object.keys(PERSONAS).length} Supply Chain Roles · Daily Journey & AI Agents`,
-          color: '#0284c7',
-          whatOpens: 'Click-to-expand Daily Journey comparing Manual Bottleneck (Red) vs. With Gemini AI (Green) and assigned AI Agents.',
-          actionLabel: 'Open Persona Journey &rarr;',
-          actionFn: topPer ? `openPersonaPage('${topPer.id}', true, event)` : "goHome()"
-        },
-        {
-          num: '05',
-          title: 'Executive Agent Studio (#agent/id)',
-          sub: `${totalAgentsCount} AI Agents · ROI Cards, Architecture & Interactive Demo`,
-          color: '#059669',
-          whatOpens: 'Executive business case with verified ROI metrics, 4-stage workflow diagram, and interactive demo simulator.',
-          actionLabel: 'Open Agent Studio &rarr;',
-          actionFn: topAg ? `openAgentPage('${topAg.id}', true, event)` : "goHome()"
-        },
-        {
-          num: '06',
-          title: 'High-Code Technical Blueprint (#blueprint/id)',
-          sub: '5-Stage ADK Pipeline, Sub-Agents & Solvers',
-          color: '#e11d48',
-          whatOpens: 'High-code ADK pipeline specification, A2A agent mesh, ERP write-back schemas, and solver constraints.',
-          actionLabel: 'Open Technical Blueprint &rarr;',
-          actionFn: topAg ? `openAgentBlueprintPage('${topAg.id}', true, event)` : "goHome()"
+      if (subPillarOrPersonaId) {
+        if (PERSONAS[subPillarOrPersonaId]) {
+          currentMindMapDeptId = PERSONAS[subPillarOrPersonaId].deptId || currentMindMapDeptId;
+          currentMindMapSubPillarId = PERSONAS[subPillarOrPersonaId].subPillarId || currentMindMapSubPillarId;
+        } else if (deptSubPillars.some(s => s.id === subPillarOrPersonaId)) {
+          currentMindMapSubPillarId = subPillarOrPersonaId;
         }
-      ];
+      }
+      const activeSubPillar = deptSubPillars.find(s => s.id === currentMindMapSubPillarId) || deptSubPillars[0] || null;
+      if (activeSubPillar) currentMindMapSubPillarId = activeSubPillar.id;
+
+      if (pushState) {
+        history.pushState({ page: 'mindmap', dept: currentMindMapDeptId, sp: currentMindMapSubPillarId }, '', '#mindmap');
+      }
+
+      // Deduplicate personas & agents cleanly for the active Sub-Pillar
+      const spItems = (activeSubPillar && Array.isArray(activeSubPillar.items)) ? activeSubPillar.items : [];
+      const uniquePersonas = [];
+      const seenP = new Set();
+      const uniqueAgents = [];
+      const seenA = new Set();
+      spItems.forEach(it => {
+        if (it.personaId && PERSONAS[it.personaId] && !seenP.has(it.personaId)) {
+          seenP.add(it.personaId);
+          uniquePersonas.push(PERSONAS[it.personaId]);
+        }
+        if (it.agentId && AGENTS[it.agentId] && !seenA.has(it.agentId)) {
+          seenA.add(it.agentId);
+          uniqueAgents.push(AGENTS[it.agentId]);
+        }
+      });
+      // Fallback: if sub-pillar items are empty, pull from activeDept's personas/agents
+      if (!uniquePersonas.length) {
+        Object.values(PERSONAS).filter(p => p.deptId === activeDept.id).slice(0, 4).forEach(p => uniquePersonas.push(p));
+      }
+      if (!uniqueAgents.length) {
+        Object.values(AGENTS).filter(a => a.deptId === activeDept.id).slice(0, 6).forEach(a => uniqueAgents.push(a));
+      }
 
       const container = document.getElementById('mindMapPageContent');
+      if (!container) return;
+
       container.innerHTML = `
-        <div class="subpage-top-bar">
-          <button type="button" class="back-btn" onclick="goToOrgChart()">
-            <span>&larr;</span>
-            <span>Back to ${totalPillarsCount} Pillars</span>
-          </button>
-          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
-            <button type="button" class="switch-pill" style="border-color:rgba(37,99,235,0.45); color:var(--g-blue); font-weight:700;" onclick="openPeriodicTablePage('all', null, true)">
-              🧪 Switch to Periodic Table &rarr;
-            </button>
-          </div>
-        </div>
-
-        <!-- Clean, Full-Width Header -->
-        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px; padding-bottom: 16px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px;">
-          <div>
-            <h1 style="font-family:var(--font-display); font-size:clamp(28px, 3vw, 38px); font-weight:800; letter-spacing:-0.025em; color:var(--text-primary); margin-bottom:4px;">
-              Interactive Neural Mind Map
-            </h1>
-            <p style="font-size:15px; color:var(--text-secondary); margin:0;">
-              <strong>1. Operating Pillars (${totalPillarsCount})</strong> &rarr; <strong>2. Sub-Pillars (${totalSubPillarsCount})</strong> &rarr; <strong>3. AI Agents (${totalAgentsCount})</strong> &rarr; <strong>Assigned Human Persona</strong>.
-            </p>
-          </div>
-
-          <div class="pt-top-tabs" style="margin-bottom:0;">
-            <button type="button" class="pt-tab-btn ${currentMindMapMode === 'mindmap' ? 'active' : ''}"
-                    onclick="openMindMapPage('mindmap', '${currentMindMapDeptId}', '${currentMindMapSubPillarId}', false)">
-              <span>🧠 Neural Mind Map</span>
-              <span class="pt-tab-count">${totalPillarsCount} Pillars &rarr; ${totalAgentsCount} Agents</span>
-            </button>
-            <button type="button" class="pt-tab-btn ${currentMindMapMode === 'flowchart' ? 'active' : ''}"
-                    onclick="openMindMapPage('flowchart', '${currentMindMapDeptId}', '${currentMindMapSubPillarId}', false)">
-              <span>🧭 Portal Click-Path Guide</span>
-              <span class="pt-tab-count">6 Steps</span>
-            </button>
-          </div>
-        </div>
-
-        ${currentMindMapMode === 'mindmap' ? `
-          <!-- PROMINENT ACTIVE SELECTION & QUICK-LAUNCH BAR AT THE TOP -->
-          ${topAg && topPer ? `
-            <div class="mm-active-path-bar" style="--mm-accent:${spAccent};">
-              <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
-                <span style="font-family:var(--font-mono); font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:${activeDept.color}; margin-right:4px;">
-                  Active Path:
-                </span>
-                <span class="mm-crumb-step" style="border-color:${activeDept.color}55;">
-                  <span style="width:8px; height:8px; border-radius:999px; background:${activeDept.color};"></span>
-                  <span>${activeDept.name}</span>
-                </span>
-                <span style="color:var(--text-muted); font-weight:800;">&rarr;</span>
-                <span class="mm-crumb-step" style="border-color:${spAccent}55;">
-                  <span>${activeSubPillar ? renderSubPillarSvg(activeSubPillar, 15, spAccent) : ''}</span>
-                  <span>${activeSubPillar ? activeSubPillar.name : ''}</span>
-                </span>
-                <span style="color:var(--text-muted); font-weight:800;">&rarr;</span>
-                <span class="mm-crumb-step" style="border-color:${spAccent}; background:${spAccent}14;">
-                  ${renderInlineAgentSvg(topAg, 15, spAccent)}
-                  <span>${cleanAgentName(topAg.name)}</span>
-                </span>
-              </div>
-
-              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-                <button type="button" class="switch-pill" style="border-color:${spAccent}; color:${spAccent}; font-weight:800; padding:9px 15px;" onclick="openPersonaPage('${topPer.id}', true, event)">
-                  ${renderInlinePersonaSvg(topPer, 15, spAccent)} ${topPer.name} &rarr;
-                </button>
-                <button type="button" class="agent-plug-btn" style="padding:9px 16px; font-size:13px;" onclick="openAgentPage('${topAg.id}', true, event)">
-                  <span>✦ Open ${cleanAgentName(topAg.name)} Studio</span>
-                  <span>&rarr;</span>
-                </button>
-              </div>
-            </div>
-          ` : ''}
-
-          <!-- FULL-SCREEN 3-COLUMN NEURAL MIND MAP -->
-          <div class="mm-neural-board">
-            <!-- COLUMN 1: OPERATING PILLARS -->
-            <div class="mm-neural-col">
-              <div class="mm-neural-col-header">
-                <div>
-                  <span class="mm-neural-step-pill">LAYER 01 · OPERATING PILLARS</span>
-                  <div style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--text-primary); margin-top:6px;">
-                    Operating Pillars (${totalPillarsCount})
-                  </div>
-                </div>
-              </div>
-
-              <div style="display:flex; flex-direction:column; gap:10px; flex:1; justify-content:space-between;">
-                ${deptList.map(d => {
-                  const isAct = d.id === activeDept.id;
-                  const spCount = (d.subPillars || []).length;
-                  return `
-                    <button type="button" class="mm-pillar-node ${isAct ? 'active' : ''}"
-                            style="--node-color:${d.color};"
-                            onclick="selectMindMapDept('${d.id}')">
-                      <div>
-                        <div style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:${d.color}; letter-spacing:0.05em;">
-                          ${d.scorBadge}
-                        </div>
-                        <div style="font-family:var(--font-display); font-size:15.5px; font-weight:800; color:var(--text-primary); margin-top:3px;">
-                          ${d.name}
-                        </div>
-                      </div>
-                      <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:${isAct ? d.color : 'var(--text-secondary)'}; white-space:nowrap;">
-                        ${spCount} sub-pillars &rarr;
-                      </span>
-                    </button>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-
-            <!-- ANIMATED NEURAL SYNAPSE BRIDGE 1 (PILLAR -> SUB-PILLARS) -->
-            <div class="mm-synapse-bridge">
-              <svg viewBox="0 0 48 420" style="width:48px; height:100%; overflow:visible;">
-                <defs>
-                  <linearGradient id="mmBridgeGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="${activeDept.color}" stop-opacity="0.95" />
-                    <stop offset="100%" stop-color="${spAccent}" stop-opacity="0.95" />
-                  </linearGradient>
-                </defs>
-                <path d="M 0 210 C 24 210, 24 90, 48 90" fill="none" stroke="url(#mmBridgeGrad1)" stroke-width="2.2" stroke-dasharray="5 5" opacity="0.5" />
-                <path d="M 0 210 C 24 210, 24 170, 48 170" fill="none" stroke="url(#mmBridgeGrad1)" stroke-width="2.8" />
-                <path d="M 0 210 C 24 210, 24 250, 48 250" fill="none" stroke="url(#mmBridgeGrad1)" stroke-width="2.8" />
-                <path d="M 0 210 C 24 210, 24 330, 48 330" fill="none" stroke="url(#mmBridgeGrad1)" stroke-width="2.2" stroke-dasharray="5 5" opacity="0.5" />
-                <circle r="4.5" fill="${activeDept.color}">
-                  <animate attributeName="cx" from="4" to="44" dur="1.4s" repeatCount="indefinite" />
-                  <animate attributeName="cy" from="210" to="170" dur="1.4s" repeatCount="indefinite" />
-                </circle>
-                <circle r="4.5" fill="${spAccent}">
-                  <animate attributeName="cx" from="4" to="44" dur="1.8s" repeatCount="indefinite" />
-                  <animate attributeName="cy" from="210" to="250" dur="1.8s" repeatCount="indefinite" />
-                </circle>
-              </svg>
-            </div>
-
-            <!-- COLUMN 2: SUB-PILLARS -->
-            <div class="mm-neural-col" style="animation: ptExpandIn 0.26s var(--ease-spring) forwards;">
-              <div class="mm-neural-col-header">
-                <div>
-                  <span class="mm-neural-step-pill" style="color:${activeDept.color}; border-color:${activeDept.color}55; background:${activeDept.color}18;">
-                    LAYER 02 · ${activeDept.scorBadge}
-                  </span>
-                  <div style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--text-primary); margin-top:6px;">
-                    Sub-Pillars in ${activeDept.name} (${deptSubPillars.length})
-                  </div>
-                </div>
-              </div>
-
-              <div style="display:flex; flex-direction:column; gap:14px; flex:1; justify-content:flex-start;">
-                ${deptSubPillars.map((sp, idx) => {
-                  const isAct = activeSubPillar && sp.id === activeSubPillar.id;
-                  const nodeCol = sp.color || activeDept.color;
-                  const agLen = (sp.items || []).filter(it => AGENTS[it.agentId]).length;
-                  return `
-                    <button type="button" class="mm-subpillar-node ${isAct ? 'active' : ''}"
-                            style="--node-color:${nodeCol}; padding:18px;"
-                            onclick="selectMindMapSubPillar('${sp.id}')">
-                      <div style="display:flex; align-items:center; gap:14px;">
-                        <div style="width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:${nodeCol}18; border:1px solid ${nodeCol}45; color:${nodeCol}; flex-shrink:0;">
-                          ${renderSubPillarSvg(sp, 22, nodeCol)}
-                        </div>
-                        <div>
-                          <div style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:${nodeCol};">
-                            SUB-PILLAR 0${idx + 1}
-                          </div>
-                          <div style="font-family:var(--font-display); font-size:16.5px; font-weight:800; color:var(--text-primary); margin-top:2px;">
-                            ${sp.name}
-                          </div>
-                        </div>
-                      </div>
-                      <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:800; padding:5px 10px; border-radius:999px; background:${nodeCol}16; color:${nodeCol}; border:1px solid ${nodeCol}40; white-space:nowrap;">
-                        ${agLen} Agents &rarr;
-                      </span>
-                    </button>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-
-            <!-- ANIMATED NEURAL SYNAPSE BRIDGE 2 (SUB-PILLAR -> AI AGENTS) -->
-            <div class="mm-synapse-bridge">
-              <svg viewBox="0 0 48 420" style="width:48px; height:100%; overflow:visible;">
-                <defs>
-                  <linearGradient id="mmBridgeGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="${spAccent}" stop-opacity="0.95" />
-                    <stop offset="100%" stop-color="${activeDept.color}" stop-opacity="0.95" />
-                  </linearGradient>
-                </defs>
-                <path d="M 0 210 C 24 210, 24 100, 48 100" fill="none" stroke="url(#mmBridgeGrad2)" stroke-width="2.8" />
-                <path d="M 0 210 C 24 210, 24 210, 48 210" fill="none" stroke="url(#mmBridgeGrad2)" stroke-width="2.4" opacity="0.7" />
-                <path d="M 0 210 C 24 210, 24 320, 48 320" fill="none" stroke="url(#mmBridgeGrad2)" stroke-width="2.4" opacity="0.7" />
-                <circle r="4.5" fill="${spAccent}">
-                  <animate attributeName="cx" from="4" to="44" dur="1.3s" repeatCount="indefinite" />
-                  <animate attributeName="cy" from="210" to="100" dur="1.3s" repeatCount="indefinite" />
-                </circle>
-                <circle r="4.5" fill="${activeDept.color}">
-                  <animate attributeName="cx" from="4" to="44" dur="1.7s" repeatCount="indefinite" />
-                  <animate attributeName="cy" from="210" to="210" dur="1.7s" repeatCount="indefinite" />
-                </circle>
-              </svg>
-            </div>
-
-            <!-- COLUMN 3: AI AGENTS IN SELECTED SUB-PILLAR (ACTIVE PINNED ON TOP!) -->
-            <div class="mm-neural-col" style="animation: ptExpandIn 0.3s var(--ease-spring) forwards;">
-              <div class="mm-neural-col-header">
-                <div>
-                  <span class="mm-neural-step-pill" style="color:${spAccent}; border-color:${spAccent}55; background:${spAccent}18;">
-                    LAYER 03 · ${(activeSubPillar && activeSubPillar.name) || 'SUB-PILLAR'}
-                  </span>
-                  <div style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--text-primary); margin-top:6px;">
-                    AI Agents (${subPillarItems.length}) · <span style="font-size:13.5px; font-weight:600; color:var(--text-secondary);">Active Agent Pinned on Top</span>
-                  </div>
-                </div>
-              </div>
-
-              <div style="display:flex; flex-direction:column; gap:14px; flex:1;">
-                ${subPillarItems.map((it) => {
-                  const ag = AGENTS[it.agentId];
-                  const p = PERSONAS[it.personaId];
-                  if (!ag || !p) return '';
-                  const isExpanded = ag.id === currentMindMapAgentId;
-
-                  return `
-                    <div class="mm-agent-neural-card ${isExpanded ? 'expanded' : ''}" style="--ag-color:${spAccent};">
-                      <button type="button" class="mm-agent-neural-header" onclick="selectMindMapAgent('${ag.id}')">
-                        <div style="display:flex; align-items:center; gap:14px;">
-                          ${renderAgentIconBadge(ag, 46, spAccent)}
-                          <div>
-                            <div style="font-family:var(--font-display); font-size:17.5px; font-weight:800; color:var(--text-primary);">
-                              ${cleanAgentName(ag.name)}
-                            </div>
-                            <div style="font-size:12.5px; color:var(--text-secondary); margin-top:2px;">
-                              ${ag.badge ? `<span class="sc-impact-pill-link" style="font-size:11px; padding:1px 8px; margin-right:4px;" onclick="event.stopPropagation(); openProofForAgent('${ag.id}', event)" title="View supporting case study &amp; benchmark">${ag.badge} &#8599;</span> ` : ''}${ag.subPillarName || activeDept.name}
-                            </div>
-                          </div>
-                        </div>
-
-                        <div style="display:flex; align-items:center; gap:10px;">
-                          <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; padding:6px 12px; border-radius:999px; background:${spAccent}16; color:${spAccent}; border:1px solid ${spAccent}44; white-space:nowrap;">
-                            👤 ${isExpanded ? 'Active &amp; Pinned ▴' : 'Inspect Persona ▾'}
-                          </span>
-                        </div>
-                      </button>
-
-                      <div class="mm-agent-neural-body">
-                        <div style="padding-top:14px; font-size:14px; color:var(--text-secondary); line-height:1.58;">
-                          ${shortSentence(ag.solution || ag.role, 200)}
-                        </div>
-
-                        <!-- HARMONIZED HUMAN PERSONA CARD INSIDE THE AI AGENT -->
-                        <div class="mm-expanded-persona-box" style="border-left: 4px solid ${spAccent} !important;">
-                          <div style="display:flex; align-items:center; gap:14px;">
-                            ${renderPersonaIconBadge(p, 50, spAccent)}
-                            <div>
-                              <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:${spAccent};">
-                                Assigned Human Role
-                              </div>
-                              <div style="font-family:var(--font-display); font-size:17px; font-weight:800; color:var(--text-primary);">
-                                ${p.name}
-                              </div>
-                              <div style="font-size:12.5px; color:var(--text-secondary); margin-top:4px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                                <button type="button" class="sc-impact-pill-link" style="font-size:11px; padding:2px 8px;" onclick="event.stopPropagation(); openProofForPersona('${p.id}', event)" title="View supporting case study &amp; benchmark">${p.headlineStat || '-85% Manual Toil'} &#8599;</button>
-                                <span>${p.subPillarName || activeDept.name}</span>
-                              </div>
-                            </div>
-                          </div>
-
-                          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-                            <button type="button" class="switch-pill" style="background:${spAccent}; color:#ffffff; font-weight:800; border:1px solid ${spAccent}; padding:10px 16px; white-space:normal; max-width:100%;" onclick="openPersonaPage('${p.id}', true, event)">
-                              👤 Open Role Journey &rarr;
-                            </button>
-                            <button type="button" class="agent-plug-btn" style="padding:10px 16px; font-size:13px;" onclick="openAgentPage('${ag.id}', true, event)">
-                              <span>✦ Open ${cleanAgentName(ag.name)} Studio</span>
-                              <span>&rarr;</span>
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  `;
-                }).join('')}
-              </div>
+        <div class="sc-mm-wrap">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
+            <button type="button" class="back-btn" onclick="goHome()">&larr; Back to Portal</button>
+            <div class="sc-mm-legend">
+              <span class="sc-mm-leg-chip" style="--leg-bg:#eff6ff; --leg-bdr:rgba(37,99,235,0.28); --leg-fg:#1d4ed8;">
+                <span class="material-symbols-rounded" style="font-size:15px;">layers</span> Pillar
+              </span>
+              <span class="sc-mm-leg-chip" style="--leg-bg:#ecfeff; --leg-bdr:rgba(8,145,178,0.28); --leg-fg:#0e7490;">
+                <span class="material-symbols-rounded" style="font-size:15px;">account_tree</span> Sub-Pillar
+              </span>
+              <span class="sc-mm-leg-chip" style="--leg-bg:#fffbeb; --leg-bdr:rgba(217,119,6,0.34); --leg-fg:#b45309;">
+                <span class="material-symbols-rounded" style="font-size:15px;">person</span> Human Persona
+              </span>
+              <span class="sc-mm-leg-chip" style="--leg-bg:#ecfdf5; --leg-bdr:rgba(5,150,105,0.34); --leg-fg:#047857;">
+                <span class="material-symbols-rounded" style="font-size:15px;">smart_toy</span> Live AI Agent
+              </span>
             </div>
           </div>
-        ` : `
-          <!-- PORTAL CLICK-PATH FLOWCHART (CRISP IN BOTH DARK & LIGHT THEMES) -->
-          <div style="padding:28px; border-radius:20px; background:var(--bg-card); border:1.5px solid var(--border-strong);">
-            <div style="margin-bottom:20px;">
-              <h2 style="font-family:var(--font-display); font-size:22px; font-weight:800; color:var(--text-primary);">
-                6-Step Portal Click-Path Guide
-              </h2>
-              <p style="font-size:14.5px; color:var(--text-secondary); margin-top:4px;">
-                Click any step below to jump directly to that layer of the portal.
+
+          <div class="sc-mm-header">
+            <div>
+              <h1 style="font-family:'Google Sans Flex', var(--font-display); font-size:clamp(24px, 2.8vw, 34px); font-weight:800; letter-spacing:-0.025em; margin:0 0 6px;">
+                Supply Chain Mind Map
+              </h1>
+              <p style="font-size:14.5px; color:var(--text-secondary); margin:0;">
+                Select any <strong>Pillar</strong> &rarr; <strong>Sub-Pillar</strong> to explore its <strong>Human Personas</strong> (amber) and <strong>Live AI Agents</strong> (green).
               </p>
             </div>
+          </div>
 
-            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:18px;">
-              ${flowSteps.map(st => `
-                <div style="padding:22px; border-radius:16px; background:var(--bg-surface); border:1.5px solid var(--border-subtle); border-top:4px solid ${st.color}; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
-                  <div>
-                    <div style="font-family:var(--font-mono); font-size:11.5px; font-weight:800; color:${st.color}; margin-bottom:4px;">
-                      STEP ${st.num}
-                    </div>
-                    <div style="font-family:var(--font-display); font-size:17px; font-weight:800; color:var(--text-primary); margin-bottom:4px;">
-                      ${st.title}
-                    </div>
-                    <div style="font-size:12.5px; font-weight:700; color:var(--text-secondary); margin-bottom:10px;">
-                      ${st.sub}
-                    </div>
-                    <p style="font-size:13.5px; color:var(--text-secondary); line-height:1.55; margin:0;">
-                      ${st.whatOpens}
-                    </p>
+          <div class="sc-mm-board">
+            <!-- Column 1: Operating Pillars -->
+            <div class="sc-mm-col">
+              <div class="sc-mm-col-head">
+                <span class="sc-mm-col-kicker" style="color:#2563eb;">
+                  <span class="material-symbols-rounded" style="font-size:16px;">layers</span> 1 · Pillars (${deptList.length})
+                </span>
+              </div>
+              ${deptList.map((d, idx) => `
+                <button type="button" class="sc-mm-pillar-btn ${d.id === activeDept.id ? 'active' : ''}" onclick="selectMindMapDept('${d.id}')">
+                  <div style="min-width:0;">
+                    <div style="font-family:var(--font-mono); font-size:10px; font-weight:700; opacity:0.75;">0${idx + 1}</div>
+                    <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.25;">${_formatCleanPillarLabel(d)}</div>
                   </div>
-                  <button type="button" class="switch-pill" style="align-self:flex-start; border-color:${st.color}; color:${st.color}; font-weight:700;" onclick="${st.actionFn}">
-                    ${st.actionLabel}
-                  </button>
-                </div>
+                  <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(d.subPillars || []).length}</span>
+                </button>
               `).join('')}
             </div>
+
+            <div class="sc-mm-arrow"><span class="material-symbols-rounded" style="font-size:22px;">arrow_forward</span></div>
+
+            <!-- Column 2: Sub-Pillars -->
+            <div class="sc-mm-col">
+              <div class="sc-mm-col-head">
+                <span class="sc-mm-col-kicker" style="color:#0891b2;">
+                  <span class="material-symbols-rounded" style="font-size:16px;">account_tree</span> 2 · Sub-Pillars (${deptSubPillars.length})
+                </span>
+              </div>
+              ${deptSubPillars.map(sp => `
+                <button type="button" class="sc-mm-sp-btn ${activeSubPillar && sp.id === activeSubPillar.id ? 'active' : ''}" onclick="selectMindMapSubPillar('${sp.id}')">
+                  <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.3;">${sp.name}</div>
+                  <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(sp.items || []).length}</span>
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="sc-mm-arrow"><span class="material-symbols-rounded" style="font-size:22px;">arrow_forward</span></div>
+
+            <!-- Column 3: Clearly Differentiated Human Personas (Amber) & Live AI Agents (Green) -->
+            <div class="sc-mm-col">
+              <div class="sc-mm-col-head">
+                <span class="sc-mm-col-kicker" style="color:var(--text-primary);">
+                  3 · ${activeSubPillar ? activeSubPillar.name : _formatCleanPillarLabel(activeDept)}
+                </span>
+                <span style="font-size:11.5px; font-weight:600; color:var(--text-muted);">
+                  ${uniquePersonas.length} Personas · ${uniqueAgents.length} Agents
+                </span>
+              </div>
+
+              <!-- Human Personas Section (Amber) -->
+              <div class="sc-mm-group-label" style="color:#b45309;">
+                <span class="material-symbols-rounded" style="font-size:16px;">person</span>
+                <span>Human Personas (${uniquePersonas.length})</span>
+              </div>
+              <div class="sc-mm-personas-row">
+                ${uniquePersonas.map(p => `
+                  <button type="button" class="sc-mm-persona-card" onclick="openPersonaPage('${p.id}', true, event)">
+                    <div style="min-width:0;">
+                      <div style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#b45309; letter-spacing:0.05em;">HUMAN ROLE</div>
+                      <div style="font-family:'Google Sans Flex', var(--font-display); font-size:14px; font-weight:700; line-height:1.25; margin-top:2px;">${p.name}</div>
+                    </div>
+                    <span style="color:#d97706; font-weight:800; font-size:15px;">↗</span>
+                  </button>
+                `).join('')}
+              </div>
+
+              <!-- Live AI Agents Section (Emerald Green) -->
+              <div class="sc-mm-group-label" style="color:#047857;">
+                <span class="material-symbols-rounded" style="font-size:16px;">smart_toy</span>
+                <span>AI Agents (${uniqueAgents.length})</span>
+              </div>
+              <div class="sc-mm-agents-grid">
+                ${uniqueAgents.map(ag => {
+                  const liveUrl = _getLiveGeUrlForAgent(ag.id);
+                  return `
+                    <div class="sc-mm-agent-card" onclick="openAgentPage('${ag.id}', true, event)">
+                      <div>
+                        <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
+                          <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#047857; letter-spacing:0.05em;">AI AGENT</span>
+                          ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 8px; font-size:9.5px;">LIVE</span>' : ''}
+                        </div>
+                        <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15px; font-weight:800; line-height:1.25;">${cleanAgentName(ag.name)}</div>
+                        ${ag.badge ? `<div style="font-size:12px; color:var(--text-secondary); margin-top:4px;">${ag.badge}</div>` : ''}
+                      </div>
+                      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                        <span style="font-size:12px; font-weight:700; color:#047857;">Inspect &rarr;</span>
+                        ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="margin-left:auto; text-decoration:none; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:999px; background:#059669; color:#ffffff;">Open in GE ↗</a>` : ''}
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
           </div>
-        `}
+        </div>
       `;
 
       hydrateAssets();
