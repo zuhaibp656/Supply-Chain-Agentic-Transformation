@@ -11226,12 +11226,28 @@
       from { opacity: 0; transform: translate3d(0, 12px, 0); }
       to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
+    @keyframes scPaneSwapIn {
+      from { opacity: 0; transform: translate3d(8px, 0, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes scDrawerReveal {
+      from { opacity: 0; transform: translate3d(0, 10px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes scFlowDraw {
+      from { stroke-dashoffset: 600; }
+      to { stroke-dashoffset: 0; }
+    }
     .page-view.active {
       animation: scSmoothEnter 260ms cubic-bezier(0.2, 0, 0, 1) both;
       will-change: transform, opacity;
     }
-    #deptShowcaseContainer > * {
-      animation: scSmoothEnter 240ms cubic-bezier(0.2, 0, 0, 1) both;
+    .ptree-branch-path {
+      transition: stroke-width 220ms ease, stroke-opacity 220ms ease;
+    }
+    .ptree-bottom-swap {
+      animation: scDrawerReveal 240ms cubic-bezier(0.2, 0, 0, 1) both;
+      will-change: transform, opacity;
     }
     .dept-node, .persona-link-card, .human-persona-card, .ai-agent-chip-card,
     .universal-agent-card, .catalog-card, .sc-flip-card, .subagent-card {
@@ -11253,7 +11269,6 @@
       max-width: 1380px;
       margin: 0 auto;
       padding: 8px 4px 56px;
-      animation: scSmoothEnter 260ms cubic-bezier(0.2, 0, 0, 1) both;
     }
     .sc-mm-header {
       display: flex;
@@ -11283,16 +11298,39 @@
       color: var(--leg-fg);
     }
     .sc-mm-board {
+      position: relative;
       display: grid;
-      grid-template-columns: 245px 28px 255px 28px minmax(0, 1fr);
+      grid-template-columns: 245px 46px 255px 46px minmax(0, 1fr);
       gap: 0;
       align-items: start;
     }
+    .sc-mm-flow-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 3;
+      overflow: visible;
+    }
+    .sc-mm-flow-path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-dasharray: 600;
+      stroke-dashoffset: 600;
+      animation: scFlowDraw 380ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    .sc-mm-pane-anim {
+      animation: scPaneSwapIn 220ms cubic-bezier(0.2, 0, 0, 1) both;
+      will-change: transform, opacity;
+    }
     @media (max-width: 1080px) {
       .sc-mm-board { grid-template-columns: 1fr; gap: 16px; }
-      .sc-mm-arrow { display: none !important; }
+      .sc-mm-spacer, .sc-mm-flow-svg { display: none !important; }
     }
     .sc-mm-col {
+      position: relative;
+      z-index: 2;
       background: #ffffff;
       border: 1px solid rgba(15, 23, 42, 0.09);
       border-radius: 18px;
@@ -11325,12 +11363,9 @@
       align-items: center;
       gap: 6px;
     }
-    .sc-mm-arrow {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding-top: 76px;
-      color: #94a3b8;
+    .sc-mm-spacer {
+      height: 100%;
+      min-height: 40px;
     }
     /* Column 1: Pillar Node (Blue) */
     .sc-mm-pillar-btn {
@@ -11472,6 +11507,30 @@
       transform: translate3d(0, -3px, 0);
       border-color: #059669;
       box-shadow: 0 10px 24px rgba(5, 150, 105, 0.16);
+    }
+    .sc-mm-agent-card.is-focused {
+      border-color: #059669;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.18), 0 12px 28px rgba(5, 150, 105, 0.18);
+      background: #ecfdf5;
+    }
+    html[data-theme="dark"] .sc-mm-agent-card.is-focused {
+      background: rgba(5, 150, 105, 0.18);
+    }
+    .sc-mm-persona-card.is-focused {
+      border-color: #d97706;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18), 0 10px 24px rgba(217, 119, 6, 0.16);
+    }
+    .sc-mm-inline-detail {
+      margin-top: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(15, 23, 42, 0.14);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      animation: scDrawerReveal 200ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    html[data-theme="dark"] .sc-mm-inline-detail {
+      border-top-color: rgba(255, 255, 255, 0.14);
     }
   </style>
 </head>
@@ -73557,6 +73616,11 @@
 
     function selectTreeSubPillar(subId) {
       ptreeActiveSubId = (ptreeActiveSubId === subId) ? null : subId;
+      const dialog = document.getElementById('pillarTreeDialog');
+      if (dialog && dialog.dataset.ptreeDeptId === String(ptreeActiveDeptId || '') && document.getElementById('ptreeBottomSlot')) {
+        updatePillarTreeSubSelection();
+        return;
+      }
       renderPillarTreeDialogContent(null);
     }
 
@@ -73565,18 +73629,13 @@
       openPersonaPage(pid, true, ev);
     }
 
-    function renderPillarTreeDialogContent(sRect) {
-      const dept = DEPARTMENTS[ptreeActiveDeptId];
-      const dialog = document.getElementById('pillarTreeDialog');
-      if (!dept || !dialog) return;
-
+    function _getPillarTreeContext(dept) {
       const subs = Array.isArray(dept.subPillars) && dept.subPillars.length
         ? dept.subPillars
         : [{ id: 'all', name: dept.name, color: dept.color, description: dept.tagline }];
       if (ptreeActiveSubId && !subs.some(sp => sp.id === ptreeActiveSubId)) {
         ptreeActiveSubId = null;
       }
-
       const activeSub = ptreeActiveSubId ? subs.find(sp => sp.id === ptreeActiveSubId) : null;
       const homePersonas = (dept.personaIds || []).map(pid => PERSONAS[pid]).filter(Boolean);
       const linkedCrossPersonas = Object.values(PERSONAS).filter(p =>
@@ -73593,8 +73652,113 @@
                 (Array.isArray(p.crossPillarSubPillars) && p.crossPillarSubPillars.some(x => x.subPillarId === ptreeActiveSubId))
               ))
         : [];
+      return { subs, activeSub, allPersonas, shownPersonas };
+    }
 
-      let flyDx = '0px', flyDy = '140px';
+    function _renderPillarTreeBottomHtml(dept, ctx) {
+      const { subs, activeSub, shownPersonas } = ctx;
+      const n = subs.length;
+      if (!activeSub) {
+        return `
+          <div style="margin-top:24px; padding:14px 22px; border-radius:999px; background:rgba(148,163,184,0.12); border:1px dashed rgba(148,163,184,0.35); font-size:13.5px; font-weight:600; color:var(--text-secondary); text-align:center;">
+            👆 Click any Sub-Pillar above to reveal its Supply Chain Personas
+          </div>
+        `;
+      }
+      const activeIdx = Math.max(0, subs.findIndex(sp => sp.id === activeSub.id));
+      const xStart = ((activeIdx + 0.5) / n) * 1000;
+      const spCol = activeSub.color || dept.color || '#38bdf8';
+      const spPath = `M ${xStart} 0 C ${xStart} 28, 500 22, 500 54`;
+      return `
+        <div class="ptree-bottom-swap" style="width:100%;">
+          <svg viewBox="0 0 1000 54" preserveAspectRatio="none" style="width:100%; height:54px; overflow:visible; display:block;">
+            <path class="ptree-branch-path" d="${spPath}" stroke="${spCol}" stroke-width="3.5" />
+            <circle r="5" fill="${spCol}">
+              <animateMotion dur="1.1s" repeatCount="indefinite" path="${spPath}" />
+            </circle>
+          </svg>
+          <div class="ptree-personas-panel" style="margin-top:0; border-top:3.5px solid ${spCol};">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <div>
+                <div style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:${spCol};">
+                  EXPANDED SUB-PILLAR &middot; ${activeSub.name.toUpperCase()}
+                </div>
+                <h3 style="font-family:var(--font-display); font-size:20px; font-weight:800; color:var(--text-primary); margin:2px 0 0;">
+                  Select a Persona (${shownPersonas.length})
+                </h3>
+              </div>
+              <button type="button" class="switch-pill" onclick="closePillarTreeDialog(); openPersonasDirectoryPage('${dept.id}', '', true, 'personas', event)">
+                Open Persona Map &rarr;
+              </button>
+            </div>
+
+            <div class="ptree-persona-grid">
+              ${shownPersonas.map((p, pIdx) => {
+                const col = p.subPillarColor || spCol;
+                const initials = (typeof _personaInitials === 'function')
+                  ? _personaInitials(p.name)
+                  : String(p.name || 'SC').split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();
+                const subDept = p.subPillarName || p.department || activeSub.name;
+                return `
+                  <button type="button" class="ptree-clean-pcard" style="--sp-color:${col}; animation-delay:${pIdx * 45}ms;" onclick="openPersonaFromTree('${p.id}', event)">
+                    <span class="ptree-clean-pavatar" style="background:${col};">${initials}</span>
+                    <div class="ptree-clean-pbody">
+                      <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:4px;">
+                        <div class="ptree-clean-pname" style="margin-bottom:0;">${p.name}</div>
+                        ${p.isCrossPillar ? `<span style="font:700 9.5px var(--font-mono); letter-spacing:0.04em; text-transform:uppercase; padding:2px 7px; border-radius:999px; background:rgba(124,58,237,0.14); color:#7c3aed; border:1px solid rgba(124,58,237,0.32); white-space:nowrap;">⇄ Cross-Pillar</span>` : ''}
+                      </div>
+                      <div class="ptree-clean-pdept">${p.deptId !== dept.id ? activeSub.name : subDept}</div>
+                      <div class="ptree-clean-ppillar">${p.isCrossPillar && p.crossPillarsLabel ? p.crossPillarsLabel : dept.name}</div>
+                    </div>
+                    <span class="ptree-clean-parrow">&rarr;</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function updatePillarTreeSubSelection() {
+      const dept = DEPARTMENTS[ptreeActiveDeptId];
+      if (!dept) return;
+      const ctx = _getPillarTreeContext(dept);
+
+      // 1. Keep all Sub-Pillar cards stationary in the DOM — only toggle .active
+      document.querySelectorAll('#ptreeSubGrid .ptree-sub-node').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.spId === String(ptreeActiveSubId || ''));
+      });
+
+      // 2. Smoothly highlight the active top SVG branch without re-drawing it
+      document.querySelectorAll('#ptreeBranchesSvg .ptree-branch-path').forEach(pathEl => {
+        const isAct = pathEl.dataset.spId === String(ptreeActiveSubId || '');
+        pathEl.setAttribute('stroke-width', isAct ? '4' : (!ptreeActiveSubId ? '2.6' : '1.8'));
+        pathEl.setAttribute('stroke-opacity', isAct ? '1' : (!ptreeActiveSubId ? '0.78' : '0.35'));
+      });
+      document.querySelectorAll('#ptreeBranchesSvg circle[data-sp-id]').forEach(dotEl => {
+        const isAct = dotEl.dataset.spId === String(ptreeActiveSubId || '');
+        dotEl.setAttribute('r', isAct ? '5' : '3.6');
+        dotEl.setAttribute('opacity', (isAct || !ptreeActiveSubId) ? '0.95' : '0.45');
+      });
+
+      // 3. Surgically update ONLY the bottom expanded sub-pillar slot
+      const bottomSlot = document.getElementById('ptreeBottomSlot');
+      if (bottomSlot) {
+        bottomSlot.innerHTML = _renderPillarTreeBottomHtml(dept, ctx);
+      }
+    }
+
+    function renderPillarTreeDialogContent(sRect) {
+      const dept = DEPARTMENTS[ptreeActiveDeptId];
+      const dialog = document.getElementById('pillarTreeDialog');
+      if (!dept || !dialog) return;
+
+      dialog.dataset.ptreeDeptId = dept.id;
+      const ctx = _getPillarTreeContext(dept);
+      const { subs, allPersonas } = ctx;
+
+      let flyDx = '0px', flyDy = '12px';
       if (sRect) {
         const cx = sRect.left + sRect.width / 2;
         const cy = sRect.top + sRect.height / 2;
@@ -73609,11 +73773,11 @@
         const col = sp.color || dept.color || '#38bdf8';
         const dPath = `M 500 0 C 500 44, ${xEnd} 38, ${xEnd} 86`;
         return `
-          <path class="ptree-branch-path" d="${dPath}"
+          <path class="ptree-branch-path" data-sp-id="${sp.id}" d="${dPath}"
                 stroke="${col}" stroke-width="${isAct ? 4 : (!ptreeActiveSubId ? 2.6 : 1.8)}"
                 stroke-opacity="${isAct ? 1 : (!ptreeActiveSubId ? 0.78 : 0.35)}"
                 style="animation-delay:${i * 0.06}s;" />
-          <circle r="${isAct ? 5 : 3.6}" fill="${col}" opacity="${isAct || !ptreeActiveSubId ? 0.95 : 0.45}">
+          <circle data-sp-id="${sp.id}" r="${isAct ? 5 : 3.6}" fill="${col}" opacity="${isAct || !ptreeActiveSubId ? 0.95 : 0.45}">
             <animateMotion dur="${isAct ? '1.3s' : '2.2s'}" repeatCount="indefinite" path="${dPath}" />
           </circle>
         `;
@@ -73650,17 +73814,17 @@
           <button type="button" class="ptree-nav-arrow" title="Next Pillar" onclick="navigateTreePillar(1)">&#9654;</button>
         </div>
 
-        <svg class="ptree-branches-wrap" viewBox="0 0 1000 86" preserveAspectRatio="none">
+        <svg id="ptreeBranchesSvg" class="ptree-branches-wrap" viewBox="0 0 1000 86" preserveAspectRatio="none">
           ${svgBranches}
         </svg>
 
-        <div class="ptree-subpillars-grid">
+        <div id="ptreeSubGrid" class="ptree-subpillars-grid">
           ${subs.map(sp => {
             const spCount = allPersonas.filter(p => p.subPillarId === sp.id || (Array.isArray(p.crossPillarSubPillars) && p.crossPillarSubPillars.some(x => x.subPillarId === sp.id))).length || allPersonas.length;
             const isAct = sp.id === ptreeActiveSubId;
             const col = sp.color || dept.color;
             return `
-              <button type="button" class="ptree-sub-node ${isAct ? 'active' : ''}" style="--sp-color:${col};" onclick="selectTreeSubPillar('${sp.id}')">
+              <button type="button" class="ptree-sub-node ${isAct ? 'active' : ''}" data-sp-id="${sp.id}" style="--sp-color:${col};" onclick="selectTreeSubPillar('${sp.id}')">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
                   <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:${col};">SUB-PILLAR</span>
                   <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; padding:2px 8px; border-radius:999px; background:${col}22; color:${col};">${spCount} Roles</span>
@@ -73672,62 +73836,9 @@
           }).join('')}
         </div>
 
-        ${activeSub ? (() => {
-          const activeIdx = Math.max(0, subs.findIndex(sp => sp.id === activeSub.id));
-          const xStart = ((activeIdx + 0.5) / n) * 1000;
-          const spCol = activeSub.color || dept.color || '#38bdf8';
-          const spPath = `M ${xStart} 0 C ${xStart} 28, 500 22, 500 54`;
-          return `
-          <svg viewBox="0 0 1000 54" preserveAspectRatio="none" style="width:100%; height:54px; overflow:visible; display:block;">
-            <path class="ptree-branch-path" d="${spPath}" stroke="${spCol}" stroke-width="3.5" />
-            <circle r="5" fill="${spCol}">
-              <animateMotion dur="1.1s" repeatCount="indefinite" path="${spPath}" />
-            </circle>
-          </svg>
-          <div class="ptree-personas-panel" style="margin-top:0; border-top:3.5px solid ${spCol};">
-            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-              <div>
-                <div style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:${spCol};">
-                  EXPANDED SUB-PILLAR &middot; ${activeSub.name.toUpperCase()}
-                </div>
-                <h3 style="font-family:var(--font-display); font-size:20px; font-weight:800; color:var(--text-primary); margin:2px 0 0;">
-                  Select a Persona (${shownPersonas.length})
-                </h3>
-              </div>
-              <button type="button" class="switch-pill" onclick="closePillarTreeDialog(); openPersonasDirectoryPage('${dept.id}', '', true, 'personas', event)">
-                Open Persona Map &rarr;
-              </button>
-            </div>
-
-            <div class="ptree-persona-grid">
-              ${shownPersonas.map((p, pIdx) => {
-                const col = p.subPillarColor || spCol;
-                const initials = (typeof _personaInitials === 'function')
-                  ? _personaInitials(p.name)
-                  : String(p.name || 'SC').split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();
-                const subDept = p.subPillarName || p.department || activeSub.name;
-                return `
-                  <button type="button" class="ptree-clean-pcard" style="--sp-color:${col}; animation-delay:${pIdx * 65}ms;" onclick="openPersonaFromTree('${p.id}', event)">
-                    <span class="ptree-clean-pavatar" style="background:${col};">${initials}</span>
-                    <div class="ptree-clean-pbody">
-                      <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:4px;">
-                        <div class="ptree-clean-pname" style="margin-bottom:0;">${p.name}</div>
-                        ${p.isCrossPillar ? `<span style="font:700 9.5px var(--font-mono); letter-spacing:0.04em; text-transform:uppercase; padding:2px 7px; border-radius:999px; background:rgba(124,58,237,0.14); color:#7c3aed; border:1px solid rgba(124,58,237,0.32); white-space:nowrap;">⇄ Cross-Pillar</span>` : ''}
-                      </div>
-                      <div class="ptree-clean-pdept">${p.deptId !== dept.id ? activeSub.name : subDept}</div>
-                      <div class="ptree-clean-ppillar">${p.isCrossPillar && p.crossPillarsLabel ? p.crossPillarsLabel : dept.name}</div>
-                    </div>
-                    <span class="ptree-clean-parrow">&rarr;</span>
-                  </button>
-                `;
-              }).join('')}
-            </div>
-          </div>
-        `; })() : `
-          <div style="margin-top:24px; padding:14px 22px; border-radius:999px; background:rgba(148,163,184,0.12); border:1px dashed rgba(148,163,184,0.35); font-size:13.5px; font-weight:600; color:var(--text-secondary);">
-            👆 Click any Sub-Pillar above to reveal its Supply Chain Personas
-          </div>
-        `}
+        <div id="ptreeBottomSlot" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+          ${_renderPillarTreeBottomHtml(dept, ctx)}
+        </div>
       `;
     }
 
@@ -81358,59 +81469,270 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
     let currentFlowStepIdx = 0;
 
     function selectMindMapDept(deptId) {
+      if (!DEPARTMENTS[deptId]) return;
       currentMindMapDeptId = deptId;
       const d = DEPARTMENTS[deptId];
       if (d && d.subPillars && d.subPillars.length > 0) {
         const sp = d.subPillars[0];
         currentMindMapSubPillarId = sp.id;
-        if (sp.items && sp.items.length > 0) {
-          currentMindMapAgentId = sp.items[0].agentId;
-          currentMindMapPersonaId = sp.items[0].personaId;
-        }
+        currentMindMapAgentId = null;
+        currentMindMapPersonaId = null;
+      }
+      if (document.getElementById('mmBoardRoot')) {
+        _syncMindMapColumns(true);
+        return;
       }
       openMindMapPage('mindmap', currentMindMapDeptId, null, false);
     }
 
     function selectMindMapSubPillar(subPillarId) {
+      const prevDeptId = currentMindMapDeptId;
       currentMindMapSubPillarId = subPillarId;
+      currentMindMapAgentId = null;
+      currentMindMapPersonaId = null;
       for (const d of Object.values(DEPARTMENTS)) {
         const sp = (d.subPillars || []).find(s => s.id === subPillarId);
         if (sp) {
           currentMindMapDeptId = d.id;
-          if (sp.items && sp.items.length > 0) {
-            currentMindMapAgentId = sp.items[0].agentId;
-            currentMindMapPersonaId = sp.items[0].personaId;
-          }
           break;
         }
+      }
+      if (document.getElementById('mmBoardRoot')) {
+        _syncMindMapColumns(prevDeptId !== currentMindMapDeptId);
+        return;
       }
       openMindMapPage('mindmap', currentMindMapDeptId, null, false);
     }
 
     function selectMindMapPersona(personaId) {
-      const p = PERSONAS[personaId];
-      if (p) {
-        currentMindMapDeptId = p.deptId;
-        currentMindMapSubPillarId = p.subPillarId || currentMindMapSubPillarId;
-        currentMindMapPersonaId = p.id;
-        if (p.primaryAgentId) currentMindMapAgentId = p.primaryAgentId;
+      currentMindMapPersonaId = (currentMindMapPersonaId === personaId) ? null : personaId;
+      currentMindMapAgentId = null;
+      if (document.getElementById('mmColDetails')) {
+        _renderMindMapDetailsOnly(false);
+        return;
       }
       openMindMapPage('mindmap', currentMindMapDeptId, null, false);
     }
 
     function selectMindMapAgent(agentId) {
-      if (currentMindMapAgentId === agentId) {
-        currentMindMapAgentId = null;
-      } else {
-        currentMindMapAgentId = agentId;
-        const ag = AGENTS[agentId];
-        if (ag) {
-          currentMindMapDeptId = ag.deptId || currentMindMapDeptId;
-          currentMindMapSubPillarId = ag.subPillarId || currentMindMapSubPillarId;
-          currentMindMapPersonaId = ag.personaId || currentMindMapPersonaId;
-        }
+      currentMindMapAgentId = (currentMindMapAgentId === agentId) ? null : agentId;
+      currentMindMapPersonaId = null;
+      if (document.getElementById('mmColDetails')) {
+        _renderMindMapDetailsOnly(false);
+        return;
       }
       openMindMapPage('mindmap', currentMindMapDeptId, null, false);
+    }
+
+    function _drawMindMapFlowLines() {
+      const board = document.getElementById('mmBoardRoot');
+      const svg = document.getElementById('mmFlowSvg');
+      if (!board || !svg) return;
+      if (window.innerWidth <= 1080) { svg.innerHTML = ''; return; }
+
+      const bRect = board.getBoundingClientRect();
+      const actPillar = board.querySelector('.sc-mm-pillar-btn.active');
+      const actSp = board.querySelector('.sc-mm-sp-btn.active');
+      const col3 = document.getElementById('mmColDetails');
+      if (!actPillar || !actSp || !col3) { svg.innerHTML = ''; return; }
+
+      const pRect = actPillar.getBoundingClientRect();
+      const sRect = actSp.getBoundingClientRect();
+      const c3Rect = col3.getBoundingClientRect();
+
+      // Path 1: Active Pillar right-center -> Active Sub-Pillar left-center
+      const x1 = pRect.right - bRect.left;
+      const y1 = pRect.top + pRect.height / 2 - bRect.top;
+      const x2 = sRect.left - bRect.left;
+      const y2 = sRect.top + sRect.height / 2 - bRect.top;
+      const cx1 = x1 + (x2 - x1) * 0.52;
+      const d1 = `M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${cx1.toFixed(1)} ${y1.toFixed(1)}, ${cx1.toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+
+      // Path 2: Active Sub-Pillar right-center -> Column 3 left edge (aligned near Sub-Pillar or top of Col 3)
+      const x3 = sRect.right - bRect.left;
+      const y3 = sRect.top + sRect.height / 2 - bRect.top;
+      const x4 = c3Rect.left - bRect.left;
+      const y4 = Math.min(Math.max(y3, (c3Rect.top - bRect.top) + 46), (c3Rect.bottom - bRect.top) - 46);
+      const cx2 = x3 + (x4 - x3) * 0.52;
+      const d2 = `M ${x3.toFixed(1)} ${y3.toFixed(1)} C ${cx2.toFixed(1)} ${y3.toFixed(1)}, ${cx2.toFixed(1)} ${y4.toFixed(1)}, ${x4.toFixed(1)} ${y4.toFixed(1)}`;
+
+      svg.innerHTML = `
+        <path class="sc-mm-flow-path" d="${d1}" stroke="#2563eb" stroke-width="2.8" stroke-opacity="0.88" />
+        <circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="4" fill="#2563eb" />
+        <circle cx="${x2.toFixed(1)}" cy="${y2.toFixed(1)}" r="4" fill="#0891b2" />
+        <circle r="4.2" fill="#2563eb">
+          <animateMotion dur="1.4s" repeatCount="indefinite" path="${d1}" />
+        </circle>
+
+        <path class="sc-mm-flow-path" d="${d2}" stroke="#0891b2" stroke-width="3" stroke-opacity="0.92" />
+        <circle cx="${x3.toFixed(1)}" cy="${y3.toFixed(1)}" r="4" fill="#0891b2" />
+        <circle cx="${x4.toFixed(1)}" cy="${y4.toFixed(1)}" r="4.5" fill="#059669" />
+        <circle r="4.5" fill="#059669">
+          <animateMotion dur="1.2s" repeatCount="indefinite" path="${d2}" />
+        </circle>
+      `;
+    }
+
+    function _renderMindMapDetailsOnly(animatePane = true) {
+      const col3 = document.getElementById('mmColDetails');
+      const activeDept = DEPARTMENTS[currentMindMapDeptId];
+      if (!col3 || !activeDept) return;
+      const deptSubPillars = activeDept.subPillars || [];
+      const activeSubPillar = deptSubPillars.find(s => s.id === currentMindMapSubPillarId) || deptSubPillars[0] || null;
+      if (activeSubPillar) currentMindMapSubPillarId = activeSubPillar.id;
+
+      const spItems = (activeSubPillar && Array.isArray(activeSubPillar.items)) ? activeSubPillar.items : [];
+      const uniquePersonas = [];
+      const seenP = new Set();
+      const uniqueAgents = [];
+      const seenA = new Set();
+      spItems.forEach(it => {
+        if (it.personaId && PERSONAS[it.personaId] && !seenP.has(it.personaId)) {
+          seenP.add(it.personaId);
+          uniquePersonas.push(PERSONAS[it.personaId]);
+        }
+        if (it.agentId && AGENTS[it.agentId] && !seenA.has(it.agentId)) {
+          seenA.add(it.agentId);
+          uniqueAgents.push(AGENTS[it.agentId]);
+        }
+      });
+      if (!uniquePersonas.length) {
+        Object.values(PERSONAS).filter(p => p.deptId === activeDept.id).slice(0, 4).forEach(p => uniquePersonas.push(p));
+      }
+      if (!uniqueAgents.length) {
+        Object.values(AGENTS).filter(a => a.deptId === activeDept.id).slice(0, 6).forEach(a => uniqueAgents.push(a));
+      }
+
+      col3.innerHTML = `
+        <div class="${animatePane ? 'sc-mm-pane-anim' : ''}">
+          <div class="sc-mm-col-head">
+            <span class="sc-mm-col-kicker" style="color:var(--text-primary);">
+              3 · ${activeSubPillar ? activeSubPillar.name : _formatCleanPillarLabel(activeDept)}
+            </span>
+            <span style="font-size:11.5px; font-weight:600; color:var(--text-muted);">
+              ${uniquePersonas.length} Personas · ${uniqueAgents.length} Agents
+            </span>
+          </div>
+
+          <div class="sc-mm-group-label" style="color:#b45309;">
+            <span class="material-symbols-rounded" style="font-size:16px;">person</span>
+            <span>Human Personas (${uniquePersonas.length})</span>
+          </div>
+          <div class="sc-mm-personas-row">
+            ${uniquePersonas.map(p => {
+              const isFocused = currentMindMapPersonaId === p.id;
+              const summary = (typeof getPersonaStory === 'function' ? getPersonaStory(p) : (p.roleOverview || p.summary || '')).slice(0, 170);
+              return `
+                <div class="sc-mm-persona-card ${isFocused ? 'is-focused' : ''}" style="flex-direction:column; align-items:stretch;" onclick="selectMindMapPersona('${p.id}')">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+                    <div style="min-width:0;">
+                      <div style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#b45309; letter-spacing:0.05em;">HUMAN ROLE</div>
+                      <div style="font-family:'Google Sans Flex', var(--font-display); font-size:14px; font-weight:700; line-height:1.25; margin-top:2px;">${p.name}</div>
+                    </div>
+                    <span style="color:#d97706; font-weight:800; font-size:14px;">${isFocused ? '▾' : '▸'}</span>
+                  </div>
+                  ${isFocused ? `
+                    <div class="sc-mm-inline-detail">
+                      <div>${summary || 'Supply Chain decision owner operating with Gemini Enterprise AI agents.'}</div>
+                      <div style="margin-top:8px;">
+                        <button type="button" class="switch-pill" style="padding:4px 11px; font-size:11.5px; background:#d97706; color:#fff; border-color:#d97706;" onclick="event.stopPropagation(); openPersonaPage('${p.id}', true, event)">
+                          Open Persona Journey &rarr;
+                        </button>
+                      </div>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="sc-mm-group-label" style="color:#047857;">
+            <span class="material-symbols-rounded" style="font-size:16px;">smart_toy</span>
+            <span>AI Agents (${uniqueAgents.length})</span>
+          </div>
+          <div class="sc-mm-agents-grid">
+            ${uniqueAgents.map(ag => {
+              const liveUrl = _getLiveGeUrlForAgent(ag.id);
+              const isFocused = currentMindMapAgentId === ag.id;
+              const agStory = (typeof getAgentStory === 'function' ? getAgentStory(ag) : (ag.shortDesc || ag.solution || '')).slice(0, 210);
+              return `
+                <div class="sc-mm-agent-card ${isFocused ? 'is-focused' : ''}" onclick="selectMindMapAgent('${ag.id}')">
+                  <div>
+                    <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
+                      <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#047857; letter-spacing:0.05em;">AI AGENT</span>
+                      ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 8px; font-size:9.5px;">LIVE</span>' : ''}
+                    </div>
+                    <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15px; font-weight:800; line-height:1.25;">${cleanAgentName(ag.name)}</div>
+                    ${ag.badge ? `<div style="font-size:12px; color:var(--text-secondary); margin-top:4px;">${ag.badge}</div>` : ''}
+                    ${isFocused ? `
+                      <div class="sc-mm-inline-detail">
+                        <div>${agStory || 'Autonomous Gemini Enterprise agent grounded in live supply chain telemetry.'}</div>
+                      </div>
+                    ` : ''}
+                  </div>
+                  <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <button type="button" style="background:none; border:none; padding:0; cursor:pointer; font-size:12px; font-weight:700; color:#047857;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
+                      ${isFocused ? 'Open Full Studio &rarr;' : 'Inspect &rarr;'}
+                    </button>
+                    ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="margin-left:auto; text-decoration:none; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:999px; background:#059669; color:#ffffff;">Open in GE ↗</a>` : ''}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+      requestAnimationFrame(_drawMindMapFlowLines);
+    }
+
+    function _syncMindMapColumns(rebuildSubPillars) {
+      const board = document.getElementById('mmBoardRoot');
+      const activeDept = DEPARTMENTS[currentMindMapDeptId];
+      if (!board || !activeDept) return;
+      const deptSubPillars = activeDept.subPillars || [];
+      const activeSubPillar = deptSubPillars.find(s => s.id === currentMindMapSubPillarId) || deptSubPillars[0] || null;
+      if (activeSubPillar) currentMindMapSubPillarId = activeSubPillar.id;
+
+      // 1. Column 1 (Pillars) stays completely stationary — just toggle .active
+      board.querySelectorAll('.sc-mm-pillar-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.deptId === activeDept.id);
+      });
+
+      // 2. Column 2 (Sub-Pillars) — only re-render if Pillar changed; otherwise just toggle .active!
+      const spCol = document.getElementById('mmColSubPillars');
+      if (spCol) {
+        if (rebuildSubPillars) {
+          spCol.innerHTML = `
+            <div class="sc-mm-pane-anim" style="display:flex; flex-direction:column; gap:8px;">
+              <div class="sc-mm-col-head">
+                <span class="sc-mm-col-kicker" style="color:#0891b2;">
+                  <span class="material-symbols-rounded" style="font-size:16px;">account_tree</span> 2 · Sub-Pillars (${deptSubPillars.length})
+                </span>
+              </div>
+              ${deptSubPillars.map(sp => `
+                <button type="button" class="sc-mm-sp-btn ${activeSubPillar && sp.id === activeSubPillar.id ? 'active' : ''}" data-sp-id="${sp.id}" onclick="selectMindMapSubPillar('${sp.id}')">
+                  <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.3;">${sp.name}</div>
+                  <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(sp.items || []).length}</span>
+                </button>
+              `).join('')}
+            </div>
+          `;
+        } else {
+          spCol.querySelectorAll('.sc-mm-sp-btn').forEach(btn => {
+            btn.classList.toggle('active', activeSubPillar && btn.dataset.spId === activeSubPillar.id);
+          });
+        }
+      }
+
+      // 3. Column 3 (Personas & Agents) — smooth in-place cross-fade
+      _renderMindMapDetailsOnly(true);
+    }
+
+    if (!window._mmResizeBound) {
+      window._mmResizeBound = true;
+      window.addEventListener('resize', () => {
+        if (document.getElementById('mmBoardRoot')) _drawMindMapFlowLines();
+      });
     }
 
     function openMindMapPage(mode = 'mindmap', deptId = null, subPillarOrPersonaId = null, pushState = true) {
@@ -81435,37 +81757,23 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
       }
       const activeSubPillar = deptSubPillars.find(s => s.id === currentMindMapSubPillarId) || deptSubPillars[0] || null;
       if (activeSubPillar) currentMindMapSubPillarId = activeSubPillar.id;
+      currentMindMapAgentId = null;
+      currentMindMapPersonaId = null;
 
       if (pushState) {
         history.pushState({ page: 'mindmap', dept: currentMindMapDeptId, sp: currentMindMapSubPillarId }, '', '#mindmap');
       }
 
-      // Deduplicate personas & agents cleanly for the active Sub-Pillar
-      const spItems = (activeSubPillar && Array.isArray(activeSubPillar.items)) ? activeSubPillar.items : [];
-      const uniquePersonas = [];
-      const seenP = new Set();
-      const uniqueAgents = [];
-      const seenA = new Set();
-      spItems.forEach(it => {
-        if (it.personaId && PERSONAS[it.personaId] && !seenP.has(it.personaId)) {
-          seenP.add(it.personaId);
-          uniquePersonas.push(PERSONAS[it.personaId]);
-        }
-        if (it.agentId && AGENTS[it.agentId] && !seenA.has(it.agentId)) {
-          seenA.add(it.agentId);
-          uniqueAgents.push(AGENTS[it.agentId]);
-        }
-      });
-      // Fallback: if sub-pillar items are empty, pull from activeDept's personas/agents
-      if (!uniquePersonas.length) {
-        Object.values(PERSONAS).filter(p => p.deptId === activeDept.id).slice(0, 4).forEach(p => uniquePersonas.push(p));
-      }
-      if (!uniqueAgents.length) {
-        Object.values(AGENTS).filter(a => a.deptId === activeDept.id).slice(0, 6).forEach(a => uniqueAgents.push(a));
-      }
-
       const container = document.getElementById('mindMapPageContent');
       if (!container) return;
+
+      const twinSig = deptList.map(d => d.id).join('|');
+      const existingBoard = document.getElementById('mmBoardRoot');
+      if (existingBoard && existingBoard.dataset.twinSig === twinSig) {
+        showActivePage('pageMindMap');
+        _syncMindMapColumns(true);
+        return;
+      }
 
       container.innerHTML = `
         <div class="sc-mm-wrap">
@@ -81493,13 +81801,15 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
                 Supply Chain Mind Map
               </h1>
               <p style="font-size:14.5px; color:var(--text-secondary); margin:0;">
-                Select any <strong>Pillar</strong> &rarr; <strong>Sub-Pillar</strong> to explore its <strong>Human Personas</strong> (amber) and <strong>Live AI Agents</strong> (green).
+                Click any <strong>Pillar</strong> &rarr; <strong>Sub-Pillar</strong> &rarr; <strong>Persona / AI Agent</strong> to expand in place.
               </p>
             </div>
           </div>
 
-          <div class="sc-mm-board">
-            <!-- Column 1: Operating Pillars -->
+          <div id="mmBoardRoot" class="sc-mm-board" data-twin-sig="${twinSig}">
+            <svg id="mmFlowSvg" class="sc-mm-flow-svg" aria-hidden="true"></svg>
+
+            <!-- Column 1: Operating Pillars (Stationary) -->
             <div class="sc-mm-col">
               <div class="sc-mm-col-head">
                 <span class="sc-mm-col-kicker" style="color:#2563eb;">
@@ -81507,7 +81817,7 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
                 </span>
               </div>
               ${deptList.map((d, idx) => `
-                <button type="button" class="sc-mm-pillar-btn ${d.id === activeDept.id ? 'active' : ''}" onclick="selectMindMapDept('${d.id}')">
+                <button type="button" class="sc-mm-pillar-btn ${d.id === activeDept.id ? 'active' : ''}" data-dept-id="${d.id}" onclick="selectMindMapDept('${d.id}')">
                   <div style="min-width:0;">
                     <div style="font-family:var(--font-mono); font-size:10px; font-weight:700; opacity:0.75;">0${idx + 1}</div>
                     <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.25;">${_formatCleanPillarLabel(d)}</div>
@@ -81517,86 +81827,22 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
               `).join('')}
             </div>
 
-            <div class="sc-mm-arrow"><span class="material-symbols-rounded" style="font-size:22px;">arrow_forward</span></div>
+            <div class="sc-mm-spacer"></div>
 
             <!-- Column 2: Sub-Pillars -->
-            <div class="sc-mm-col">
-              <div class="sc-mm-col-head">
-                <span class="sc-mm-col-kicker" style="color:#0891b2;">
-                  <span class="material-symbols-rounded" style="font-size:16px;">account_tree</span> 2 · Sub-Pillars (${deptSubPillars.length})
-                </span>
-              </div>
-              ${deptSubPillars.map(sp => `
-                <button type="button" class="sc-mm-sp-btn ${activeSubPillar && sp.id === activeSubPillar.id ? 'active' : ''}" onclick="selectMindMapSubPillar('${sp.id}')">
-                  <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.3;">${sp.name}</div>
-                  <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(sp.items || []).length}</span>
-                </button>
-              `).join('')}
-            </div>
+            <div id="mmColSubPillars" class="sc-mm-col"></div>
 
-            <div class="sc-mm-arrow"><span class="material-symbols-rounded" style="font-size:22px;">arrow_forward</span></div>
+            <div class="sc-mm-spacer"></div>
 
-            <!-- Column 3: Clearly Differentiated Human Personas (Amber) & Live AI Agents (Green) -->
-            <div class="sc-mm-col">
-              <div class="sc-mm-col-head">
-                <span class="sc-mm-col-kicker" style="color:var(--text-primary);">
-                  3 · ${activeSubPillar ? activeSubPillar.name : _formatCleanPillarLabel(activeDept)}
-                </span>
-                <span style="font-size:11.5px; font-weight:600; color:var(--text-muted);">
-                  ${uniquePersonas.length} Personas · ${uniqueAgents.length} Agents
-                </span>
-              </div>
-
-              <!-- Human Personas Section (Amber) -->
-              <div class="sc-mm-group-label" style="color:#b45309;">
-                <span class="material-symbols-rounded" style="font-size:16px;">person</span>
-                <span>Human Personas (${uniquePersonas.length})</span>
-              </div>
-              <div class="sc-mm-personas-row">
-                ${uniquePersonas.map(p => `
-                  <button type="button" class="sc-mm-persona-card" onclick="openPersonaPage('${p.id}', true, event)">
-                    <div style="min-width:0;">
-                      <div style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#b45309; letter-spacing:0.05em;">HUMAN ROLE</div>
-                      <div style="font-family:'Google Sans Flex', var(--font-display); font-size:14px; font-weight:700; line-height:1.25; margin-top:2px;">${p.name}</div>
-                    </div>
-                    <span style="color:#d97706; font-weight:800; font-size:15px;">↗</span>
-                  </button>
-                `).join('')}
-              </div>
-
-              <!-- Live AI Agents Section (Emerald Green) -->
-              <div class="sc-mm-group-label" style="color:#047857;">
-                <span class="material-symbols-rounded" style="font-size:16px;">smart_toy</span>
-                <span>AI Agents (${uniqueAgents.length})</span>
-              </div>
-              <div class="sc-mm-agents-grid">
-                ${uniqueAgents.map(ag => {
-                  const liveUrl = _getLiveGeUrlForAgent(ag.id);
-                  return `
-                    <div class="sc-mm-agent-card" onclick="openAgentPage('${ag.id}', true, event)">
-                      <div>
-                        <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
-                          <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#047857; letter-spacing:0.05em;">AI AGENT</span>
-                          ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 8px; font-size:9.5px;">LIVE</span>' : ''}
-                        </div>
-                        <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15px; font-weight:800; line-height:1.25;">${cleanAgentName(ag.name)}</div>
-                        ${ag.badge ? `<div style="font-size:12px; color:var(--text-secondary); margin-top:4px;">${ag.badge}</div>` : ''}
-                      </div>
-                      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                        <span style="font-size:12px; font-weight:700; color:#047857;">Inspect &rarr;</span>
-                        ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="margin-left:auto; text-decoration:none; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:999px; background:#059669; color:#ffffff;">Open in GE ↗</a>` : ''}
-                      </div>
-                    </div>
-                  `;
-                }).join('')}
-              </div>
-            </div>
+            <!-- Column 3: Human Personas (Amber) & Live AI Agents (Emerald) -->
+            <div id="mmColDetails" class="sc-mm-col"></div>
           </div>
         </div>
       `;
 
       hydrateAssets();
       showActivePage('pageMindMap');
+      _syncMindMapColumns(true);
     }
 
 
@@ -83007,11 +83253,14 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
     let currentCostSectionTab = 'pillars'; // 'pillars' | 'agents' | 'simulator'
 
     function showActivePage(pageId) {
+      const target = document.getElementById(pageId);
+      if (target && target.classList.contains('active')) {
+        return;
+      }
       document.querySelectorAll('#pageAgent video, #pageValueChain video').forEach(v => {
         try { v.pause(); } catch (e) {}
       });
       document.querySelectorAll('.page-view').forEach(el => el.classList.remove('active'));
-      const target = document.getElementById(pageId);
       if (target) target.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
