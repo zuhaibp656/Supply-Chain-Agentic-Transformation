@@ -8,7 +8,8 @@
   <!-- Google Sans, Google Sans Text, Google Sans Display, Inter & JetBrains Mono Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Google+Sans+Display:wght@400;500;700;800&family=Google+Sans+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,400..800&family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Google+Sans+Display:wght@400;500;700;800&family=Google+Sans+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..700,0..1,-50..200" rel="stylesheet">
 
   <style>
     :root, html[data-theme="dark"] {
@@ -10672,6 +10673,321 @@
       background: rgba(148, 163, 184, 0.4); transition: all 0.2s ease;
     }
     .gj-dot-btn.active { width: 28px; background: linear-gradient(90deg, #217BFE, #7C3AED); }
+    /* =========================================================================
+       GM3 EXPRESSIVE (MATERIAL 3) TOP BAR, SCROLL PROGRESS & MATURITY STUDIO
+       ========================================================================= */
+    .material-symbols-rounded {
+      font-variation-settings: 'FILL' 0, 'wght' 450, 'GRAD' 0, 'opsz' 20;
+      font-size: 18px;
+      line-height: 1;
+      user-select: none;
+      transition: font-variation-settings 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .sc-scroll-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 1200;
+      pointer-events: none;
+    }
+    .sc-scroll-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #1a73e8 0%, #5b4cc4 55%, #059669 100%);
+      transition: width 120ms linear;
+    }
+
+    /* Sleek GM3E Top App Bar */
+    header.navbar {
+      position: sticky !important;
+      top: 0;
+      z-index: 950;
+      padding: 10px 24px !important;
+      min-height: 64px;
+      height: auto !important;
+      background: rgba(250, 250, 255, 0.88) !important;
+      backdrop-filter: blur(18px) !important;
+      -webkit-backdrop-filter: blur(18px) !important;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.10) !important;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 14px !important;
+      transition: background 240ms cubic-bezier(0.2, 0, 0, 1), border-color 240ms ease;
+    }
+    html[data-theme="dark"] header.navbar {
+      background: rgba(13, 16, 24, 0.88) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+    }
+    .m3-nav-pills {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 4px;
+      background: #ebedfb;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      border-radius: 9999px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      max-width: 100%;
+    }
+    .m3-nav-pills::-webkit-scrollbar { display: none; }
+    html[data-theme="dark"] .m3-nav-pills {
+      background: #1a1f2e;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .m3-nav-pills .nav-pill-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 7px 13px !important;
+      border-radius: 9999px !important;
+      font-family: 'Google Sans Flex', 'Google Sans', 'Inter', sans-serif !important;
+      font-size: 12.8px !important;
+      font-weight: 600 !important;
+      color: #424754 !important;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      white-space: nowrap;
+      transition: all 220ms cubic-bezier(0.2, 0, 0, 1) !important;
+    }
+    html[data-theme="dark"] .m3-nav-pills .nav-pill-btn {
+      color: #cbd5e1 !important;
+    }
+    .m3-nav-pills .nav-pill-btn:hover {
+      background: rgba(15, 23, 42, 0.07) !important;
+      color: #0f172a !important;
+    }
+    html[data-theme="dark"] .m3-nav-pills .nav-pill-btn:hover {
+      background: rgba(255, 255, 255, 0.09) !important;
+      color: #ffffff !important;
+    }
+    .m3-nav-pills .nav-pill-btn.m3-active {
+      background: #d8e2ff !important;
+      color: #004396 !important;
+      font-weight: 700 !important;
+    }
+    html[data-theme="dark"] .m3-nav-pills .nav-pill-btn.m3-active {
+      background: #004396 !important;
+      color: #d8e2ff !important;
+    }
+    .m3-nav-pills .nav-pill-btn.m3-active .material-symbols-rounded {
+      font-variation-settings: 'FILL' 1, 'wght' 550, 'GRAD' 0, 'opsz' 20;
+    }
+    .m3-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .m3-icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 9999px !important;
+      border: 1px solid rgba(15, 23, 42, 0.14) !important;
+      background: #ffffff !important;
+      color: #181b25 !important;
+      display: inline-grid !important;
+      place-items: center !important;
+      padding: 0 !important;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 180ms cubic-bezier(0.2, 0, 0, 1) !important;
+    }
+    .m3-icon-btn:hover {
+      background: #e8f0fe !important;
+      border-color: #1a73e8 !important;
+      color: #1a73e8 !important;
+      transform: translateY(-1px);
+    }
+    html[data-theme="dark"] .m3-icon-btn {
+      background: #181c28 !important;
+      border-color: rgba(255, 255, 255, 0.14) !important;
+      color: #e2e8f0 !important;
+    }
+    html[data-theme="dark"] .m3-icon-btn:hover {
+      background: #1e2a45 !important;
+      border-color: #60a5fa !important;
+      color: #93c5fd !important;
+    }
+
+    /* Interactive Supply Chain Maturity Studio (L0 -> L5) */
+    .sc-m3-maturity-section {
+      max-width: 1380px;
+      width: 92vw;
+      margin: 24px auto 56px;
+      padding: 36px 34px;
+      border-radius: 24px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      box-shadow: 0 4px 20px rgba(20, 30, 60, 0.05);
+      transition: all 240ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    html[data-theme="dark"] .sc-m3-maturity-section {
+      background: #111622;
+      border-color: rgba(255, 255, 255, 0.09);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .sc-mat-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .sc-mat-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1a73e8;
+      margin-bottom: 6px;
+    }
+    html[data-theme="dark"] .sc-mat-eyebrow { color: #60a5fa; }
+    .sc-mat-title {
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: clamp(22px, 2.4vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 0 0 6px;
+    }
+    .sc-mat-sub {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      max-width: 780px;
+      margin: 0;
+      line-height: 1.55;
+    }
+    .sc-mat-sweet-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #dffaf4;
+      color: #00574c;
+      border: 1px solid #99e9db;
+      white-space: nowrap;
+    }
+    html[data-theme="dark"] .sc-mat-sweet-chip {
+      background: rgba(16, 185, 129, 0.16);
+      color: #5eead4;
+      border-color: rgba(94, 234, 212, 0.35);
+    }
+    .sc-mat-rail {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 1080px) { .sc-mat-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .sc-mat-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .sc-mat-pill {
+      text-align: left;
+      padding: 13px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--mat-bdr, rgba(15, 23, 42, 0.12));
+      background: var(--mat-bg, #f8fafc);
+      color: var(--mat-fg, #0f172a);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), box-shadow 200ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease;
+    }
+    .sc-mat-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(20, 30, 60, 0.10);
+    }
+    .sc-mat-pill.selected {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(20, 115, 242, 0.22);
+      outline: 2.5px solid #1473f2;
+      outline-offset: 1px;
+    }
+    .sc-mat-lv {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .sc-mat-mantra {
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .sc-mat-autonomy {
+      font-size: 11.5px;
+      opacity: 0.82;
+      line-height: 1.3;
+    }
+    .sc-mat-svg-wrap {
+      border-radius: 16px;
+      background: #f6f8fe;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      padding: 16px 18px 10px;
+      margin-bottom: 20px;
+      overflow-x: auto;
+    }
+    html[data-theme="dark"] .sc-mat-svg-wrap {
+      background: #0c101a;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .sc-mat-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      animation: scMatFadeIn 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (max-width: 1080px) { .sc-mat-detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .sc-mat-detail-grid { grid-template-columns: 1fr; } }
+    @keyframes scMatFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .sc-mat-card {
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: #f8fafd;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-top: 3px solid var(--card-top, #1473f2);
+    }
+    html[data-theme="dark"] .sc-mat-card {
+      background: #161d2c;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .sc-mat-card-kicker {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--card-top, #1473f2);
+      margin-bottom: 8px;
+    }
+    .sc-mat-card p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-primary);
+      margin: 0;
+    }
   </style>
 </head>
 <body>
@@ -10688,8 +11004,13 @@
     <path id="genieFunnelPath" fill="url(#genieGrad)" stroke="#00d2ff" stroke-width="1.8" d="" />
   </svg>
 
+  <!-- Scroll Progress Bar (GM3E) -->
+  <div class="sc-scroll-progress-track" aria-hidden="true">
+    <div class="sc-scroll-progress-bar" id="scScrollProgressBar"></div>
+  </div>
+
   <!-- =========================================================================
-       TOP NAVIGATION BAR (SEAMLESS BRANDING + PERIODIC TABLE + NEURAL MIND MAP)
+       TOP NAVIGATION BAR (GOOGLE MATERIAL 3 EXPRESSIVE · CLEAN PILL NAV)
        ========================================================================= -->
   <header class="navbar">
     <div class="nav-brand" onclick="goHome()">
@@ -10698,22 +11019,43 @@
       <span class="nav-csco-badge">Office of the CSCO · Supply Chain</span>
     </div>
 
-    <div class="nav-right">
-      <button type="button" class="nav-pill-btn" onclick="goHome()">Home</button>
+    <nav class="m3-nav-pills" id="m3PrimaryNav" aria-label="Primary navigation">
+      <button type="button" class="nav-pill-btn m3-active" data-m3-page="pageHome" onclick="goHome()">
+        <span class="material-symbols-rounded" aria-hidden="true">home</span><span>Home</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageProcesses" onclick="openProcessesHubPage(true, event)">
+        <span class="material-symbols-rounded" aria-hidden="true">account_tree</span><span>Processes</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageDirectoryPersonas" onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)">
+        <span class="material-symbols-rounded" aria-hidden="true">groups</span><span>Personas</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageDirectoryAgents" onclick="openPersonasDirectoryPage('all', '', true, 'agents', event)">
+        <span class="material-symbols-rounded" aria-hidden="true">smart_toy</span><span>Agents</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageArchitecture" onclick="openArchitecturePage(true, event)">
+        <span class="material-symbols-rounded" aria-hidden="true">architecture</span><span>AI Stack</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pagePeriodic" onclick="openPeriodicTablePage('all', null, true)">
+        <span class="material-symbols-rounded" aria-hidden="true">grid_view</span><span>Periodic Table</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageMindMap" onclick="openMindMapPage('all', null, true)">
+        <span class="material-symbols-rounded" aria-hidden="true">hub</span><span>Mind Map</span>
+      </button>
+      <button type="button" class="nav-pill-btn" data-m3-page="pageEvidence" onclick="openEvidenceHubPage('all', true, event)">
+        <span class="material-symbols-rounded" aria-hidden="true">verified</span><span>Case Studies</span>
+      </button>
+    </nav>
 
-      <button type="button" class="nav-pill-btn" onclick="openProcessesHubPage(true, event)">Processes</button>
-      <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'personas', event)">Personas</button>
-      <button type="button" class="nav-pill-btn" onclick="openPersonasDirectoryPage('all', '', true, 'agents', event)">Agents</button>
-
-      <button type="button" class="nav-pill-btn" onclick="openArchitecturePage(true, event)">AI Stack</button>
-      <button type="button" class="nav-pill-btn" onclick="openPeriodicTablePage('all', null, true)">Periodic Table</button>
-      <button type="button" class="nav-pill-btn" onclick="openMindMapPage('all', null, true)">Mind Map</button>
-      <button type="button" class="nav-pill-btn" onclick="openEvidenceHubPage('all', true, event)">Case Studies</button>
-      <a href="/agent_testing_and_video_playbook.html" target="_blank" rel="noopener" class="nav-pill-btn" style="text-decoration:none; display:inline-flex; align-items:center; gap:5px;">📖 Playbook ↗</a>
-      <button type="button" class="nav-pill-btn twin-studio-pill" onclick="openTwinStudioEntry(event)" title="Portal Studio" aria-label="Portal Studio">⇄</button>
-      <button type="button" id="themeToggleBtn" class="nav-pill-btn theme-toggle-btn" onclick="togglePortalTheme()" title="Switch between Light and Dark Theme">
-        <span id="themeToggleIcon">☀️</span>
-        <span id="themeToggleLabel">Light Theme</span>
+    <div class="m3-top-actions">
+      <a href="/agent_testing_and_video_playbook.html" target="_blank" rel="noopener" class="m3-icon-btn" title="60-Agent Interactive Playbook (Downloadable)" aria-label="Open 60-Agent Playbook">
+        <span class="material-symbols-rounded" aria-hidden="true">menu_book</span>
+      </a>
+      <button type="button" class="m3-icon-btn twin-studio-pill" onclick="openTwinStudioEntry(event)" title="Enterprise Twin Studio" aria-label="Open Enterprise Twin Studio">
+        <span class="material-symbols-rounded" aria-hidden="true">swap_horiz</span>
+      </button>
+      <button type="button" id="themeToggleBtn" class="m3-icon-btn theme-toggle-btn" onclick="togglePortalTheme()" title="Switch between Light and Dark Theme" aria-label="Toggle Light or Dark Theme">
+        <span id="themeToggleIcon" class="material-symbols-rounded" aria-hidden="true">dark_mode</span>
+        <span id="themeToggleLabel" style="display:none;">Dark Theme</span>
       </button>
     </div>
   </header>
@@ -10866,8 +11208,8 @@
       <div id="deptShowcaseContainer"></div>
     </section>
 
-
-
+    <!-- Interactive Supply Chain Maturity Studio (L0 -> L5 Agentic Autonomy) -->
+    <section id="scMaturitySection" class="sc-m3-maturity-section" aria-label="Supply Chain Maturity in the Age of Agentic AI"></section>
   </main>
 
   <!-- =========================================================================
@@ -72406,10 +72748,10 @@
       const labelEl = document.getElementById('themeToggleLabel');
       if (iconEl && labelEl) {
         if (validTheme === 'light') {
-          iconEl.textContent = '🌙';
+          iconEl.textContent = 'dark_mode';
           labelEl.textContent = 'Dark Theme';
         } else {
-          iconEl.textContent = '☀️';
+          iconEl.textContent = 'light_mode';
           labelEl.textContent = 'Light Theme';
         }
       }
@@ -85370,5 +85712,247 @@ function openValueChainPage(vcId, pushHash = true, ev = null) {
     });
   </script>
 
+  <script>
+    /* GM3E Scroll Progress Bar + Active Pill Sync + Interactive Supply Chain Maturity Studio (L0 -> L5) */
+    (function initGm3eEnhancements() {
+      // 1. Scroll progress bar
+      window.addEventListener('scroll', () => {
+        const bar = document.getElementById('scScrollProgressBar');
+        if (!bar) return;
+        const doc = document.documentElement;
+        const max = Math.max(1, doc.scrollHeight - doc.clientHeight);
+        bar.style.width = Math.min(100, Math.round((window.scrollY / max) * 100)) + '%';
+      }, { passive: true });
+
+      // 2. Sync active pill in GM3E Top Bar when showActivePage runs
+      function syncM3Nav(pageId) {
+        let targetKey = pageId;
+        if (pageId === 'pageDirectory') {
+          targetKey = (typeof currentDirMode !== 'undefined' && currentDirMode === 'agents')
+            ? 'pageDirectoryAgents'
+            : 'pageDirectoryPersonas';
+        }
+        document.querySelectorAll('#m3PrimaryNav .nav-pill-btn').forEach(btn => {
+          btn.classList.toggle('m3-active', btn.dataset.m3Page === targetKey);
+        });
+      }
+      if (typeof window.showActivePage === 'function' && !window.__m3NavWrapped) {
+        window.__m3NavWrapped = true;
+        const origShow = window.showActivePage;
+        window.showActivePage = function(pageId) {
+          const res = origShow.apply(this, arguments);
+          syncM3Nav(pageId);
+          return res;
+        };
+      }
+
+      // 3. Interactive 6-Stage Supply Chain Maturity Studio (L0 -> L5)
+      const SC_MATURITY_STAGES = [
+        {
+          lv: 'L0',
+          stage: 'Manual Silos',
+          mantra: 'Firefight It',
+          autonomy: 'Spreadsheets & Email',
+          bg: '#ebedfb', bdr: '#c2c6d6', fg: '#343846', darkBg: '#1c1f29', darkBdr: '#3a3e4d', darkFg: '#cbd5e1',
+          era: 'Legacy ERP Batch Era',
+          planner: 'Planners spend 60%+ of their week exporting CSVs from SAP, WMS, and TMS to reconcile demand variances, safety stocks, and open purchase orders by hand.',
+          ops: 'Plants, warehouses, and dispatchers react only after a stockout, line-stop, or dock bottleneck has already occurred.',
+          ecosystem: 'Suppliers and carriers communicate via static emails, PDFs, and delayed EDI 850/210 batches with multi-day blind spots.',
+          stack: 'Fragmented on-premise ERP/WMS/TMS silos with static weekly reporting and zero real-time cross-system reasoning.'
+        },
+        {
+          lv: 'L1',
+          stage: 'Visibility',
+          mantra: 'Show Me',
+          autonomy: 'Descriptive Dashboards',
+          bg: '#eef7ff', bdr: '#bae0ff', fg: '#0369a1', darkBg: '#102536', darkBdr: '#1d4968', darkFg: '#7dd3fc',
+          era: 'Cloud Data Warehouse Era',
+          planner: 'Planners view unified KPIs (OTIF, Inventory Turns, Forecast Accuracy) in BI dashboards, but still diagnose root causes and execute fixes manually.',
+          ops: 'Control towers display late shipments and line downtime in real time, generating alert fatigue without recommending fixes.',
+          ecosystem: 'Tier-1 supplier scorecards and carrier GPS feeds are visible in dashboards, while Tier-2/3 risks remain hidden.',
+          stack: 'BigQuery + Google Cloud Cortex Framework v7 unifying SAP, WMS, and TMS data products into a single real-time semantic layer.'
+        },
+        {
+          lv: 'L2',
+          stage: 'Copilot Assist',
+          mantra: 'Advise Me',
+          autonomy: 'Human-Prompted AI',
+          bg: '#e8f0fe', bdr: '#b8d2ff', fg: '#004396', darkBg: '#122442', darkBdr: '#254b87', darkFg: '#aec6ff',
+          era: 'Generative AI Copilot Era',
+          planner: 'Planners ask natural-language questions to summarize forecast drift, compare vendor quotes, and draft executive S&OP memos in seconds.',
+          ops: 'Shift leads use multimodal vision & chat copilots to inspect defect logs, summarize dock delays, and draft dispatch adjustments.',
+          ecosystem: 'Procurement & logistics teams auto-audit carrier freight invoices and summarize supplier contract clauses with Document AI.',
+          stack: 'Gemini Enterprise + Vertex AI Search + BigQuery ML + TimesFM probabilistic forecasting grounded in enterprise data.'
+        },
+        {
+          lv: 'L3',
+          stage: 'Governed Autonomy',
+          mantra: 'Stage It For Me',
+          autonomy: '1-Click Human Sign-Off',
+          sweet: true,
+          bg: '#dffaf4', bdr: '#99e9db', fg: '#00574c', darkBg: '#0f2c28', darkBdr: '#1b574f', darkFg: '#5eead4',
+          era: '2026 Enterprise Sweet Spot',
+          planner: 'Agents continuously sense POS, weather, and lead-time drift, run deterministic OR-Tools / TimesFM math, and stage 1-click ERP approvals.',
+          ops: 'Finite production re-sequencing, 3D LIFO truck load plans, and MEIO safety-stock shifts are pre-computed with full financial impact & guardrails.',
+          ecosystem: 'Tier-N risk sentinels detect port or supplier disruptions early, pre-qualify alternate vendors, and draft governed PO reallocations.',
+          stack: '60 Live Vertex AI ADK Agents + Google OR-Tools + Apigee MCP write-back gates + Model Armor safety guardrails.'
+        },
+        {
+          lv: 'L4',
+          stage: 'Cross-Pillar Mesh',
+          mantra: 'Coordinate Across Teams',
+          autonomy: 'Multi-Agent A2A Handoffs',
+          bg: '#f0edff', bdr: '#d4cbff', fg: '#4a3f6f', darkBg: '#231e38', darkBdr: '#463b6e', darkFg: '#ccbff7',
+          era: 'Agent-to-Agent (A2A) Era',
+          planner: 'Demand Sensing automatically hands off surge signals to MEIO Inventory, Finite Production Scheduling, and FleetFlow Dispatch via A2A protocols.',
+          ops: 'Plant changeover delays dynamically trigger warehouse wave re-slotting, carrier appointment shifts, and customer ATP promise updates.',
+          ecosystem: 'Approved policy thresholds allow bounded autonomous execution for low-risk expedites, mode shifts, and freight audit disputes.',
+          stack: 'Agent2Agent (A2A) Orchestration + Cloud Spanner Supply Graph + Vertex AI Agent Engine + Eventarc real-time triggers.'
+        },
+        {
+          lv: 'L5',
+          stage: 'Self-Healing Network',
+          mantra: 'Run & Optimize',
+          autonomy: 'Autonomous Closed Loop',
+          bg: '#1473f2', bdr: '#1473f2', fg: '#ffffff', darkBg: '#1473f2', darkBdr: '#aec6ff', darkFg: '#ffffff',
+          era: 'Autonomous Value Chain',
+          planner: 'The Office of the CSCO sets strategic margin, service-level, and Scope 3 ESG guardrails while the agent mesh continuously balances the network.',
+          ops: 'Factories, automated warehouses, and multi-modal fleets self-rebalance in real time against weather, tariff, and demand shocks.',
+          ecosystem: 'Multi-enterprise agent networks negotiate capacity, dynamic pricing, and circular returnable packaging loops automatically.',
+          stack: 'Full-Stack Autonomous Supply Chain Digital Twin on Google Cloud with continuous reinforcement optimization and auditable governance.'
+        }
+      ];
+
+      let activeMatIdx = 3; // Default: L3 Governed Autonomy (2026 Sweet Spot)
+
+      function buildMaturityCurveSvg(selIdx) {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const pts = [
+          { x: 75, y: 158 },
+          { x: 245, y: 136 },
+          { x: 415, y: 108 },
+          { x: 585, y: 74 },
+          { x: 755, y: 46 },
+          { x: 925, y: 24 }
+        ];
+        const pathD = 'M 75 158 C 190 148, 300 125, 415 108 C 520 92, 635 58, 755 46 C 835 36, 885 28, 925 24';
+        const areaD = pathD + ' L 925 182 L 75 182 Z';
+        const gridStroke = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(15,23,42,0.07)';
+        const labelColor = isDark ? '#94a3b8' : '#64748b';
+        const activeText = isDark ? '#ffffff' : '#0f172a';
+
+        const nodesHtml = pts.map((pt, i) => {
+          const st = SC_MATURITY_STAGES[i];
+          const isSel = i === selIdx;
+          const fill = isSel ? '#1473f2' : (st.sweet ? '#059669' : (isDark ? '#1e293b' : '#ffffff'));
+          const stroke = isSel ? '#1473f2' : (st.sweet ? '#059669' : '#64748b');
+          return `
+            <g class="sc-mat-node" data-mat-idx="${i}" style="cursor:pointer;">
+              ${isSel ? `<circle cx="${pt.x}" cy="${pt.y}" r="18" fill="rgba(20,115,242,0.18)"/>` : ''}
+              <circle cx="${pt.x}" cy="${pt.y}" r="${isSel ? 10 : 7}" fill="${fill}" stroke="${stroke}" stroke-width="2.5"/>
+              <text x="${pt.x}" y="${pt.y + 28}" text-anchor="middle" font-family="Google Sans Flex, Inter, sans-serif" font-size="11.5" font-weight="${isSel ? 800 : 600}" fill="${isSel ? activeText : labelColor}">${st.lv} · ${st.stage}</text>
+            </g>
+          `;
+        }).join('');
+
+        return `
+          <svg viewBox="0 0 1000 202" width="100%" style="display:block; min-width:680px; height:auto;">
+            <defs>
+              <linearGradient id="scMatAreaGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#64748b" stop-opacity="0.08"/>
+                <stop offset="55%" stop-color="#059669" stop-opacity="0.16"/>
+                <stop offset="100%" stop-color="#1473f2" stop-opacity="0.24"/>
+              </linearGradient>
+              <linearGradient id="scMatLineGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#64748b"/>
+                <stop offset="55%" stop-color="#059669"/>
+                <stop offset="100%" stop-color="#1473f2"/>
+              </linearGradient>
+            </defs>
+            <line x1="40" y1="45" x2="960" y2="45" stroke="${gridStroke}" stroke-dasharray="4 4"/>
+            <line x1="40" y1="100" x2="960" y2="100" stroke="${gridStroke}" stroke-dasharray="4 4"/>
+            <line x1="40" y1="155" x2="960" y2="155" stroke="${gridStroke}" stroke-dasharray="4 4"/>
+            <path d="${areaD}" fill="url(#scMatAreaGrad)"/>
+            <path d="${pathD}" fill="none" stroke="url(#scMatLineGrad)" stroke-width="3.5" stroke-linecap="round"/>
+            ${nodesHtml}
+          </svg>
+        `;
+      }
+
+      function renderSupplyChainMaturityStudio() {
+        const slot = document.getElementById('scMaturitySection');
+        if (!slot) return;
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const cur = SC_MATURITY_STAGES[activeMatIdx] || SC_MATURITY_STAGES[3];
+
+        slot.innerHTML = `
+          <div class="sc-mat-head">
+            <div>
+              <div class="sc-mat-eyebrow">AGENTIC MATURITY CURVE · CLICK ANY STAGE OR CURVE NODE</div>
+              <h2 class="sc-mat-title">Supply Chain Maturity in the Age of Agentic AI</h2>
+              <p class="sc-mat-sub">Explore how enterprise supply chains evolve from manual ERP spreadsheets (<strong>L0</strong>) to governed 1-click autonomy (<strong>L3–L4</strong>) across planning, manufacturing, warehousing, and logistics.</p>
+            </div>
+            <span class="sc-mat-sweet-chip">
+              <span class="material-symbols-rounded" style="font-size:16px; font-variation-settings:'FILL' 1;">star</span>
+              2026 Enterprise Sweet Spot: L3–L4
+            </span>
+          </div>
+
+          <div class="sc-mat-rail" role="tablist" aria-label="Supply Chain Maturity Levels L0 to L5">
+            ${SC_MATURITY_STAGES.map((st, idx) => `
+              <button type="button" role="tab" aria-selected="${idx === activeMatIdx}"
+                class="sc-mat-pill ${idx === activeMatIdx ? 'selected' : ''}"
+                data-mat-idx="${idx}"
+                style="--mat-bg:${isDark ? st.darkBg : st.bg}; --mat-bdr:${isDark ? st.darkBdr : st.bdr}; --mat-fg:${isDark ? st.darkFg : st.fg};">
+                <div class="sc-mat-lv">
+                  <span>${st.lv} · ${st.stage}</span>
+                  ${st.sweet ? '<span class="material-symbols-rounded" style="font-size:14px; font-variation-settings:\'FILL\' 1;">star</span>' : ''}
+                </div>
+                <div class="sc-mat-mantra">“${st.mantra}”</div>
+                <div class="sc-mat-autonomy">${st.autonomy}</div>
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="sc-mat-svg-wrap">
+            ${buildMaturityCurveSvg(activeMatIdx)}
+          </div>
+
+          <div class="sc-mat-detail-grid">
+            <div class="sc-mat-card" style="--card-top:#2563eb;">
+              <div class="sc-mat-card-kicker">Planner &amp; Control Tower · ${cur.lv}</div>
+              <p>${cur.planner}</p>
+            </div>
+            <div class="sc-mat-card" style="--card-top:#059669;">
+              <div class="sc-mat-card-kicker">Plant, Warehouse &amp; Fleet · ${cur.lv}</div>
+              <p>${cur.ops}</p>
+            </div>
+            <div class="sc-mat-card" style="--card-top:#d97706;">
+              <div class="sc-mat-card-kicker">Supplier &amp; Carrier Network · ${cur.lv}</div>
+              <p>${cur.ecosystem}</p>
+            </div>
+            <div class="sc-mat-card" style="--card-top:#7c3aed;">
+              <div class="sc-mat-card-kicker">Google Cloud &amp; Gemini · ${cur.era}</div>
+              <p>${cur.stack}</p>
+            </div>
+          </div>
+        `;
+
+        slot.querySelectorAll('[data-mat-idx]').forEach(el => {
+          el.addEventListener('click', () => {
+            activeMatIdx = Number(el.dataset.matIdx);
+            renderSupplyChainMaturityStudio();
+          });
+        });
+      }
+
+      window.addEventListener('DOMContentLoaded', () => {
+        renderSupplyChainMaturityStudio();
+        // Re-render maturity chart when theme toggles
+        const obs = new MutationObserver(() => renderSupplyChainMaturityStudio());
+        obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+      });
+    })();
+  </script>
 </body>
 </html>
