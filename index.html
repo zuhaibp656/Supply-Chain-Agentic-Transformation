@@ -10988,6 +10988,263 @@
       color: var(--text-primary);
       margin: 0;
     }
+    /* =========================================================================
+       M3 PERSONA JOURNEY CANVAS (CHEVRONS + EMOTION CURVE + AI ENABLERS)
+       & GLOBAL SILKY 60FPS GPU MOTION LAYER
+       ========================================================================= */
+    .sc-pj-shell {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      box-shadow: 0 6px 24px rgba(20, 30, 60, 0.05);
+      animation: scSmoothEnter 280ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    html[data-theme="dark"] .sc-pj-shell {
+      background: #111622;
+      border-color: rgba(255, 255, 255, 0.09);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    @media (max-width: 1040px) {
+      .sc-pj-shell { grid-template-columns: 1fr; }
+    }
+
+    /* Left Profile Sidebar */
+    .sc-pj-profile {
+      background: #f6f8fe;
+      border: 1px solid rgba(15, 23, 42, 0.07);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    html[data-theme="dark"] .sc-pj-profile {
+      background: #161d2c;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .sc-pj-prof-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    }
+    html[data-theme="dark"] .sc-pj-prof-head { border-bottom-color: rgba(255, 255, 255, 0.08); }
+    .sc-pj-prof-blk h4 {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 12.5px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--text-primary);
+    }
+    .sc-pj-prof-blk p, .sc-pj-prof-blk li {
+      font-size: 12.4px;
+      line-height: 1.48;
+      color: var(--text-secondary);
+    }
+    .sc-pj-prof-blk ul {
+      margin: 0;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Right Journey Flow: Chevrons + Cards + Emotion Curve + Enablers */
+    .sc-pj-main {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+    .sc-pj-chevrons {
+      display: grid;
+      grid-template-columns: repeat(var(--pj-cols, 4), minmax(0, 1fr));
+      gap: 6px;
+    }
+    @media (max-width: 820px) { .sc-pj-chevrons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .sc-pj-chev {
+      position: relative;
+      padding: 11px 16px 11px 22px;
+      color: #ffffff;
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--chev-grad);
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%);
+      border-radius: 6px;
+      cursor: pointer;
+      border: none;
+      text-align: left;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), filter 180ms ease;
+    }
+    .sc-pj-chev:first-child {
+      padding-left: 14px;
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+      border-radius: 10px 6px 6px 10px;
+    }
+    .sc-pj-chev:last-child {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 12px 50%);
+      border-radius: 6px 10px 10px 6px;
+    }
+    .sc-pj-chev:hover { transform: translateY(-2px); filter: brightness(1.07); }
+    .sc-pj-chev:active { transform: scale(0.98); }
+
+    .sc-pj-cards {
+      display: grid;
+      grid-template-columns: repeat(var(--pj-cols, 4), minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 820px) { .sc-pj-cards { grid-template-columns: 1fr; } }
+    .sc-pj-card {
+      text-align: left;
+      background: #f8fafd;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 158px;
+      transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), box-shadow 200ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease;
+      will-change: transform;
+    }
+    html[data-theme="dark"] .sc-pj-card {
+      background: #161d2c;
+      border-color: rgba(255, 255, 255, 0.09);
+    }
+    .sc-pj-card:hover {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--st-c, #2563eb);
+      box-shadow: 0 10px 24px rgba(20, 30, 60, 0.11);
+    }
+    .sc-pj-card:active { transform: scale(0.98); }
+    .sc-pj-status {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--st-bg, #e8f0fe);
+      color: var(--st-c, #1a73e8);
+    }
+    .sc-pj-card-title {
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.32;
+    }
+    .sc-pj-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px solid rgba(15, 23, 42, 0.06);
+    }
+    html[data-theme="dark"] .sc-pj-card-foot { border-top-color: rgba(255, 255, 255, 0.07); }
+
+    /* Experience / Emotion Curve Bar */
+    .sc-pj-curve-box {
+      display: grid;
+      grid-template-columns: 110px minmax(0, 1fr);
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: #fafbff;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+    html[data-theme="dark"] .sc-pj-curve-box {
+      background: #0d111b;
+      border-color: rgba(255, 255, 255, 0.07);
+    }
+    @media (max-width: 640px) { .sc-pj-curve-box { grid-template-columns: 1fr; } }
+
+    /* Bottom AI / Digital Enablers Strip */
+    .sc-pj-enablers {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #f1f3ff;
+      border: 1px solid rgba(91, 76, 196, 0.14);
+    }
+    html[data-theme="dark"] .sc-pj-enablers {
+      background: rgba(91, 76, 196, 0.14);
+      border-color: rgba(167, 139, 250, 0.25);
+    }
+    .sc-pj-enabler-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      font-family: 'Google Sans Flex', var(--font-display);
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms ease, box-shadow 180ms ease;
+    }
+    html[data-theme="dark"] .sc-pj-enabler-pill {
+      background: #181f30;
+      border-color: rgba(255, 255, 255, 0.10);
+      color: #f8fafc;
+    }
+    .sc-pj-enabler-pill:hover {
+      transform: translate3d(0, -2px, 0);
+      border-color: #2563eb;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.16);
+    }
+    .sc-pj-enabler-pill:active { transform: scale(0.97); }
+
+    /* Global Silky 60fps GPU Motion Layer (Every Page, Card, Button & Hover) */
+    @keyframes scSmoothEnter {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    .page-view.active {
+      animation: scSmoothEnter 260ms cubic-bezier(0.2, 0, 0, 1) both;
+      will-change: transform, opacity;
+    }
+    #deptShowcaseContainer > * {
+      animation: scSmoothEnter 240ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .dept-node, .persona-link-card, .human-persona-card, .ai-agent-chip-card,
+    .universal-agent-card, .catalog-card, .sc-flip-card, .subagent-card {
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), box-shadow 220ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease !important;
+      will-change: transform;
+    }
+    .dept-node:hover, .persona-link-card:hover, .human-persona-card:hover, .ai-agent-chip-card:hover {
+      transform: translate3d(0, -3px, 0) !important;
+    }
+    button:active, .nav-pill-btn:active, .switch-pill:active, .back-btn:active,
+    .dept-node:active, .human-persona-card:active, .ai-agent-chip-card:active {
+      transform: scale(0.975) !important;
+    }
   </style>
 </head>
 <body>
@@ -71939,103 +72196,16 @@
     }
 
     function animateGenieOutOfBox(sRect, targetEl, accentColor = '#00d2ff') {
-      if (!sRect || !targetEl || !targetEl.getBoundingClientRect) return;
-      const tRect = targetEl.getBoundingClientRect();
-      if (!tRect.width || !tRect.height) return;
-
-      const stop1 = document.getElementById('genieStop1');
-      const path = document.getElementById('genieFunnelPath');
-      const svg = document.getElementById('genieSvgOverlay');
-      if (stop1) stop1.setAttribute('stop-color', accentColor);
-      if (path) path.setAttribute('stroke', accentColor);
-
-      const srcCenterX = sRect.left + sRect.width * 0.5;
-      const srcAnchorY = sRect.bottom;
-      const tgtCenterX = tRect.left + tRect.width * 0.5;
-      const tgtAnchorY = tRect.top;
-
-      const dx = srcCenterX - tgtCenterX;
-      const dy = srcAnchorY - tgtAnchorY;
-      const scaleX0 = Math.max(0.16, Math.min(0.68, sRect.width / tRect.width));
-      const scaleY0 = Math.max(0.06, Math.min(0.38, sRect.height / tRect.height));
-
-      const relX = Math.max(8, Math.min(92, ((srcCenterX - tRect.left) / tRect.width) * 100));
-      const halfSpan = Math.max(8, (sRect.width / tRect.width) * 50);
-      const pLeft = Math.max(0, relX - halfSpan).toFixed(1);
-      const pRight = Math.min(100, relX + halfSpan).toFixed(1);
-
-      targetEl.style.transformOrigin = '50% 0%';
-      if (targetEl.animate) {
-        targetEl.animate([
-          {
-            opacity: 0.16,
-            transform: `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${scaleX0.toFixed(3)}, ${scaleY0.toFixed(3)}) perspective(1100px) rotateX(18deg)`,
-            clipPath: `polygon(${pLeft}% 0%, ${pRight}% 0%, 100% 100%, 0% 100%)`,
-            filter: 'blur(5px)'
-          },
-          {
-            offset: 0.54,
-            opacity: 0.96,
-            transform: `translate3d(${(dx * 0.14).toFixed(1)}px, ${(dy * 0.10).toFixed(1)}px, 0) scale(0.95, 0.86) perspective(1100px) rotateX(5deg)`,
-            clipPath: `polygon(${(relX * 0.10).toFixed(1)}% 0%, ${(100 - (100 - relX) * 0.10).toFixed(1)}% 0%, 100% 100%, 0% 100%)`,
-            filter: 'blur(0.8px)'
-          },
-          {
-            opacity: 1,
-            transform: 'translate3d(0px, 0px, 0) scale(1, 1) perspective(1100px) rotateX(0deg)',
-            clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)',
-            filter: 'blur(0px)'
-          }
-        ], {
-          duration: 540,
-          easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
-          fill: 'forwards'
-        });
-      }
-
-      if (!svg || !path) return;
-      svg.classList.add('active');
-      const start = performance.now();
-      const duration = 500;
-
-      function frame(now) {
-        const raw = Math.min(1, (now - start) / duration);
-        const p = 1 - Math.pow(1 - raw, 3);
-        const lead = Math.min(1, p * 1.26);
-        const trail = Math.max(0, (p - 0.20) / 0.80);
-
-        const topL = sRect.left + (tRect.left - sRect.left) * trail;
-        const topR = sRect.right + (tRect.right - sRect.right) * trail;
-        const topY = sRect.bottom + (tRect.top - sRect.bottom) * trail;
-
-        const botL = sRect.left + (tRect.left - sRect.left) * lead;
-        const botR = sRect.right + (tRect.right - sRect.right) * lead;
-        const botY = sRect.bottom + (Math.min(window.innerHeight * 0.92, tRect.bottom) - sRect.bottom) * lead;
-
-        const midY = topY + (botY - topY) * 0.45;
-        const pinch = (1 - raw) * 26;
-
-        const d = [
-          `M ${topL.toFixed(1)} ${topY.toFixed(1)}`,
-          `L ${topR.toFixed(1)} ${topY.toFixed(1)}`,
-          `C ${(topR - pinch).toFixed(1)} ${midY.toFixed(1)}, ${(botR - pinch * 0.4).toFixed(1)} ${midY.toFixed(1)}, ${botR.toFixed(1)} ${botY.toFixed(1)}`,
-          `L ${botL.toFixed(1)} ${botY.toFixed(1)}`,
-          `C ${(botL + pinch * 0.4).toFixed(1)} ${midY.toFixed(1)}, ${(topL + pinch).toFixed(1)} ${midY.toFixed(1)}, ${topL.toFixed(1)} ${topY.toFixed(1)}`,
-          'Z'
-        ].join(' ');
-        path.setAttribute('d', d);
-        path.setAttribute('opacity', (1 - raw * 0.85).toFixed(2));
-
-        if (raw < 1) {
-          genieAnimId = requestAnimationFrame(frame);
-        } else {
-          svg.classList.remove('active');
-          path.setAttribute('d', '');
-          path.removeAttribute('opacity');
-        }
-      }
-      if (genieAnimId) cancelAnimationFrame(genieAnimId);
-      genieAnimId = requestAnimationFrame(frame);
+      // Silky 60fps pure-GPU entrance (avoids software-repainted clipPath/blur jank)
+      if (!targetEl || !targetEl.animate) return;
+      targetEl.animate([
+        { opacity: 0, transform: 'translate3d(0, 14px, 0) scale(0.985)' },
+        { opacity: 1, transform: 'translate3d(0, 0, 0) scale(1)' }
+      ], {
+        duration: 260,
+        easing: 'cubic-bezier(0.2, 0, 0, 1)',
+        fill: 'both'
+      });
     }
 
     /* =========================================================================
@@ -74238,88 +74408,151 @@
     }
 
     function renderGeminiJourneyFlowHtml(p, dept) {
-      const steps = Array.isArray(p.dayInLife) ? p.dayInLife : [];
+      const steps = (Array.isArray(p.dayInLife) ? p.dayInLife : []).slice(0, 5);
       if (!steps.length) return '';
 
+      const chevGrads = [
+        'linear-gradient(135deg, #0ea5e9, #0284c7)',
+        'linear-gradient(135deg, #2563eb, #1d4ed8)',
+        'linear-gradient(135deg, #4f46e5, #4338ca)',
+        'linear-gradient(135deg, #7c3aed, #6d28d9)',
+        'linear-gradient(135deg, #9333ea, #7e22ce)'
+      ];
+      const statusMeta = [
+        { label: 'Triaged', c: '#d97706', bg: 'rgba(217,119,6,0.12)', icon: 'search' },
+        { label: 'AI Verified', c: '#2563eb', bg: 'rgba(37,99,235,0.12)', icon: 'fact_check' },
+        { label: 'Auto-Routed', c: '#4f46e5', bg: 'rgba(79,70,229,0.12)', icon: 'route' },
+        { label: 'Live Tracked', c: '#059669', bg: 'rgba(5,150,105,0.12)', icon: 'bolt' },
+        { label: 'Resolved ✓', c: '#059669', bg: 'rgba(5,150,105,0.15)', icon: 'verified' }
+      ];
+      const emojis = ['😟', '😐', '🙂', '😊', '😄'];
+      const n = steps.length;
+      const agentIds = _getUniquePersonaAgents(p).filter(aid => AGENTS[aid]);
+      const goals = [
+        p.headlineStat ? `Achieve ${p.headlineStat} operational impact` : 'Eliminate spreadsheet firefighting',
+        (p.toilHoursBefore && p.toilHoursAfter) ? `Cut manual shift toil (${p.toilHoursBefore} → ${p.toilHoursAfter})` : 'Automate routine triage & variance checks',
+        'Enforce 1-click governed ERP sign-off'
+      ];
+      const frustrations = steps.slice(0, 3).map(st => String(st.task || '').replace(/^[^:]+:\s*/, ''));
+
+      // Build smooth rising Experience (Emotion) Curve SVG
+      const curvePts = steps.map((_, i) => {
+        const x = n === 1 ? 450 : Math.round(70 + (i / (n - 1)) * 760);
+        const y = Math.round(52 - (i / Math.max(1, n - 1)) * 34);
+        return { x, y };
+      });
+      const polyPts = curvePts.map(pt => `${pt.x},${pt.y}`).join(' ');
+
       return `
-        <section class="gj-stage" aria-label="Gemini Shift Transformation Flow">
-          <div class="gj-aurora"></div>
-
-          <div class="gj-head">
-            <div>
-              <div class="gj-kicker">
-                <span>✦</span>
-                <span>Gemini Agentic Shift Flow &middot; ${steps.length} Milestones</span>
+        <section class="sc-pj-shell" style="--pj-cols:${n};" aria-label="Persona Transformation Journey Canvas">
+          <!-- Left Persona Profile Sidebar -->
+          <aside class="sc-pj-profile">
+            <div class="sc-pj-prof-head">
+              ${renderPersonaIconBadge(p, 46, p.subPillarColor || dept.color)}
+              <div style="min-width:0;">
+                <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:${dept.color};">Persona · ${dept.vNum || 'SCOR'}</div>
+                <div style="font-family:var(--font-display); font-size:15.5px; font-weight:800; color:var(--text-primary); line-height:1.2;">${p.name}</div>
+                <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;">${p.subPillarName || dept.name}</div>
               </div>
-              <h2 class="gj-title">
-                A Day in the Life of <span class="gj-title-grad">${p.name}</span>
-              </h2>
             </div>
-            <button type="button" class="gj-play-btn" onclick="openJourneyStepPopup('${p.id}', 0)">
-              <span>&#9654;</span>
-              <span>Walk Through Shift Flow</span>
-            </button>
-          </div>
 
-          <svg class="gj-conduit-wrap" viewBox="0 0 1000 28" preserveAspectRatio="none" aria-hidden="true">
-            <defs>
-              <linearGradient id="gjRailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#217BFE" />
-                <stop offset="35%" stop-color="#7C3AED" />
-                <stop offset="70%" stop-color="#EE4D5D" />
-                <stop offset="100%" stop-color="#00AF57" />
-              </linearGradient>
-            </defs>
-            <path id="gjConduitPath" d="M 125 14 L 875 14" stroke="url(#gjRailGrad)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.55" fill="none" />
-            <circle cx="125" cy="14" r="6" fill="#217BFE" />
-            <circle cx="375" cy="14" r="6" fill="#7C3AED" />
-            <circle cx="625" cy="14" r="6" fill="#EE4D5D" />
-            <circle cx="875" cy="14" r="6" fill="#00AF57" />
-            <circle r="5" fill="#ffffff" stroke="#217BFE" stroke-width="2">
-              <animateMotion dur="3.4s" repeatCount="indefinite" path="M 125 14 L 875 14" />
-            </circle>
-            <circle r="4" fill="#7C3AED" opacity="0.85">
-              <animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite" path="M 125 14 L 875 14" />
-            </circle>
-          </svg>
+            <div class="sc-pj-prof-blk">
+              <h4><span class="material-symbols-rounded" style="font-size:16px; color:#5b4cc4;">badge</span> Profile</h4>
+              <p>${escTwinHtml(getPersonaStory(p))}</p>
+            </div>
 
-          <div class="gj-flow-grid">
-            ${steps.map((st, idx) => {
-              const pal = GEMINI_STEP_PALETTE[idx % GEMINI_STEP_PALETTE.length];
-              const shortTitle = String(st.task || `Step ${idx + 1}`).replace(/^[^:]+:\s*/, '');
-              const hasCompare = st.isToil !== false && (st.toilTime || st.afterTime);
-              return `
-                <button type="button" class="gj-card"
-                        style="--gj-c:${pal.c}; --gj-c2:${pal.c2}; --gj-bg-l:${pal.bgL}; animation-delay:${idx * 70}ms;"
-                        onclick="openJourneyStepPopup('${p.id}', ${idx})">
-                  <div>
-                    <div class="gj-card-top" style="margin-bottom:10px;">
-                      <span class="gj-step-orb">${st.time || `0${idx + 1}`}</span>
-                      <span class="gj-step-num">STEP 0${idx + 1}</span>
-                    </div>
-                    <div class="gj-card-title">${shortTitle}</div>
-                  </div>
+            <div class="sc-pj-prof-blk">
+              <h4><span class="material-symbols-rounded" style="font-size:16px; color:#059669;">track_changes</span> Goals</h4>
+              <ul>${goals.map(g => `<li>${escTwinHtml(g)}</li>`).join('')}</ul>
+            </div>
 
-                  <div style="display:flex; flex-direction:column; gap:10px;">
-                    ${hasCompare ? `
-                      <div class="gj-shift-pill">
-                        <span class="gj-shift-old">${st.toilTime || 'Manual'}</span>
-                        <span style="color:${pal.c};">&rarr;</span>
-                        <span class="gj-shift-new">${st.afterTime || 'Autonomous'}</span>
+            <div class="sc-pj-prof-blk">
+              <h4><span class="material-symbols-rounded" style="font-size:16px; color:#dc2626;">warning</span> Frustrations</h4>
+              <ul>${frustrations.map(f => `<li>${escTwinHtml(f)}</li>`).join('')}</ul>
+            </div>
+          </aside>
+
+          <!-- Right 5-Stage Chevron Ribbon + Cards + Emotion Curve + AI Enablers -->
+          <div class="sc-pj-main">
+            <!-- Gradient Chevron Steps -->
+            <div class="sc-pj-chevrons">
+              ${steps.map((st, idx) => {
+                const sm = statusMeta[idx % statusMeta.length];
+                const label = String(st.time || `Stage ${idx + 1}`);
+                return `
+                  <button type="button" class="sc-pj-chev" style="--chev-grad:${chevGrads[idx % chevGrads.length]};" onclick="openJourneyStepPopup('${p.id}', ${idx})">
+                    <span class="material-symbols-rounded" style="font-size:16px;">${sm.icon}</span>
+                    <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${idx + 1} · ${escTwinHtml(label)}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Interactive Stage Cards -->
+            <div class="sc-pj-cards">
+              ${steps.map((st, idx) => {
+                const sm = statusMeta[idx % statusMeta.length];
+                const shortTitle = String(st.task || `Step ${idx + 1}`).replace(/^[^:]+:\s*/, '');
+                const shiftTxt = (st.toilTime && st.afterTime) ? `${st.toilTime} → ${st.afterTime}` : '1-Click Governance';
+                return `
+                  <button type="button" class="sc-pj-card" style="--st-c:${sm.c}; --st-bg:${sm.bg};" onclick="openJourneyStepPopup('${p.id}', ${idx})">
+                    <div style="display:flex; flex-direction:column; gap:8px;">
+                      <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                        <span class="sc-pj-status">${sm.label}</span>
+                        <span style="font-family:var(--font-mono); font-size:10.5px; color:var(--text-muted);">#S0${idx + 1}</span>
                       </div>
-                    ` : `
-                      <div class="gj-shift-pill" style="color:${pal.c};">
-                        <span>✦ 1-Click Human Governance Sign-Off</span>
-                      </div>
-                    `}
-                    <div class="gj-card-cta">
-                      <span>Open Before &rarr; After Flow</span>
-                      <span>&#8599;</span>
+                      <div class="sc-pj-card-title">${escTwinHtml(shortTitle)}</div>
                     </div>
-                  </div>
-                </button>
-              `;
-            }).join('')}
+                    <div class="sc-pj-card-foot">
+                      <span>${escTwinHtml(shiftTxt)}</span>
+                      <span style="color:${sm.c}; font-weight:800;">↗</span>
+                    </div>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Experience (Emotion) Progression Curve -->
+            <div class="sc-pj-curve-box">
+              <div style="font-size:12px; font-weight:700; color:var(--text-secondary); line-height:1.25;">
+                Experience<br><span style="font-weight:500; opacity:0.75;">(Shift Relief)</span>
+              </div>
+              <svg viewBox="0 0 900 72" width="100%" style="display:block; height:64px; overflow:visible;">
+                <defs>
+                  <linearGradient id="scEmoLine_${p.id}" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#9333ea"/>
+                    <stop offset="50%" stop-color="#2563eb"/>
+                    <stop offset="100%" stop-color="#059669"/>
+                  </linearGradient>
+                </defs>
+                <polyline points="${polyPts}" fill="none" stroke="url(#scEmoLine_${p.id})" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                ${curvePts.map((pt, i) => `
+                  <g style="cursor:pointer;" onclick="openJourneyStepPopup('${p.id}', ${i})">
+                    <circle cx="${pt.x}" cy="${pt.y}" r="14" fill="var(--bg-surface, #ffffff)" stroke="${i === n - 1 ? '#059669' : '#4f46e5'}" stroke-width="2"/>
+                    <text x="${pt.x}" y="${pt.y + 5}" text-anchor="middle" font-size="14">${emojis[Math.min(emojis.length - 1, Math.round((i / Math.max(1, n - 1)) * 4))]}</text>
+                  </g>
+                `).join('')}
+              </svg>
+            </div>
+
+            <!-- Bottom AI / Digital Enablers Strip -->
+            <div class="sc-pj-enablers">
+              <div style="display:flex; align-items:center; gap:6px; font-size:12px; font-weight:800; color:#4f46e5; margin-right:6px;">
+                <span class="material-symbols-rounded" style="font-size:17px;">auto_awesome</span>
+                <span>AI Enablers:</span>
+              </div>
+              ${agentIds.map(aid => {
+                const ag = AGENTS[aid];
+                const isLive = Boolean(_getLiveGeUrlForAgent(aid));
+                return `
+                  <button type="button" class="sc-pj-enabler-pill" onclick="openAgentPage('${aid}', true, event)">
+                    ${isLive ? '<span style="width:7px; height:7px; border-radius:50%; background:#059669; box-shadow:0 0 6px #10b981;"></span>' : ''}
+                    <span>${cleanAgentName(ag.name)}</span>
+                    <span style="opacity:0.55;">↗</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
           </div>
         </section>
       `;
