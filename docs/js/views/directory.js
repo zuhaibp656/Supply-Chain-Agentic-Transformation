@@ -445,7 +445,7 @@ function renderChessDrawer(cellKey) {
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
         ${ag && ag.id ? `
           <button type="button" class="pm-dtab" style="justify-content:center; padding:8px 10px; border-radius:9px;" onclick="openAgentPage('${ag.id}', true, event)">
-            GenArch Blueprint &rarr;
+            Open Agent &rarr;
           </button>
         ` : ''}
         <button type="button" class="pm-dtab" style="justify-content:center; padding:8px 10px; border-radius:9px;" onclick="openPersonaPage('${p.id}', true, event)">

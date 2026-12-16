@@ -111,7 +111,7 @@ function handleUrlHash() {
   } else if (hash.startsWith('blueprint/')) {
     const bid = hash.split('/')[1];
     if (AGENTS[bid]) {
-      openAgentBlueprintPage(bid, false);
+      openAgentPage(bid, false);
       return;
     }
   } else if (hash === 'processes') {

@@ -441,44 +441,35 @@ function openArchitecturePage(pushHash = true, ev = null) {
                 <h3 style="font-family:var(--font-display); font-size:20px; font-weight:800; color:var(--text-primary); margin-bottom:12px;">
                   ${dept.scorBadge} · ${dept.name} (${deptAgents.length})
                 </h3>
-                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:14px;">
-                  ${deptAgents.map(ag => `
-                    <div class="sc-flip-card sc-flip-tall" style="--flip-accent:${dept.color};" onclick="this.classList.toggle('is-flipped')">
-                      <div class="sc-flip-inner">
-                        <div class="sc-flip-front">
-                          <div class="sc-flip-top-row">
-                            <span class="sc-flip-kicker">${ag.subPillarName || dept.name}</span>
-                            <span class="sc-flip-hint">↻ Flip</span>
+                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:16px;">
+                  ${deptAgents.map(ag => {
+                    const liveUrl = _getLiveGeUrlForAgent(ag.id);
+                    const accent = ag.subPillarColor || dept.color;
+                    return `
+                      <div class="sc-assigned-agent-card" style="--ag-accent:${accent}; padding:18px 20px;" onclick="openAgentPage('${ag.id}', true, event)">
+                        <div>
+                          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+                            <span class="sc-assigned-kicker">${ag.subPillarName || dept.name}</span>
+                            ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 9px; font-size:10px;">LIVE</span>' : ''}
                           </div>
-                          <div class="sc-flip-big-heading" style="font-size:19px;">
-                            ${renderAgentIconBadge(ag, 40, ag.subPillarColor || dept.color)}
-                            <span>${cleanAgentName(ag.name)}</span>
+                          <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+                            ${renderAgentIconBadge(ag, 42, accent)}
+                            <div class="sc-assigned-title" style="font-size:17px;">${cleanAgentName(ag.name)}</div>
                           </div>
-                          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                            <span class="sc-flip-pill">${ag.badge || 'High ROI'}</span>
-                            <button type="button" class="switch-pill" style="padding:5px 12px; font-size:12px;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
-                              Open &rarr;
-                            </button>
+                          <div style="font-size:12.5px; color:var(--text-secondary); line-height:1.45;">
+                            ${toOpenTechLabel(ag.solverStack || 'Vertex AI + BigQuery ML')}
                           </div>
                         </div>
-                        <div class="sc-flip-back">
-                          <div class="sc-flip-top-row">
-                            <span class="sc-flip-kicker">TECH STACK</span>
-                            <span class="sc-flip-hint">↺ Back</span>
-                          </div>
-                          <div class="sc-flip-back-text">
-                            <strong>Solver:</strong> ${toOpenTechLabel(ag.solverStack || 'Vertex AI + BigQuery ML')}
-                          </div>
-                          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                            <span class="sc-flip-pill">${toOpenTechLabel(ag.apiWriteback || 'MCP Write-Back').slice(0, 24)}</span>
-                            <button type="button" class="switch-pill" style="padding:5px 12px; font-size:12px;" onclick="event.stopPropagation(); openAgentBlueprintPage('${ag.id}', true, event)">
-                              Spec ↗
-                            </button>
+                        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-top:12px; padding-top:10px; border-top:1px solid var(--border-subtle);">
+                          <span class="sc-assigned-kpi">${ag.badge || 'High ROI'}</span>
+                          <div style="display:flex; align-items:center; gap:8px;">
+                            ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="sc-assigned-ge-btn">Open in GE &#8599;</a>` : ''}
+                            <span class="sc-assigned-open-cue">Open &rarr;</span>
                           </div>
                         </div>
                       </div>
-                    </div>
-                  `).join('')}
+                    `;
+                  }).join('')}
                 </div>
               </div>
             `;

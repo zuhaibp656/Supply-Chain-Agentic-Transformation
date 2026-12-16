@@ -168,8 +168,8 @@ function _renderMindMapDetailsOnly(animatePane = true) {
             <div class="sc-mm-persona-card ${isFocused ? 'is-focused' : ''}" style="flex-direction:column; align-items:stretch;" onclick="selectMindMapPersona('${p.id}')">
               <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
                 <div style="min-width:0;">
-                  <div style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#b45309; letter-spacing:0.05em;">HUMAN ROLE</div>
-                  <div style="font-family:'Google Sans Flex', var(--font-display); font-size:14px; font-weight:700; line-height:1.25; margin-top:2px;">${p.name}</div>
+                  <div style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:#b45309; letter-spacing:0.05em;">HUMAN ROLE</div>
+                  <div style="font-family:'Google Sans Flex', var(--font-display); font-size:16px; font-weight:700; line-height:1.28; margin-top:3px;">${p.name}</div>
                 </div>
                 <span style="color:#d97706; font-weight:800; font-size:14px;">${isFocused ? '▾' : '▸'}</span>
               </div>
@@ -201,11 +201,11 @@ function _renderMindMapDetailsOnly(animatePane = true) {
             <div class="sc-mm-agent-card ${isFocused ? 'is-focused' : ''}" onclick="selectMindMapAgent('${ag.id}')">
               <div>
                 <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
-                  <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:800; color:#047857; letter-spacing:0.05em;">AI AGENT</span>
-                  ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 8px; font-size:9.5px;">LIVE</span>' : ''}
+                  <span style="font-family:var(--font-mono); font-size:11px; font-weight:800; color:#047857; letter-spacing:0.05em;">AI AGENT</span>
+                  ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 9px; font-size:10.5px;">LIVE</span>' : ''}
                 </div>
-                <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15px; font-weight:800; line-height:1.25;">${cleanAgentName(ag.name)}</div>
-                ${ag.badge ? `<div style="font-size:12px; color:var(--text-secondary); margin-top:4px;">${ag.badge}</div>` : ''}
+                <div style="font-family:'Google Sans Flex', var(--font-display); font-size:17.5px; font-weight:800; line-height:1.28;">${cleanAgentName(ag.name)}</div>
+                ${ag.badge ? `<div style="font-size:13px; color:var(--text-secondary); margin-top:5px;">${ag.badge}</div>` : ''}
                 ${isFocused ? `
                   <div class="sc-mm-inline-detail">
                     <div>${agStory || 'Autonomous Gemini Enterprise agent grounded in live supply chain telemetry.'}</div>
@@ -213,10 +213,10 @@ function _renderMindMapDetailsOnly(animatePane = true) {
                 ` : ''}
               </div>
               <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                <button type="button" style="background:none; border:none; padding:0; cursor:pointer; font-size:12px; font-weight:700; color:#047857;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
-                  ${isFocused ? 'Open Full Studio &rarr;' : 'Inspect &rarr;'}
+                <button type="button" style="background:none; border:none; padding:0; cursor:pointer; font-size:13.5px; font-weight:700; color:#047857;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
+                  ${isFocused ? 'Open Agent Page &rarr;' : 'Open Agent &rarr;'}
                 </button>
-                ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="margin-left:auto; text-decoration:none; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:999px; background:#059669; color:#ffffff;">Open in GE ↗</a>` : ''}
+                ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="margin-left:auto; text-decoration:none; font-size:12.5px; font-weight:700; padding:6px 13px; border-radius:999px; background:#059669; color:#ffffff;">Open in GE ↗</a>` : ''}
               </div>
             </div>
           `;
@@ -253,8 +253,8 @@ function _syncMindMapColumns(rebuildSubPillars) {
           </div>
           ${deptSubPillars.map(sp => `
             <button type="button" class="sc-mm-sp-btn ${activeSubPillar && sp.id === activeSubPillar.id ? 'active' : ''}" data-sp-id="${sp.id}" onclick="selectMindMapSubPillar('${sp.id}')">
-              <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.3;">${sp.name}</div>
-              <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(sp.items || []).length}</span>
+              <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15.5px; font-weight:700; line-height:1.3;">${sp.name}</div>
+              <span style="font-family:var(--font-mono); font-size:12px; font-weight:700; opacity:0.8;">${(sp.items || []).length}</span>
             </button>
           `).join('')}
         </div>
@@ -339,10 +339,10 @@ function openMindMapPage(mode = 'mindmap', deptId = null, subPillarOrPersonaId =
 
       <div class="sc-mm-header">
         <div>
-          <h1 style="font-family:'Google Sans Flex', var(--font-display); font-size:clamp(24px, 2.8vw, 34px); font-weight:800; letter-spacing:-0.025em; margin:0 0 6px;">
+          <h1 style="font-family:'Google Sans Flex', var(--font-display); font-size:clamp(28px, 3vw, 38px); font-weight:800; letter-spacing:-0.025em; margin:0 0 6px;">
             Supply Chain Mind Map
           </h1>
-          <p style="font-size:14.5px; color:var(--text-secondary); margin:0;">
+          <p style="font-size:15.5px; color:var(--text-secondary); margin:0;">
             Click any <strong>Pillar</strong> &rarr; <strong>Sub-Pillar</strong> &rarr; <strong>Persona / AI Agent</strong> to expand in place.
           </p>
         </div>
@@ -361,10 +361,10 @@ function openMindMapPage(mode = 'mindmap', deptId = null, subPillarOrPersonaId =
           ${deptList.map((d, idx) => `
             <button type="button" class="sc-mm-pillar-btn ${d.id === activeDept.id ? 'active' : ''}" data-dept-id="${d.id}" onclick="selectMindMapDept('${d.id}')">
               <div style="min-width:0;">
-                <div style="font-family:var(--font-mono); font-size:10px; font-weight:700; opacity:0.75;">0${idx + 1}</div>
-                <div style="font-family:'Google Sans Flex', var(--font-display); font-size:13.5px; font-weight:700; line-height:1.25;">${_formatCleanPillarLabel(d)}</div>
+                <div style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.75;">0${idx + 1}</div>
+                <div style="font-family:'Google Sans Flex', var(--font-display); font-size:15.5px; font-weight:700; line-height:1.28;">${_formatCleanPillarLabel(d)}</div>
               </div>
-              <span style="font-family:var(--font-mono); font-size:11px; font-weight:700; opacity:0.8;">${(d.subPillars || []).length}</span>
+              <span style="font-family:var(--font-mono); font-size:12px; font-weight:700; opacity:0.8;">${(d.subPillars || []).length}</span>
             </button>
           `).join('')}
         </div>

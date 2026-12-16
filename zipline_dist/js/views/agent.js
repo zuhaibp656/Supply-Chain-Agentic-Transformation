@@ -615,11 +615,6 @@ function renderAgentFullSpecSheet(ag, dept, openByDefault = false, hideTriggerBa
         <button type="button" id="agentSingleSpecBtn_${ag.id}" class="switch-pill" style="font-weight:800; padding:10px 18px;" onclick="toggleSingleAgentSpecDrawer('${ag.id}')">
           ${openByDefault ? '▴ Hide Playbook & Technical Specs' : '▾ Open Playbook, Governance & Technical Specs'}
         </button>
-        ${!openByDefault ? `
-          <button type="button" class="switch-pill" style="background:${dept.color}; border-color:${dept.color}; color:#ffffff; font-weight:800; padding:10px 18px;" onclick="openAgentBlueprintPage('${ag.id}', true, event, 'spec-governance')">
-            📄 Open in Dedicated Page &rarr;
-          </button>
-        ` : ''}
       </div>
     </div>
     `}
@@ -1318,9 +1313,6 @@ function openAgentPage(agentId, pushHash = true, ev = null) {
             🛡️ Governance &amp; Tech Specs ▾
           </button>
         </div>
-        <button type="button" class="agent-deepdive-pill blueprint-jump" onclick="openAgentBlueprintPage('${ag.id}', true, event, 'spec-governance')">
-          📄 Full Blueprint Page &rarr;
-        </button>
       </div>
 
       <!-- Collapsed Optional Deep-Dive Drawers (100% Details Preserved On Demand) -->
@@ -1345,62 +1337,9 @@ function openAgentPage(agentId, pushHash = true, ev = null) {
 /* =========================================================================
    DEDICATED ENTERPRISE AGENT CONTRACT, PLAYBOOK & TECHNICAL BLUEPRINT PAGE (#blueprint/<id>)
    ========================================================================= */
-function openAgentBlueprintPage(agentId, pushHash = true, ev = null, focusSectionId = null) {
-  const ag = AGENTS[agentId];
-  if (!ag) return;
-  const useSlide = isPillOrNavSwitch(ev);
-  const sRect = useSlide ? null : getClickedCardRect(ev);
-  const transClass = getPageTransitionClass(ev, sRect);
-
-  lastAgentId = agentId;
-  const dept = getDeptMeta(ag.deptId);
-  const siblingAgents = Object.values(AGENTS).filter(a => a.deptId === dept.id && (!ag.subPillarId || a.subPillarId === ag.subPillarId));
-
-  if (pushHash) {
-    history.pushState({ page: 'blueprint', id: agentId }, '', `#blueprint/${agentId}`);
-  }
-
-  const container = document.getElementById('blueprintPageContent');
-  container.innerHTML = `
-    <div id="blueprintGenieWrap" class="${transClass}">
-      <div class="back-bar">
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <button type="button" class="back-btn" onclick="openAgentPage('${ag.id}', true, event)">
-            <span>&larr;</span>
-            <span>Back to ${cleanAgentName(ag.name)}</span>
-          </button>
-          <button type="button" class="back-btn" onclick="goToOrgChart()">
-            <span>6 SCOR Pillars</span>
-          </button>
-        </div>
-
-        <div class="persona-switcher-pills">
-          ${siblingAgents.map(other => `
-            <button type="button"
-                    class="switch-pill ${other.id === ag.id ? 'active' : ''}"
-                    style="${other.id === ag.id ? `background:${dept.color}; border-color:${dept.color}; color:#ffffff; font-weight:700;` : ''}"
-                    onclick="openAgentBlueprintPage('${other.id}', true, event)">
-              📋 ${cleanAgentName(other.name)}
-            </button>
-          `).join('')}
-        </div>
-      </div>
-
-      ${renderAgentFullSpecSheet(ag, dept, true)}
-    </div>
-  `;
-
-  hydrateAssets();
-  showActivePage('pageBlueprint');
-  const wrap = document.getElementById('blueprintGenieWrap');
-  if (sRect && wrap) {
-    animateGenieOutOfBox(sRect, wrap, dept.color);
-  }
-  if (focusSectionId) {
-    openAndScrollToSpecSection(focusSectionId);
-  } else {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
+function openAgentBlueprintPage(agentId, pushHash = true, ev = null) {
+  // Blueprint page retired — route directly to the unified Agent details & architecture page.
+  return openAgentPage(agentId, pushHash, ev);
 }
 
 function selectDemoTableTab(agentId, tabIdx) {

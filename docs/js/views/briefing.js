@@ -960,7 +960,7 @@ function renderBriefingSlideBody(idx) {
               </a>
             ` : ''}
             <button type="button" class="bf-btn-sub" onclick="openAgentPage('fleetflow_dispatch', true, event)" style="width:100%; justify-content:center; margin-top:9px; padding:11px 16px; font-size:14px;">
-              <span>Inspect GenArch Blueprint &rarr;</span>
+              <span>Open Agent Details &rarr;</span>
             </button>
           </div>
 

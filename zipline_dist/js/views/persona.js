@@ -230,7 +230,7 @@ function openJourneyStepPopup(personaId, idx) {
           ${linkedAg ? `
             <button type="button" class="switch-pill" style="padding:7px 14px; font-weight:700; border-color:${pal.c}55;"
                     onclick="closeJourneyStepPopup(); openAgentPage('${linkedAg.id}', true, event)">
-              ✦ ${cleanAgentName(linkedAg.name)} Blueprint &rarr;
+              ✦ Open ${cleanAgentName(linkedAg.name)} &rarr;
             </button>
           ` : ''}
           ${liveUrl ? `
@@ -507,48 +507,31 @@ function openPersonaPage(personaId, pushHash = true, ev = null) {
           </h2>
         </div>
 
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap:16px;">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:18px;">
           ${_getUniquePersonaAgents(p).map(aid => {
             const ag = AGENTS[aid];
             if (!ag) return '';
+            const liveUrl = _getLiveGeUrlForAgent(ag.id);
+            const summary = escTwinHtml(getAgentStory(ag) || ag.solution || ag.shortDesc || '').slice(0, 145);
+            const accent = ag.subPillarColor || dept.color;
             return `
-              <div class="sc-flip-card sc-flip-tall" style="--flip-accent:${dept.color};" onclick="this.classList.toggle('is-flipped')">
-                <div class="sc-flip-inner">
-                  <div class="sc-flip-front">
-                    <div class="sc-flip-top-row">
-                      <span class="sc-flip-kicker">${ag.subPillarName || dept.name}</span>
-                      <span class="sc-flip-hint">↻ Flip for Info</span>
-                    </div>
-                    <div class="sc-flip-big-heading" style="font-size:21px;">
-                      ${renderAgentIconBadge(ag, 44, ag.subPillarColor || dept.color)}
-                      <span>${cleanAgentName(ag.name)}</span>
-                    </div>
-                    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-                      <button type="button" class="sc-impact-pill-link"
-                              onclick="event.stopPropagation(); openProofForAgent('${ag.id}', event)"
-                              title="View supporting case study &amp; benchmark">
-                        ✦ ${ag.badge || 'High ROI'} <span class="sc-impact-cue">&#8599;</span>
-                      </button>
-                      <div style="display:flex; align-items:center; gap:7px;">
-                        ${_getLiveGeUrlForAgent(ag.id) ? `<a href="${_getLiveGeUrlForAgent(ag.id)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="text-decoration:none; padding:6px 12px; border-radius:999px; background:#1a73e8; color:#fff; font:700 12px var(--font-display);">Open in GE &#8599;</a>` : ''}
-                        <button type="button" class="agent-plug-btn" style="padding:7px 14px; font-size:12.5px;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
-                          <span>Blueprint &rarr;</span>
-                        </button>
-                      </div>
-                    </div>
+              <div class="sc-assigned-agent-card" style="--ag-accent:${accent};" onclick="openAgentPage('${ag.id}', true, event)">
+                <div>
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+                    <span class="sc-assigned-kicker">${ag.subPillarName || dept.name}</span>
+                    ${liveUrl ? '<span class="sc-plive-pill" style="padding:3px 9px; font-size:10px;">LIVE</span>' : ''}
                   </div>
-                  <div class="sc-flip-back">
-                    <div class="sc-flip-top-row">
-                      <span class="sc-flip-kicker">AGENT SUMMARY</span>
-                      <span class="sc-flip-hint">↺ Back</span>
-                    </div>
-                    <div class="sc-flip-back-text">${escTwinHtml(getAgentStory(ag))}</div>
-                    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                      <span class="sc-flip-pill">${getAgentBuildClassification(ag).label}</span>
-                      <button type="button" class="agent-plug-btn" style="padding:7px 14px; font-size:12.5px;" onclick="event.stopPropagation(); openAgentPage('${ag.id}', true, event)">
-                        <span>Open Studio &rarr;</span>
-                      </button>
-                    </div>
+                  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
+                    ${renderAgentIconBadge(ag, 48, accent)}
+                    <div class="sc-assigned-title">${cleanAgentName(ag.name)}</div>
+                  </div>
+                  ${summary ? `<p class="sc-assigned-desc">${summary}${summary.length >= 145 ? '…' : ''}</p>` : ''}
+                </div>
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:14px; padding-top:12px; border-top:1px solid var(--border-subtle);">
+                  <span class="sc-assigned-kpi">✦ ${ag.badge || 'High ROI'}</span>
+                  <div style="display:flex; align-items:center; gap:8px;">
+                    ${liveUrl ? `<a href="${liveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="sc-assigned-ge-btn">Open in GE &#8599;</a>` : ''}
+                    <span class="sc-assigned-open-cue">Open Agent &rarr;</span>
                   </div>
                 </div>
               </div>
