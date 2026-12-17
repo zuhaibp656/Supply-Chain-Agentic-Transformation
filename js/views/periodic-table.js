@@ -206,7 +206,8 @@ function _renderPeriodicInspectorHtml(agentId) {
 function _renderPeriodicGridHtml() {
   const deptList = Object.values(DEPARTMENTS);
   const visible = deptList.filter(d => currentPeriodicFilter === 'all' || d.id === currentPeriodicFilter);
-  return visible.map(deptObj => {
+  return visible.map((deptObj) => {
+    const pIdx = deptList.findIndex(d => d.id === deptObj.id);
     const subPillars = deptObj.subPillars || [];
     const seen = new Set();
     let agCount = 0;
@@ -217,7 +218,7 @@ function _renderPeriodicGridHtml() {
       }
     }));
     const col = deptObj.color || '#2563eb';
-    const cleanPillarTitle = deptObj.scorBadge ? `${deptObj.scorBadge} · ${deptObj.name}` : deptObj.name;
+    const cleanPillarTitle = `0${pIdx + 1} · ${_formatCleanPillarLabel(deptObj)}`;
     return `
       <div class="sc-pt-pillar-card sc-mm-pane-anim" style="--pt-dom:${col};">
         <div class="sc-pt-pillar-head">
